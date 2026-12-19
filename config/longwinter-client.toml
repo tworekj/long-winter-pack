@@ -49,3 +49,20 @@
 	frostHaze = 1.0
 	#Tiny ice crystals glitter in the air on clear, cold days and nights.
 	diamondDust = true
+	#A howling wind that rises and falls with blizzards, muffled under a roof.
+	blizzardWind = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	blizzardWindVolume = 1.0
+	#Snow falling without wind deadens sound a little, and far calls carry: wolves and owls at night, crows by day.
+	hush = true
+	#On a ship: hull creaks that grow with wind, rolling and storms, and water lapping at the hull.
+	shipSounds = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	shipSoundsVolume = 1.0
+	#Background music waits out snowfall and stops in a blizzard, comes less often, and comes back a while after the
+	#weather clears. Long Winter's own tracks are not affected.
+	weatherMusic = true
+	#A small caption with the place's name the first time you reach a named place, and the chapter's name when one opens.
+	arrivalCards = true
