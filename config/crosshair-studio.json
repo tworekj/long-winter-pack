@@ -1,6 +1,6 @@
 {
   "crosshair": {
-    "enabled": false,
+    "enabled": true,
     "animate": true,
     "closeOnBlock": true,
     "closeOnEntity": true,
@@ -101,6 +101,6 @@
   },
   "savedCrosshairs": [],
   "savedCrosshairNames": [],
-  "crosshairName": "Minha mira",
+  "crosshairName": "Minecraft dynamic",
   "migratedFromCamera": true
 }

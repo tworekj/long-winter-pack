@@ -41,7 +41,7 @@
   "eggModel": 0,
   "eggImpact": 1,
   "eggShade": false,
-  "crackPhysicsParticles": true,
+  "crackPhysicsParticles": false,
   "liquidPhysics": false,
   "bannerPhysicsRange": 48.0,
   "soundVolume": 1.0,
@@ -58,8 +58,8 @@
   "snowChunkSize": 0,
   "blockSettings": {
     "Physics Type": 2,
-    "Lifetime": 4.0,
-    "Lifetime Variance": 3.0,
+    "Lifetime": 1.5,
+    "Lifetime Variance": 1.0,
     "Scale": 1.0,
     "Animation": -1
   },
@@ -69,7 +69,7 @@
     "Lifetime Variance": 3.0,
     "Animation": -1
   },
-  "sprintingPhysicsParticles": true,
+  "sprintingPhysicsParticles": false,
   "eatingPhysicsParticles": true,
   "serverBlockPhysicsParticles": true,
   "smokePhysics": false,

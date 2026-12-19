@@ -6841,6 +6841,46 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "longwinter:casino_cashier": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_derby_bottom": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_derby_top": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_race_bell": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_sign": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_slot_bottom": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_slot_top": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_table_cards": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_table_dice": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
+  "longwinter:casino_wheel": {
+    "maxWaterDepth": 171,
+    "implosionChance": 0.05
+  },
   "longwinter:chimney_fire": {
     "maxWaterDepth": 171,
     "implosionChance": 0.05

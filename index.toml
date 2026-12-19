@@ -290,7 +290,7 @@ hash = "dbd9359b5f576f89c2d5279e5ca703bee1ab959dede73980ef7598265f65a72e"
 
 [[files]]
 file = "config/crosshair-studio.json"
-hash = "733db8934d542ded1b57f7d33bbf9d6f3370c69ca26c27fd83cd377b8d28c39e"
+hash = "67e21e08024ad9085f24865a9d12d2d4311c09de4895b573db2386cd3484ffb2"
 
 [[files]]
 file = "config/cupboard.json"
@@ -406,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "2374d3b8e51c3dea9f1013710254319dfc91b3b223fe34724bde06efad4a53d4"
+hash = "f9133099effbf865eb3e713df34700fbf52690d60562e26d3aad448e55acffed"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -582,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "bb549ee84930f5af080465743820df6e399fea07671ead891feb8b73ca779340"
+hash = "3a12ccb7efcb1fbcb0ccbca58dc6e83be702c8b5d250f31d3f073c8a7ec74507"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -638,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "db91ce402ca034f9bf28c7bdfee23f0ec3ec5a8d7e31d4678cc82863e55b6db0"
+hash = "17fca37587e61f14a448d5bbf504a4b0113064208cf801a86c00398e4ee11b19"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -782,7 +782,7 @@ hash = "bda6aa435a57d63cdfd1bf8c3630881dd57eaebf014a002c3b73e1281149a23b"
 
 [[files]]
 file = "config/lumevale-camera.json"
-hash = "0acc82185f56fe75d2e4194c599106d498c5e978a3597ea9d25f43c2ebbfec67"
+hash = "ced4e8e0871409eda960183e7a974c807059007a16c5c6de30683428ef1f0571"
 
 [[files]]
 file = "config/midnightlib.json"
@@ -830,7 +830,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "0fcabffe8ba751c6ae547b28823b0aad618fba7153a44e851ad9c4fa6ced2f76"
+hash = "ee97147708051d6f1e9c002a774dcd7e2aa3af618531f6294b0098d35534d35e"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -838,7 +838,7 @@ hash = "b817332c46ce061c8df679c4a31258bfa44313419a71d7290f6ad13052f82747"
 
 [[files]]
 file = "config/particle_core_config.toml"
-hash = "a45f1ef273809214f2ec6f2a62ea5e08cd7b85c07a8c127a7fdcfc9c0d81540b"
+hash = "b241a76a0aa325bbbf79c634afa28a2faab3a154323ffc78e5a21fe0831cf0c4"
 
 [[files]]
 file = "config/particle_core_disabled_optimizations.json"
@@ -870,7 +870,7 @@ hash = "59fc2ed643a5c368536c65ce67337edf788b527ce7af35be6106cf153c63a82e"
 
 [[files]]
 file = "config/physicsmod/physics_client_config.json"
-hash = "f3cc8febf294d366516d5e04db0fd5d5def1e9ff274b9301ebfa74204ad84677"
+hash = "baf86483ac65a5da6eb13344476f7e711ddb0901f5a48116a3238682b3fc75ce"
 
 [[files]]
 file = "config/physicsmod/physics_cloth_config.json"
@@ -891,6 +891,14 @@ hash = "2756f1489ff1c62269b2d1af2d68a77137fbce5ca38bf88cdefd8c74e8a24f4f"
 [[files]]
 file = "config/physicsmod/physics_vines_client_config.json"
 hash = "69dbe0b01dc4556fb555641a99e409aa9695fdf6e52f5210560c6dab28ff11b8"
+
+[[files]]
+file = "config/pingwheel.json"
+hash = "6878009a9f7ca2309feb78f6884556493b6752232f7f87e12901dbb6946ab5ea"
+
+[[files]]
+file = "config/pingwheel.server.json"
+hash = "821d5d12d0c096996c82d1a65349ac803adffcc25b89420a146c727fb92b381a"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -1194,7 +1202,7 @@ hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "0082064ba0057fa937f40370e524c463317c5bdf09bd77db466c6e023ba01900"
+hash = "6c4886073fb63015c188437012d286bb92a7bcb0fb97bb95ee044f8d9bea1204"
 
 [[files]]
 file = "config/swirling_smoke-client.toml"
@@ -1246,7 +1254,7 @@ hash = "987c83fb0abec10cf4a08b1a20c89442329384a06b33e4dc22397e16d3a119a4"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "a99a344d7b6af7cdcd3d039649d80d795489b7b04b0b237b103cb0205aa6c6db"
+hash = "b07a8b7a165c76d119be448da41034b3efb700ee64bc146aa3006f91b26e4197"
 
 [[files]]
 file = "config/weathersettings.json"
@@ -1742,8 +1750,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.134.pw.toml"
-hash = "e66b180658e31e8a45fb3a99fcd84211db096e78d010009673a4342b1c76668b"
+file = "mods/longwinter-2.5.136.pw.toml"
+hash = "3a8ca63446197ded033e150ff74d9587e1eec00be57875a9c7f77e61c38f2f0f"
 metafile = true
 
 [[files]]

@@ -4,4 +4,4 @@ turnOffPotionParticles = "NONE"
 reduceAllChance = 0.0
 reduceDecreasedChance = 0.0
 disableParticles = false
-byTypeReductions = { "minecraft:block" = 0.25 }
+byTypeReductions = {  }
