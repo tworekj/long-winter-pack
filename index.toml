@@ -1747,8 +1747,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.129.pw.toml"
-hash = "50aa9d6028f96c03524fc3068afe5f7cf6816d28f97ca8f937ef951284e882bf"
+file = "mods/longwinter-2.5.130.pw.toml"
+hash = "5ca2b14828b8694a3364b29c4e468b6a34713f7720087449a315b77464d17607"
 metafile = true
 
 [[files]]
