@@ -1,10 +1,10 @@
 {
   "configVersion": 5,
   "perf": {
-    "maxParticleAmount": 1000,
-    "particleDensity": 100,
-    "particleStormDensity": 200,
-    "particleDistance": 16,
+    "maxParticleAmount": 3000,
+    "particleDensity": 250,
+    "particleStormDensity": 500,
+    "particleDistance": 32,
     "surfaceRange": 64
   },
   "sound": {
@@ -192,8 +192,8 @@
       "presetParticleId": "minecraft:flame",
       "usePresetParticle": false,
       "id": "snow_haze",
-      "enabled": false,
-      "density": 0.2,
+      "enabled": true,
+      "density": 0.15,
       "weather": "DURING_WEATHER",
       "precipitation": [
         "SNOW"

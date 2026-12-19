@@ -285,6 +285,14 @@ file = "config/crop_climates-server.toml"
 hash = "ecb6e07cafcc6d34739dfe07a5f9c1fa44612ed1bf910c7d522b9969ffd23ee0"
 
 [[files]]
+file = "config/crosshair-studio-import-backup.json"
+hash = "dbd9359b5f576f89c2d5279e5ca703bee1ab959dede73980ef7598265f65a72e"
+
+[[files]]
+file = "config/crosshair-studio.json"
+hash = "733db8934d542ded1b57f7d33bbf9d6f3370c69ca26c27fd83cd377b8d28c39e"
+
+[[files]]
 file = "config/cupboard.json"
 hash = "aa0b18642df9fb56c45e03c948b614f158b792c15b85cf0094af1dcca516ec3a"
 
@@ -398,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "30985f488938a0ea352e2f75c7877c07e3c41c228fbbc2b57ff13e73eba33a32"
+hash = "00e48222fb8c14ec13cd5a83a137bc7edda444834cf73d5602d5c5f80f4e2c09"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -574,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a200bd6b96482d2909df913f21655146ef56cc4762441b20486ae0a20bb7b4f1"
+hash = "19ce9669b8a80e087497d9a1167d5ed99709fd93131faf560cb34ae99610b5e2"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -630,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "7567318eedf44cb8ac8f9e9188cd2b1ec8b048438243e2b14d38481cc33a4bec"
+hash = "9157a537c6831bad0ff253bd0b4c7e9b2ac428e52310857a6dd3f5cc54685efe"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -822,7 +830,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "64455cb854c75c2e3d9cbd8495e36eff5fdc04c46aad8aaa852f715cd723cc0b"
+hash = "f01927c82b70d72d99390fb51382c91ce0a35f1f842f23dd838a08db6cd1f9af"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -838,7 +846,7 @@ hash = "75fc5b71df6c207879fdf6c1ba2f2c63fb770295bea1055d3d505e775be33c88"
 
 [[files]]
 file = "config/particlerain.json"
-hash = "ea2b0170b03c0d4057a446f7693ac20ea4b3f4e67ff4c7089b93d25b229213bc"
+hash = "ad984c3868e26b9062a77364da00c280088b74040d338f1ec7ebc32baac3d1a0"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -1066,7 +1074,7 @@ hash = "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235"
 
 [[files]]
 file = "config/spatial-gui.json5"
-hash = "23beea3fcb84619805de1f5ae3e832232717686f286d450ad573e7ca98ddb474"
+hash = "e2b00f5d3f095685e7180027eed7d70ac3ee70af3b652b02a8b055b7b4e1f8c0"
 
 [[files]]
 file = "config/spatial-gui/presets.json5"
@@ -1739,8 +1747,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.128.pw.toml"
-hash = "16debb529bc3c82281b7b2194d706bb385a927013a70eaf76de137f0637a2f71"
+file = "mods/longwinter-2.5.129.pw.toml"
+hash = "50aa9d6028f96c03524fc3068afe5f7cf6816d28f97ca8f937ef951284e882bf"
 metafile = true
 
 [[files]]
