@@ -912,10 +912,6 @@
     {
       "name": "Ombro / preset atual",
       "kind": 3
-    },
-    {
-      "name": "Retrato de frente",
-      "kind": 2
     }
   ],
   "enabled": true,

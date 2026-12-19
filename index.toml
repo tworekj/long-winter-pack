@@ -406,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "dbe7810081afb9d1e3d3592c9b5fc648efdff8d5f8d6ef662578bfb5621b9927"
+hash = "2374d3b8e51c3dea9f1013710254319dfc91b3b223fe34724bde06efad4a53d4"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -582,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "05fc87cbd35e40ca6e6b8357f7fedaea98354db53e5fad2c7afd5bc4b2ca4f06"
+hash = "bb549ee84930f5af080465743820df6e399fea07671ead891feb8b73ca779340"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -638,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "4f778cac19ed1b04bbd2c880d4d1087d5d3ba05c12ea61817e3b5955af5215b5"
+hash = "db91ce402ca034f9bf28c7bdfee23f0ec3ec5a8d7e31d4678cc82863e55b6db0"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -687,10 +687,6 @@ hash = "9889045ae1404dbf0e47e219806e5b4c4aa3d2b01a4cc40c48bf516679abf982"
 [[files]]
 file = "config/jemscampfires-server.toml"
 hash = "43c826f65c0a3525f70b6e05ed313fd436929d829ffd3dd215f8987dfeb89cec"
-
-[[files]]
-file = "config/justzoom/config.json"
-hash = "61c0e70085701eaba77235de4401a439d21488fe3c3cdb01eb5239d4813f0427"
 
 [[files]]
 file = "config/kiwi-client.yaml"
@@ -786,7 +782,7 @@ hash = "bda6aa435a57d63cdfd1bf8c3630881dd57eaebf014a002c3b73e1281149a23b"
 
 [[files]]
 file = "config/lumevale-camera.json"
-hash = "9cf7838391d3ed86c1e3c36e58f46cceeb13932b04b09c52d97fd9adbd7242a8"
+hash = "0acc82185f56fe75d2e4194c599106d498c5e978a3597ea9d25f43c2ebbfec67"
 
 [[files]]
 file = "config/midnightlib.json"
@@ -834,7 +830,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "4f5457eeb29f1d62cd3da82484bb37f9d9f46e293800e15ee4f3a010d7c14445"
+hash = "0fcabffe8ba751c6ae547b28823b0aad618fba7153a44e851ad9c4fa6ced2f76"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -842,7 +838,7 @@ hash = "b817332c46ce061c8df679c4a31258bfa44313419a71d7290f6ad13052f82747"
 
 [[files]]
 file = "config/particle_core_config.toml"
-hash = "b241a76a0aa325bbbf79c634afa28a2faab3a154323ffc78e5a21fe0831cf0c4"
+hash = "a45f1ef273809214f2ec6f2a62ea5e08cd7b85c07a8c127a7fdcfc9c0d81540b"
 
 [[files]]
 file = "config/particle_core_disabled_optimizations.json"
@@ -1686,11 +1682,6 @@ hash = "0868f96ce69ee3bbd79bc75ad6b01bb784cd1ebe19c950f41822665d94a1edde"
 metafile = true
 
 [[files]]
-file = "mods/just-zoom.pw.toml"
-hash = "e95ff42a25e8882b74116ca8e65360672c7e7becb3bc5949ec1f0b74948070e5"
-metafile = true
-
-[[files]]
 file = "mods/kiwi.pw.toml"
 hash = "0126ae4cd988e1b3dfb0e204827eefd728fbc68768493e63f85a987cbe042205"
 metafile = true
@@ -1833,6 +1824,11 @@ metafile = true
 [[files]]
 file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1.pw.toml"
 hash = "6d9c14daa6d71a1aa845175a419e4cbf5b263aadb87174d656f5b728ad9a79e5"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "2d748a6787e6be4c5889bb80feede3fb8652609cf68887428f5f0a834901d3ec"
 metafile = true
 
 [[files]]
