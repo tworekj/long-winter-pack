@@ -1,8 +1,0 @@
-name = "physics-mod-pro-v188l-neoforge-mc-1.21.1-lwglow"
-filename = "physics-mod-pro-v188l-neoforge-mc-1.21.1-lwglow.jar"
-side = "both"
-
-[download]
-url = "https://gist.githubusercontent.com/tworekj/b0a20654c425f3a7e2b2e5b9a1415f6b/raw/04b82b6363d8781d6e68485f62dc76d187e0cbe4/physics-mod-pro-v188l-neoforge-mc-1.21.1-lwglow.jar"
-hash-format = "sha1"
-hash = "043699aa2411c265080f9b390f0c099dd12a3055"

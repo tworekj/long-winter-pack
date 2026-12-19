@@ -398,7 +398,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1dd41e7a2b43bdf547675ea65ca5dab7b0019fe4f992f228af1730bf9cd36c5a"
+hash = "9df69288289f7a8157cc81167c2aa485aa0fc1f2aed4487a53886c7ffb2c092c"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -574,7 +574,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b0aa0c7b6db7ffd8d6645b364c188537fe0b24f685438a6bf618dc1016ba378f"
+hash = "5e65d73091640853e84a9060e175beeffdc6c9dc36da4795f782b85b5c2f23ac"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -630,7 +630,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "815e2483f187b8948a80f95ef0e2608605cacb47e43cee24b3824230b7ef5ee4"
+hash = "9441e34897cbde3f2941ee3c8c28d9ce0f5e9f1573ef896979eabecaa7874141"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -742,7 +742,7 @@ hash = "e17118f8a3007e06b9de7f9ef6cd9239e21c59886eabd3f1fa34836b1fe8b98f"
 
 [[files]]
 file = "config/livinghorizons.json"
-hash = "5d490127eabc745aaf8f45113966596c42749037d138982e43499de9da2d442d"
+hash = "cb0cb4c61365dae3f8725d86fea1ce9a6db47b4d014a56049b7f68a443e764ec"
 
 [[files]]
 file = "config/livingwind-client.toml"
@@ -758,7 +758,7 @@ hash = "18b4016645a01ca23dd45fc02b8b92405af47c0a0bfcdc9b5eeb89b8ce9329ab"
 
 [[files]]
 file = "config/longwinter-client.toml"
-hash = "03b6cdeb11a49f6a4cef8b1e5443856a3c0c20581291bd9d7bf9cfaf435cbc38"
+hash = "7ff18bbd86eb3d1396bbf9147736d95386302965847c8410d7361177aa86b019"
 
 [[files]]
 file = "config/longwinter-common.toml"
@@ -767,6 +767,10 @@ hash = "aae70fe19d187a30bfa0aef3a855d3203721e7012ecfb7be30601985d61be7c4"
 [[files]]
 file = "config/longwinter-food.toml"
 hash = "bb42c1352a9354c7d2c1e2b26ae35bc82c9a55dc64c5663883a13c23ff6325d5"
+
+[[files]]
+file = "config/longwinter-packs-enabled.txt"
+hash = "7c63ace7eb120fa795b62ab368dc446735e282473b08cdae17058059ade20de4"
 
 [[files]]
 file = "config/midnightlib.json"
@@ -814,7 +818,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "8a9f596ca4353bf36ec9db45d49736d9bdafb48312f8406029dfe9ab25039d85"
+hash = "97efc47f7c3900005084b6fc08db6a5f587ace5fdbbbb783e85ed3a1975b3e03"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -1010,7 +1014,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "e72765fe04962523d3b2fd7d744e17de7664232524bb3921d340d57f46cefb69"
+hash = "881bbc22f4dd20b10358a0157fcabb2571ec94cb30918a651be135d489bcc68c"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
@@ -1717,7 +1721,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "f29fd1eab28ba3b21daa94a6e05f16674866db2457f09269c1c6cbe723cfff1e"
+hash = "1452f071d69d3d6671a91609046973505ee0dc899cc0e92d9750d495bf147be2"
 metafile = true
 
 [[files]]
@@ -1726,8 +1730,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.120.pw.toml"
-hash = "efacb60b2b77430d44a39a0af9b00d0da765e880438ca50152686c6e19939779"
+file = "mods/longwinter-2.5.125.pw.toml"
+hash = "de4a960e879ff4ce8e03cc323598b4047cceb90b01478da020f3b65da15a36d9"
 metafile = true
 
 [[files]]
@@ -1806,8 +1810,8 @@ hash = "0e7805cc170c71cab41b100afbf212b9a665cf0c99875b3b2536a943fa99bb21"
 metafile = true
 
 [[files]]
-file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1-lwglow.pw.toml"
-hash = "d3d22c8f955bb6f121ffb67ed5f2f3f34a71a69907ecbc99924fd8175b2a4ba0"
+file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1.pw.toml"
+hash = "e22643a9f26e97f0ed5360b008459609d680015661cdc9981b80a81478a0d388"
 metafile = true
 
 [[files]]
@@ -1993,4 +1997,19 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "142d8fe3c8c2bc9a476652216919ac91f97f794bdfce237dc78abf5aedbb9b34"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FA+Player-v1.1.pw.toml"
+hash = "e896ed961ced8b89e66269deb87d3d4f141e10d7c040737deed4bd6fc962707a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.10.3.pw.toml"
+hash = "cc32c4cc6b3b4956a61df2d7cf309ecd229cfa672c82ffc51d80d5d901a32187"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Untitled-Punchies-v1.1.pw.toml"
+hash = "4f32afd5483b0ec7da202fabfc42efaf959b7bb58f4065986cc6cbbff255f107"
 metafile = true

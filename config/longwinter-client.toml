@@ -41,3 +41,11 @@
 	numbHandsStrength = 1.0
 	#A quiet exhale when you come in from the cold.
 	exhale = true
+	#Cold air outside: a pale blue frost haze in the distance and bright white (not dark) blizzards.
+	frostAir = true
+	#How close the frost haze starts outside: 0 leaves the fog as it is, 1 starts it a third of the way out.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	frostHaze = 1.0
+	#Tiny ice crystals glitter in the air on clear, cold days and nights.
+	diamondDust = true
