@@ -742,7 +742,7 @@ hash = "e17118f8a3007e06b9de7f9ef6cd9239e21c59886eabd3f1fa34836b1fe8b98f"
 
 [[files]]
 file = "config/livinghorizons.json"
-hash = "cb0cb4c61365dae3f8725d86fea1ce9a6db47b4d014a56049b7f68a443e764ec"
+hash = "533d3e6655f31f62f7f45316f3e0e3151b3f1f9a3335c8d44b9e1332998542bc"
 
 [[files]]
 file = "config/livingwind-client.toml"
