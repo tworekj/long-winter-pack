@@ -406,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "00e48222fb8c14ec13cd5a83a137bc7edda444834cf73d5602d5c5f80f4e2c09"
+hash = "fc63c3292fc683b00a700c60cde57b1259439318d5dc1e39c85b37108b30e3d3"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -582,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "19ce9669b8a80e087497d9a1167d5ed99709fd93131faf560cb34ae99610b5e2"
+hash = "ecbe3b939f23ab5b3482eca02851120e44a61678b6ae6080277b7dcf3ea17ff3"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -638,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "9157a537c6831bad0ff253bd0b4c7e9b2ac428e52310857a6dd3f5cc54685efe"
+hash = "c6b33f3a83ecc5be4cfb9d17578b5556de3ad3dd4ff710de5a967165800b788b"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -830,7 +830,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "f01927c82b70d72d99390fb51382c91ce0a35f1f842f23dd838a08db6cd1f9af"
+hash = "63c94129298273d7db88bfa6bb7ed26690ca51b6591ca866152a436297311cd5"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
