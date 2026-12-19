@@ -4,7 +4,7 @@
     "maxParticleAmount": 3000,
     "particleDensity": 250,
     "particleStormDensity": 500,
-    "particleDistance": 32,
+    "particleDistance": 64,
     "surfaceRange": 64
   },
   "sound": {

@@ -2,3 +2,6 @@ file/FA+Player-v1.1.zip
 file/Winter Melodies 1.3.0.zip
 file/FreshAnimations_v1.10.3.zip
 file/Untitled-Punchies-v1.1.zip
+keys:2.5.130
+keys:2.5.131
+camera:opaque-player

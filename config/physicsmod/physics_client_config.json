@@ -47,7 +47,7 @@
   "soundVolume": 1.0,
   "blockPhysicsRange": 96.0,
   "vineRange": 32.0,
-  "snowPhysics": false,
+  "snowPhysics": true,
   "snowTracks": false,
   "snowTrackEntities": 6,
   "snowTrackDistance": 48.0,
@@ -61,10 +61,10 @@
     "Lifetime": 4.0,
     "Lifetime Variance": 3.0,
     "Scale": 1.0,
-    "Animation": 1
+    "Animation": -1
   },
   "mobSettings": {
-    "Physics Type": 0,
+    "Physics Type": 4,
     "Lifetime": 4.0,
     "Lifetime Variance": 3.0,
     "Animation": -1
