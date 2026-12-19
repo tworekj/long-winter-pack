@@ -1,0 +1,48 @@
+#Everlasting Winter configuration
+[general]
+	#If true, it's always snowing (forces snowfall regardless of weather) | default: true
+	constantSnowfall = true
+	#Maximum total snow height in eighth-blocks above non-snow blocks (1 layer = 1, 1 snow block = 8 layers). Snow blocks stack upward, existing blocks are never replaced | default: 12 | min: 1
+	# Default: 12
+	# Range: 1 ~ 255
+	layerDepth = 12
+	#Maximum total snow height on leaves in eighth-blocks, also limited by layerDepth. Values from 8 allow snow blocks on leaves | default: 4 | min: 1
+	# Default: 4
+	# Range: 1 ~ 255
+	maxLayersOnLeaves = 4
+	#Chance (in percent) that a snow tick happens for a chunk each game tick | default: 3
+	# Default: 3
+	# Range: 0 ~ 100
+	snowTickChance = 3
+	#If true, should replace flowers and grass with snow layers | default: true
+	shouldReplaceFlowersAndGrass = true
+	#If true, small mushrooms growing on the ground can be replaced with snow layers | default: false
+	replaceSmallMushrooms = false
+	#If true, tall flowers can be replaced with snow layers | default: true
+	replaceTallFlowers = true
+	#If true, sweet berry bushes can be replaced with snow layers. Bushes on farmland are also replaced by breakCropsAndFarmland | default: false
+	replaceBerryBushes = false
+	#The temperature of the biome | default: -1.0
+	# Default: -1.0
+	# Range: -2.0 ~ 2.0
+	biomeTemperature = -1.0
+	#If true, leaves in the listed biomes get a frosted tint (frostedLeavesColor). If false, they keep their vanilla color. Applies at server start | default: true
+	frostedLeaves = true
+	#Leaf color in the listed biomes as hex code #RRGGBB, used if frostedLeaves is true. Applies at server start | default: #A8C4A0
+	frostedLeavesColor = "#A8C4A0"
+	#If true, crops are removed and farmland is turned into dirt so snow can accumulate | default: true
+	breakCropsAndFarmland = true
+	#If true, dirt paths are replaced with dirt so that snow can accumulate on them | default: true
+	replacePaths = true
+	#If true, torches on the ground are removed (item drops) and replaced with snow layers | default: false
+	replaceTorches = false
+	#If true, snow layers can turn into powder snow | default: false
+	enablePowderSnow = false
+	#Chance (in percent) that a snow layer turns into powder snow | default: 10 | min: 0 | max: 100
+	# Default: 10
+	# Range: 0 ~ 100
+	powderSnowChance = 10
+
+[biomes]
+	#A list with all the biomes that should get snow layers
+	listOfSnowBiomes = ["minecraft:stony_shore", "minecraft:windswept_forest", "minecraft:windswept_hills", "minecraft:windswept_gravelly_hills", "minecraft:old_growth_pine_taiga", "minecraft:old_growth_spruce_taiga", "minecraft:taiga", "minecraft:cherry_grove", "minecraft:meadow", "minecraft:birch_forest", "minecraft:old_growth_birch_forest", "minecraft:dark_forest", "minecraft:flower_forest", "minecraft:forest", "minecraft:pale_garden", "minecraft:beach", "minecraft:mangrove_swamp", "minecraft:plains", "minecraft:sunflower_plains", "minecraft:swamp", "minecraft:mushroom_fields", "minecraft:bamboo_jungle", "minecraft:jungle", "minecraft:sparse_jungle", "minecraft:stony_peaks", "minecraft:windswept_savanna", "minecraft:savanna", "minecraft:savanna_plateau", "minecraft:badlands", "minecraft:desert", "minecraft:eroded_badlands", "minecraft:wooded_badlands"]

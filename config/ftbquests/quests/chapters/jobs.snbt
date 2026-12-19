@@ -1,0 +1,571 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jobs"
+	group: ""
+	icon: {
+		id: "minecraft:glass_bottle"
+	}
+	id: "7678D89644B6D643"
+	images: [
+		{
+			height: 23.9167d
+			image: "longwinter:textures/quest/bg_jobs.png"
+			rotation: 0.0d
+			width: 20.4167d
+			x: 3.75d
+			y: 1.75d
+			corner: false
+		}
+	]
+	order_index: 13
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["1E044C61BEB35A93"]
+			icon: {
+				id: "starcatcher:letter"
+			}
+			id: "59B95D90DF713761"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "05EFE14E483D9EB5"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "71125B66DA43C01B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "6CFD42A0A419A33E"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "5C6B37F9D56994B1"
+					item: {
+						count: 1
+						id: "starcatcher:letter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B95D90DF713761"]
+			icon: {
+				id: "starcatcher:bottled_letter"
+			}
+			id: "1A26E2860E2C1618"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "7209C0634C628341"
+					item: {
+						count: 1
+						id: "minecraft:ink_sac"
+					}
+					type: "item"
+				}
+				{
+					id: "05E2E5F32BC07D7C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "107EAD3DF2138323"
+					item: {
+						count: 1
+						id: "starcatcher:bottled_letter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A26E2860E2C1618"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "5C55D105B4AA6935"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "633988B453782A88"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "5D7237A93AEEF748"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "16A9E32E559F76D7"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C55D105B4AA6935"]
+			icon: {
+				id: "starcatcher:message_in_a_bottle"
+			}
+			id: "5D1BE9E782844F6F"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "7536856B9381032E"
+					item: {
+						count: 1
+						id: "starcatcher:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "4996F3F18DE87BAD"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "13D94B8947CC326B"
+					item: {
+						count: 1
+						id: "starcatcher:message_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E044C61BEB35A93"]
+			icon: {
+				id: "minecraft:rabbit_stew"
+			}
+			id: "790AD39ADA366864"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "50F660963B2EE536"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6B22A1C463863E52"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "3F595F89E83F1E45"
+					item: {
+						count: 1
+						id: "minecraft:rabbit_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["790AD39ADA366864"]
+			icon: {
+				id: "herbalbrews:yerba_mate_tea"
+			}
+			id: "1B481F1A37CB365A"
+			optional: true
+			rewards: [
+				{
+					id: "3F417EA9884AED50"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "3B5890191915272E"
+					item: {
+						count: 1
+						id: "herbalbrews:yerba_mate_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1B481F1A37CB365A" "1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "5B3E0F5BD403FA10"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1E307B2A79622B05"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0A027D1ABA03D3F5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "539E77111869E977"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5B3E0F5BD403FA10"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "1A50EF4BAD14891A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "126A0779165256FB"
+					item: {
+						count: 1
+						id: "minecraft:cooked_cod"
+					}
+					type: "item"
+				}
+				{
+					id: "59699CE5BC73D3D1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "64CA4AD46896F0F2"
+					item: {
+						count: 1
+						id: "starcatcher:cooked_starcaught_fish"
+					}
+					type: "item"
+				}
+				{
+					id: "12757A14072B3721"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["01F061D6213F07F5"]
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "03651433B3180C13"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3C858D2C171AD02C"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0031C8058A50ED55"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 4L
+					id: "0A4966DAAE403D00"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["03651433B3180C13"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "6B55ED627FDF151E"
+			optional: true
+			rewards: [
+				{
+					id: "4D938FC259A2B269"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5C72571D94421969"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6B55ED627FDF151E" "2CF51959FE537A26"]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "7CDFBEF992B6E889"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "30F687D90729E192"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0DACA264E3130C0C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "5039E0205F360E79"
+					item: {
+						count: 1
+						id: "minecraft:soul_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7CDFBEF992B6E889"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "17B5DAFB32DF5F8F"
+			optional: true
+			rewards: [
+				{
+					id: "6504EF615834D151"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "082769C492767B70"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "53CFCF3613B35D7F"
+					structure: "minecraft:shipwreck"
+					type: "structure"
+				}
+				{
+					id: "694E1F12B7BB30D8"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["79A7752A9239F50D"]
+			icon: {
+				id: "starcatcher:frostjaw_trout"
+			}
+			id: "5DBE5692A2585CF9"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "40ACFEF66771C4DD"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "53DEBD9AAD1B5979"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1C8E6808136CB00B"
+					item: {
+						count: 1
+						id: "starcatcher:glimmergill"
+					}
+					type: "item"
+				}
+				{
+					id: "11441269E7CFFF0D"
+					item: {
+						count: 1
+						id: "starcatcher:frostjaw_trout"
+					}
+					type: "item"
+				}
+				{
+					id: "754FF20D9AC92DA8"
+					item: {
+						count: 1
+						id: "starcatcher:blue_herring"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5DBE5692A2585CF9"]
+			icon: {
+				id: "starcatcher:cooked_starcaught_fish"
+			}
+			id: "150F85E18362AD80"
+			optional: true
+			rewards: [
+				{
+					id: "67619C8529995165"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 3L
+					id: "351938A3AD97B1B9"
+					item: {
+						count: 1
+						id: "starcatcher:cooked_starcaught_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["150F85E18362AD80"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "014934B7B9F00168"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7D896A95D036AC17"
+					item: {
+						count: 1
+						id: "starcatcher_delight:weather_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "0269047FA2498C5D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7B1847F83071A3B2"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 7.0d
+		}
+	]
+}

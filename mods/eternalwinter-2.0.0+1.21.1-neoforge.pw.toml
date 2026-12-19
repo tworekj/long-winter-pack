@@ -1,0 +1,12 @@
+name = "eternalwinter-2.0.0+1.21.1-neoforge"
+filename = "eternalwinter-2.0.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9211/963/eternalwinter-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "11c215aae1f01849150502ad8b36f77d94f439c6"
+
+[update.curseforge]
+project-id = 1748822
+file-id = 9211963

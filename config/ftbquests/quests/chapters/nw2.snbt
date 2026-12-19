@@ -1,0 +1,832 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw2"
+	group: ""
+	icon: {
+		id: "boatload:spruce_furnace_boat"
+	}
+	id: "382CB2AB0C747C8D"
+	images: [
+		{
+			height: 25.6667d
+			image: "longwinter:textures/quest/bg_nw2.png"
+			rotation: 0.0d
+			width: 25.6667d
+			x: 0.0d
+			y: 0.0d
+			corner: false
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["242B7E73CBA64948"]
+			icon: {
+				id: "boatload:spruce_furnace_boat"
+			}
+			id: "38D631BDBDC9E1C5"
+			rewards: [
+				{
+					count: 16
+					id: "53BE6DBD78B880BC"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "538189730E264F02"
+					type: "xp"
+					xp: 30
+				}
+				{
+					auto: "invisible"
+					command: "/longwinter reveal pier"
+					elevate_perms: true
+					id: "04EE85D19088E026"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "47D719A505B1F347"
+					item: {
+						count: 1
+						id: "boatload:spruce_furnace_boat"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "handson_fishing:iron_hook"
+			}
+			id: "686E4CE826DDE8A0"
+			rewards: [
+				{
+					count: 16
+					id: "2AFEA89140F70645"
+					item: {
+						count: 1
+						id: "starcatcher:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "424F8FC08CF176E3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1A20E8026978AF1B"
+					item: {
+						count: 1
+						id: "handson_fishing:iron_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "0440A25F9F86DCB0"
+					item: {
+						count: 1
+						id: "handson_fishing:cork_float"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["686E4CE826DDE8A0"]
+			icon: {
+				id: "handson_fishing:iron_reel"
+			}
+			id: "7578CD9AFB7BB3D2"
+			optional: true
+			rewards: [
+				{
+					id: "32A750EA28B96D1F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "1CD6AC4D02B6B98B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "16BD4901193E4791"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4A395A7E426FE56A"
+					item: {
+						count: 1
+						id: "handson_fishing:iron_reel"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "lilis_lucky_lures:fish_trap"
+			}
+			id: "4D53C492AB0CE88B"
+			optional: true
+			rewards: [
+				{
+					id: "2A8FA08C36FFA04D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 8
+					id: "024CCFFA9424A858"
+					item: {
+						count: 1
+						id: "minecraft:melon_seeds"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "lilis_lucky_lures:main/use_melon_seeds_on_fish_trap"
+					criterion: ""
+					id: "030AC2D94C2B14E5"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "4CEA15226688614B"
+			optional: true
+			rewards: [
+				{
+					id: "1DD00E8C6928530B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "2C828BCAE1BE3BDB"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "lilis_lucky_lures:main/spyglass_at_floating_debris"
+					criterion: ""
+					id: "7AA636D500C14EBB"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4CEA15226688614B"]
+			icon: {
+				id: "lilis_lucky_lures:fishing_net"
+			}
+			id: "3027DBF954776232"
+			optional: true
+			rewards: [
+				{
+					id: "022C560703BD0AF6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @p minecraft:dolphins_grace 900 0 true"
+					elevate_perms: true
+					id: "7EA28EC065FC1FC4"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4470D6752EA2ECE3"
+					item: {
+						count: 1
+						id: "lilis_lucky_lures:fishing_net"
+					}
+					type: "item"
+				}
+				{
+					advancement: "lilis_lucky_lures:main/get_soaked_bag"
+					criterion: ""
+					id: "6B1305F3BD34F63F"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "2176C98B86134F13"
+			rewards: [
+				{
+					id: "26CD60BD5836545E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+					id: "134DB3543F2506DB"
+					type: "advancement"
+				}
+				{
+					count: 2L
+					id: "43A2A1505A468C09"
+					item: {
+						count: 1
+						id: "farmersdelight:fish_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2176C98B86134F13"]
+			icon: {
+				id: "herbalbrews:tea_kettle"
+			}
+			id: "047DD5DA1825EBD6"
+			optional: true
+			rewards: [
+				{
+					id: "7EAEF23A48AE07FD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "372D04E7DF35D96E"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6588E7B2CA9F26A2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "herbalbrews:main/place_tea_kettle"
+					criterion: ""
+					id: "5876B52CF80393AC"
+					type: "advancement"
+				}
+				{
+					id: "10F897C0E2C6E782"
+					item: {
+						count: 1
+						id: "herbalbrews:yerba_mate_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "selling_bin:selling_bin"
+			}
+			id: "569B910D7644E152"
+			rewards: [
+				{
+					id: "415FBDE7D8FEDC17"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1D1A345F3B8F3F1A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7BB61F4F782ECA5C"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["569B910D7644E152"]
+			icon: {
+				id: "starcatcher_delight:nigiri_rare"
+			}
+			id: "7037808F7D771B2F"
+			rewards: [
+				{
+					count: 8
+					id: "325B055398221A1B"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+				{
+					id: "3D0E7F1E2F91F01A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @p minecraft:luck 1200 0 true"
+					elevate_perms: true
+					id: "70EA320179BFC41B"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6F2160F19A4237E0"
+					item: {
+						count: 1
+						id: "starcatcher_delight:starcaught_fillet_uncommon"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4CEA15226688614B"]
+			icon: {
+				id: "backpacked:backpack"
+			}
+			id: "2D6E8D78CF2CFBDF"
+			rewards: [
+				{
+					count: 3
+					id: "3F058085B5C20D07"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "4A43DC6D0676711B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "369E1B9E898CC92F"
+					item: {
+						count: 1
+						id: "backpacked:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2176C98B86134F13" "569B910D7644E152"]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "312FA20940DB07DD"
+			rewards: [
+				{
+					id: "0D912334713AF694"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "25474D4CF2325F5E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BC32D6438F6EAF9"]
+			icon: {
+				id: "starcatcher:driftfin"
+			}
+			id: "1B9112765ABE7B50"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "0E5CFBA9A7C85248"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "51E1466E0E2B3FB0"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "48F72543D146055F"
+					item: {
+						count: 1
+						id: "minecraft:sentry_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1A38F50D4A86A90C"
+					item: {
+						count: 1
+						id: "starcatcher:aquamarine_pike"
+					}
+					type: "item"
+				}
+				{
+					id: "30FC45CD64C13D18"
+					item: {
+						count: 1
+						id: "starcatcher:driftfin"
+					}
+					type: "item"
+				}
+				{
+					id: "02A8950C0A212663"
+					item: {
+						count: 1
+						id: "starcatcher:garnet_mackerel"
+					}
+					type: "item"
+				}
+				{
+					id: "05FBE7D322C5329D"
+					item: {
+						count: 1
+						id: "starcatcher:whiteveil"
+					}
+					type: "item"
+				}
+				{
+					id: "75D25952B89BFED0"
+					item: {
+						count: 1
+						id: "starcatcher:deepjaw_herring"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["569B910D7644E152"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "3B88D0D09684B5E9"
+			optional: true
+			rewards: [
+				{
+					id: "240BA7C45A707305"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 16L
+					id: "3BB47E03C9298E83"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "64F9C1F7BFE22694"
+			optional: true
+			rewards: [
+				{
+					id: "71930BA0857F1AFF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7A155B841435C5E6"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+					type: "item"
+				}
+				{
+					id: "704B12EA16EB66CB"
+					item: {
+						count: 1
+						id: "exposure:black_and_white_film"
+					}
+					type: "item"
+				}
+				{
+					id: "6706AB4CC703A173"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "livingwind:wind_vane"
+			}
+			id: "7C2C6D560EBE12D2"
+			optional: true
+			rewards: [
+				{
+					id: "3AC39094480AC2A4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4BE02622B7255264"
+					item: {
+						count: 1
+						id: "livingwind:wind_vane"
+					}
+					type: "item"
+				}
+				{
+					id: "7D9DF9BFCC9F2BE7"
+					item: {
+						count: 1
+						id: "livingwind:anemometer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				id: "minecraft:ladder"
+			}
+			id: "3B3C993D8A0904DE"
+			optional: true
+			rewards: [
+				{
+					id: "619B99E3DE74A294"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "3DB3E62AA5549736"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				id: "lilis_lucky_lures:fish_trophy_frame"
+			}
+			id: "3801AAE93C15E51E"
+			optional: true
+			rewards: [
+				{
+					id: "7BC17474B636CFFE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "28F7D493EFA0B464"
+					item: {
+						count: 1
+						id: "lilis_lucky_lures:fish_trophy_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "5F5B579E596051F0"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "77CE05EA23A8D038"
+			optional: true
+			rewards: [
+				{
+					id: "1ACE97A0ADEB84DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7E7DA9D405E84DC8"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:bell_buoy"
+			}
+			id: "7110A6E12FCB6ED8"
+			optional: true
+			rewards: [
+				{
+					id: "7D8E15BFFE734124"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "43571C02200133CD"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:bell_buoy"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "boatload:large_spruce_boat"
+			}
+			id: "4F1E4A555CC0A02E"
+			optional: true
+			rewards: [
+				{
+					id: "27C077157724D774"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "2774F0DBBBE3727F"
+					item: {
+						count: 1
+						id: "boatload:large_spruce_boat"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "starcatcher_delight:fish_and_chips_common"
+			}
+			id: "7C3D22ECDDC336FE"
+			optional: true
+			rewards: [
+				{
+					id: "39F15505A2E45C39"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1B624587F2C86A58"
+					item: {
+						count: 1
+						id: "starcatcher_delight:fish_and_chips_common"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+	]
+}

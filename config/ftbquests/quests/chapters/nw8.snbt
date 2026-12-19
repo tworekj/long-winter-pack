@@ -1,0 +1,376 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw8"
+	group: ""
+	icon: {
+		id: "starcatcher:king_of_the_frost"
+	}
+	id: "313463DA8FF4B1E4"
+	images: [
+		{
+			height: 27.4167d
+			image: "longwinter:textures/quest/bg_nw8.png"
+			rotation: 0.0d
+			width: 49.0d
+			x: 11.5d
+			y: 2.25d
+			corner: false
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["43FCAF202F11E480"]
+			icon: {
+				id: "starcatcher:legendary_bait"
+			}
+			id: "17D78ACE98F8118D"
+			optional: true
+			rewards: [
+				{
+					id: "3E8583CEC63C7F1D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 4L
+					id: "0F44FD6F3DAF84C2"
+					item: { count: 1, id: "starcatcher:legendary_bait" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17D78ACE98F8118D"]
+			icon: {
+				id: "starcatcher:aurora"
+			}
+			id: "622F402030BA2DE9"
+			optional: true
+			rewards: [
+				{
+					id: "4DE475F3E215471E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "46B7655D3AA7EDDF"
+					item: {
+						count: 1
+						id: "minecraft:sunflower"
+					}
+					type: "item"
+				}
+				{
+					id: "0F975292897D536B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4B1EDF08981E23B6"
+					item: { count: 1, id: "starcatcher:aurora" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A02744DDFBFA597"]
+			icon: {
+				id: "starcatcher:lilac_minnow"
+			}
+			id: "5567A0013000166B"
+			rewards: [
+				{
+					id: "6C1B7DEA31624C5F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "57E16EB8C4AD7FD4"
+					item: { count: 1, id: "starcatcher:lilac_minnow" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7ED734CE2C84038A"]
+			icon: {
+				id: "starcatcher:king_of_the_frost"
+			}
+			id: "41C42D94C7758AF3"
+			rewards: [
+				{
+					id: "67BAE5D5398DECB7"
+					item: {
+						count: 1
+						id: "starcatcher:golden_bobber"
+					}
+					type: "item"
+				}
+				{
+					id: "3A0C0F52CDF86389"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 2.25d
+			tasks: [
+				{
+					id: "1B5E53946C4D450C"
+					item: { count: 1, id: "starcatcher:king_of_the_frost" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41C42D94C7758AF3"]
+			icon: {
+				id: "starcatcher:trophy_gold"
+			}
+			id: "3BDD24F5B6B31C2A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "50752C7671BFD0F0"
+					item: {
+						count: 1
+						id: "minecraft:emerald_block"
+					}
+					type: "item"
+				}
+				{
+					id: "50BEBF0FCBD25CAA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "76D7FE8BC24761FC"
+					item: { count: 1, id: "starcatcher:trophy_gold" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["41C42D94C7758AF3"]
+			icon: {
+				id: "longwinter:kings_page"
+			}
+			id: "7984E7CCEDB91615"
+			rewards: [
+				{
+					id: "179E998BFDC60B33"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					auto: "invisible"
+					command: "/longwinter reveal captain"
+					elevate_perms: true
+					id: "26C0DD8933543625"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+				{
+					id: "728EDDE407E6F21D"
+					item: {
+						count: 1
+						id: "minecraft:globe_banner_pattern"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "4851D5DE24D04B40"
+					item: { count: 1, id: "longwinter:kings_page" }
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7984E7CCEDB91615"]
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "2FC3BA3B8BE7E82D"
+			hide_details_until_startable: true
+			rewards: [
+				{
+					id: "355B1BC5AE34BC33"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2BF44CF8A9EBFDA2"
+					type: "checkmark"
+				}
+			]
+			x: 26.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43FCAF202F11E480"]
+			icon: {
+				id: "longwinter:sketch_wreck"
+			}
+			id: "6A02744DDFBFA597"
+			rewards: [
+				{
+					id: "0B51EC33911D382F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2539C2F614C596AC"
+					item: { count: 1, id: "longwinter:sketch_wreck" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6A02744DDFBFA597"]
+			icon: {
+				id: "longwinter:holms_hook"
+			}
+			id: "1211DBF0F4FB1A91"
+			rewards: [
+				{
+					id: "453353817F643946"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+				{
+					id: "5F960B7EEEBE36B9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5AF1B14F7CD03813"
+					item: { count: 1, id: "longwinter:holms_hook" }
+					type: "item"
+				}
+				{
+					id: "48E9260F295414F1"
+					item: { count: 1, id: "longwinter:chart_piece_wreck" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1211DBF0F4FB1A91" "5567A0013000166B"]
+			icon: {
+				id: "longwinter:holms_lure"
+			}
+			id: "7ED734CE2C84038A"
+			rewards: [
+				{
+					id: "50FCA0140DBF7C8D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5CD5CD4ECC53D876"
+					item: { count: 1, id: "longwinter:holms_lure" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67368397AF5CBFF4"]
+			icon: {
+				id: "longwinter:glass_bream"
+			}
+			id: "16F62C340B47086D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "4DF5388195CAD8C7"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+				{
+					id: "5F56BA9733FCEE49"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/bestiary_glass_bream"
+					criterion: ""
+					id: "4284AB5A86FF3F1E"
+					type: "advancement"
+				}
+				{
+					advancement: "longwinter:story/bestiary_glow_pike"
+					criterion: ""
+					id: "27BC05D11D79D050"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+	]
+}

@@ -1,0 +1,449 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw9"
+	group: ""
+	icon: {
+		id: "longwinter:star_chart"
+	}
+	id: "691DCB27ED327892"
+	images: [
+		{
+			height: 32.0833d
+			image: "longwinter:textures/quest/bg_nw9.png"
+			rotation: 0.0d
+			width: 32.6667d
+			x: 2.0d
+			y: -1.75d
+			corner: false
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["7984E7CCEDB91615"]
+			icon: {
+				id: "longwinter:sketch_light"
+			}
+			id: "3849CF45B229DBC6"
+			rewards: [
+				{
+					id: "36472A6040A314EE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A9A97A640D051CD"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3849CF45B229DBC6"]
+			icon: {
+				id: "longwinter:chart_piece_ice"
+			}
+			id: "6F09913AD813FF03"
+			rewards: [
+				{
+					count: 8
+					id: "50E28485C2DFD3A8"
+					item: {
+						count: 1
+						id: "minecraft:blue_ice"
+					}
+					type: "item"
+				}
+				{
+					id: "0D9565BFE96FAA7A"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2BA7BBCE1580195A"
+					item: { count: 1, id: "longwinter:chart_piece_ice" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3849CF45B229DBC6"]
+			icon: {
+				id: "longwinter:chart_piece_light"
+			}
+			id: "2BEBBDA9235CC89E"
+			rewards: [
+				{
+					count: 4
+					id: "23ECD247961418F9"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "431091451A148F07"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "201737B2876CFE48"
+					item: { count: 1, id: "longwinter:chart_piece_light" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3849CF45B229DBC6"]
+			icon: {
+				id: "longwinter:chart_piece_vent"
+			}
+			id: "1344ECC999FAD847"
+			rewards: [
+				{
+					count: 16
+					id: "2A8C2BB20E6BEE25"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+				{
+					id: "5EFC0C9C9D8F5F27"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5D7C87A2E18D0C52"
+					item: { count: 1, id: "longwinter:chart_piece_vent" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F09913AD813FF03" "2BEBBDA9235CC89E" "1344ECC999FAD847" "1211DBF0F4FB1A91"]
+			icon: {
+				id: "longwinter:star_chart"
+			}
+			id: "70D877A11D9ADCDF"
+			rewards: [
+				{
+					id: "6D30CD73A187826E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "201948B3C83B4824"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "28C59243BC034FF7"
+					item: { count: 1, id: "longwinter:star_chart" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70D877A11D9ADCDF" "2D101C0EE9DA70C3" "7EA52AA491B18871"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "0C91AE272B129526"
+			rewards: [
+				{
+					id: "504C4EF41E2D298B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "invisible"
+					command: "/longwinter reveal meet"
+					elevate_perms: true
+					id: "5F18E9F73B96F53A"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			tasks: [
+				{
+					id: "49BEDE217FC00EE5"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C91AE272B129526"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "5AB822228397D110"
+			hide_details_until_startable: true
+			rewards: [
+				{
+					id: "4BAB038F93B9D6BB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "175D0CDD7CB82601"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BEBBDA9235CC89E"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "2D101C0EE9DA70C3"
+			rewards: [
+				{
+					id: "5144E914248F8644"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3DFE5D4286D77646"
+					item: { count: 1, id: "longwinter:lighthouse_lamp" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1344ECC999FAD847"]
+			icon: {
+				id: "longwinter:vent_heart"
+			}
+			id: "7EA52AA491B18871"
+			rewards: [
+				{
+					id: "76FB3EAA4D6A317B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "001EA2BF6E659739"
+					item: { count: 1, id: "longwinter:vent_heart" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6F09913AD813FF03"]
+			icon: {
+				id: "longwinter:fulmar_pay_chest"
+			}
+			id: "4C9F0CC2A0A50DDD"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "11AF241909D6B1A6"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A54893672D4CCF2"
+					type: "xp"
+					xp: 80
+				}
+				{
+					auto: "invisible"
+					command: "/effect give @p minecraft:luck 1800 0 true"
+					elevate_perms: true
+					id: "1E4FD5ED52E10D29"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/back_pay"
+					criterion: ""
+					id: "596B8D14D70762E7"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3849CF45B229DBC6"]
+			icon: {
+				id: "minecraft:spruce_boat"
+			}
+			id: "6AB666094C806983"
+			optional: true
+			rewards: [ ]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/fulmar_boarded"
+					criterion: ""
+					id: "5FF6EB63206DD45C"
+					type: "advancement"
+				}
+			]
+			x: 2.6d
+			y: -8.7d
+		}
+		{
+			dependencies: ["6AB666094C806983"]
+			icon: {
+				id: "simulated:rope_winch"
+			}
+			id: "57D1B5735DFDC1F4"
+			optional: true
+			rewards: [
+				{
+					count: 12
+					id: "5BE1F32792FC717F"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/whiteout_rescued"
+					criterion: ""
+					id: "6A8CB7EC05DFE340"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -8.7d
+		}
+		{
+			dependencies: ["16F62C340B47086D"]
+			icon: {
+				id: "longwinter:ember_eel"
+			}
+			id: "5B393D2CF734486B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "349429A6E5829539"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "571C2A89FA12019A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/bestiary_ember_eel"
+					criterion: ""
+					id: "5C56AC49BD3D24D3"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["41C42D94C7758AF3"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "0637315092F1B9A6"
+			optional: true
+			rewards: [
+				{
+					id: "71763658FDCA4142"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "3FEBCC808052EB1B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/glimpse_3"
+					criterion: ""
+					id: "34D66C462BEC4EDD"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: -4.0d
+		}
+	]
+}

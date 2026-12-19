@@ -1,0 +1,12 @@
+name = "AnimatedHearts-2.4.0-NeoForge"
+filename = "AnimatedHearts-2.4.0-NeoForge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r6I4V7U1/versions/gJ87dcUQ/AnimatedHearts-2.4.0-NeoForge.jar"
+hash-format = "sha512"
+hash = "4072ab0ab7da1cea787e2f2eb18a6152ca10e3dbb8b429e2da4872771819af2b91f0b121959250fd265567f45031b2b13692aa5bfc2227fe04ade058a5cd4608"
+
+[update.modrinth]
+mod-id = "r6I4V7U1"
+version = "gJ87dcUQ"

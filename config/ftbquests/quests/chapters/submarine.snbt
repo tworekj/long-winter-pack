@@ -1,0 +1,339 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "submarine"
+	group: ""
+	icon: {
+		id: "create_submarine:ballast_tank"
+	}
+	id: "61D2C0D085526022"
+	images: [
+		{
+			height: 17.5d
+			image: "longwinter:textures/quest/bg_submarine.png"
+			rotation: 0.0d
+			width: 39.6667d
+			x: 12.0d
+			y: 0.5d
+			corner: false
+		}
+	]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["762BEC36690D818D" "609BF89217484019"]
+			icon: {
+				id: "create_submarine:pressure_goggles"
+			}
+			id: "753838124176071A"
+			optional: true
+			rewards: [
+				{
+					id: "652E6B94AB173C55"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "31566B447B67EBD3"
+					item: {
+						count: 1
+						id: "create_submarine:pressure_goggles"
+					}
+					type: "item"
+				}
+				{
+					id: "31F73CE0FD99BB07"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["753838124176071A"]
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "0C74BB2BBA0C7EDF"
+			optional: true
+			rewards: [
+				{
+					id: "77918DAC89B2A3D3"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "44138A2872F00353"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7AD7BBCE89C8AC"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["753838124176071A"]
+			icon: {
+				id: "create_submarine:submarine_propeller"
+			}
+			id: "69627CB6EBA0C199"
+			optional: true
+			rewards: [
+				{
+					id: "052CB5E09D2F7601"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 4L
+					id: "0FE1E9D2D5EA7376"
+					item: {
+						count: 1
+						id: "create_submarine:submarine_propeller"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0C74BB2BBA0C7EDF"]
+			icon: {
+				id: "create_submarine:electrolyzer"
+			}
+			id: "2A4299F94116D91A"
+			optional: true
+			rewards: [
+				{
+					id: "0B47D05EE9EEE163"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "763F8685784AA393"
+					item: {
+						count: 1
+						id: "create_submarine:electrolyzer"
+					}
+					type: "item"
+				}
+				{
+					id: "6C792EF23551A2EC"
+					item: {
+						count: 1
+						id: "create_submarine:oxygene_diffuser"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0C74BB2BBA0C7EDF"]
+			icon: {
+				id: "create_submarine:decompression_chamber"
+			}
+			id: "4C12250C51FA15D7"
+			optional: true
+			rewards: [
+				{
+					id: "6101DB0ED3A394B8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "74F956B8AE09FD60"
+					item: {
+						count: 1
+						id: "create_submarine:decompression_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["69627CB6EBA0C199" "2A4299F94116D91A" "4C12250C51FA15D7"]
+			icon: {
+				id: "create_submarine:barometer"
+			}
+			id: "07D647E652992E1F"
+			optional: true
+			rewards: [
+				{
+					id: "02BD556CC03CA307"
+					type: "xp"
+					xp: 160
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7907DB68CCA72756"
+					item: {
+						count: 1
+						id: "create_submarine:barometer"
+					}
+					type: "item"
+				}
+				{
+					id: "0AD39A0C827C0A03"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07D647E652992E1F"]
+			icon: {
+				id: "create_submarine:command_sub"
+			}
+			id: "4E539B04658FAFBB"
+			optional: true
+			rewards: [
+				{
+					id: "56E7A48E7AADD742"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "09DF828F5F232BD6"
+					item: {
+						count: 1
+						id: "create_submarine:command_sub"
+					}
+					type: "item"
+				}
+				{
+					id: "0D45818004583DED"
+					item: {
+						count: 1
+						id: "create_submarine:pump_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07D647E652992E1F"]
+			icon: {
+				id: "longwinter:barometer"
+			}
+			id: "447A7C5C6C7438DA"
+			optional: true
+			rewards: [
+				{
+					id: "1C7BEBC0C2E86D0E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/reef_charted"
+					criterion: ""
+					id: "78ED3BF90CC0B072"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["447A7C5C6C7438DA"]
+			icon: {
+				id: "create_submarine:barometer"
+			}
+			id: "5F9F75F3DD2DFFC4"
+			optional: true
+			rewards: [
+				{
+					id: "572AD5952B61C8C1"
+					type: "xp"
+					xp: 140
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/reef_dive"
+					criterion: ""
+					id: "683A70DD762392DD"
+					type: "advancement"
+				}
+			]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F9F75F3DD2DFFC4"]
+			icon: {
+				id: "longwinter:lantern_minnow"
+			}
+			id: "6A4C11AEC68C8AA8"
+			optional: true
+			rewards: [
+				{
+					id: "346770B03A7286F4"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "172A6F5B412E4E09"
+					item: {
+						count: 1
+						id: "longwinter:lantern_minnow"
+					}
+					type: "item"
+				}
+				{
+					id: "0ED19C3BB87A5ED2"
+					type: "checkmark"
+				}
+			]
+			x: 24.0d
+			y: 3.0d
+		}
+	]
+}

@@ -1,0 +1,12 @@
+name = "ftb-quests-neoforge-2101.1.27"
+filename = "ftb-quests-neoforge-2101.1.27.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8253/474/ftb-quests-neoforge-2101.1.27.jar"
+hash-format = "sha1"
+hash = "baf3a7f173d09c2b9800626109cf6ca5a52a6c19"
+
+[update.curseforge]
+project-id = 289412
+file-id = 8253474

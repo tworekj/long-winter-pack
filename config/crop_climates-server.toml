@@ -1,0 +1,209 @@
+[growth]
+	#Slowest a plant can ever grow (multiplier).
+	# Default: 0.005
+	# Range: 0.0 ~ 10.0
+	growthFloor = 0.005
+	#Fastest a plant can ever grow, at the dead centre of both bands.
+	# Default: 1.25
+	# Range: 0.0 ~ 10.0
+	growthMax = 1.25
+	#Exponent applied to the combined fit. 1.0 = proportional; >1 stacks extra punishment on top of falloff.
+	# Default: 1.0
+	# Range: 0.01 ~ 10.0
+	growthCurve = 1.0
+
+[blacklist]
+	#Blocks this mod never touches, whatever the crop_climate data says: they grow at vanilla speed, never wilt, and get no Soil Tester, Jade or tooltip growth readout. Block ids ("minecraft:wheat") or block tags ("#minecraft:saplings"). Takes effect when the config is saved, no restart needed.
+	blocks = []
+
+#Growth tiers shown by the Soil Tester, /cropclimates explain, the Alt tooltip and Jade, and used by the Thriving! and Desperate conditions advancements. Tiers are checked from thriving down; a plant is in the first tier whose threshold * growthMax its growth multiplier reaches, and in dead if it reaches none. Thresholds are fractions of growthMax, so changing growthMax moves every tier. name is the tier's word; tooltipName is the Alt tooltip's phrase for it.
+[verdicts]
+	#Text shown before the tier name in Jade, e.g. "Growth: thriving".
+	jadePrefix = "Health: "
+
+	[verdicts.thriving]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.92
+		# Range: 0.0 ~ 10.0
+		threshold = 0.92
+		name = "thriving"
+		tooltipName = "would thrive"
+
+	[verdicts.better]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.84
+		# Range: 0.0 ~ 10.0
+		threshold = 0.84
+		name = "healthy growth"
+		tooltipName = "would grow better than usual"
+
+	[verdicts.normal]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.68
+		# Range: 0.0 ~ 10.0
+		threshold = 0.68
+		name = "about normal"
+		tooltipName = "would grow about normally"
+
+	[verdicts.sluggish]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.4
+		# Range: 0.0 ~ 10.0
+		threshold = 0.4
+		name = "sluggish"
+		tooltipName = "would grow sluggishly"
+
+	[verdicts.struggling]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.16
+		# Range: 0.0 ~ 10.0
+		threshold = 0.16
+		name = "struggling"
+		tooltipName = "would struggle"
+
+	[verdicts.barelyAlive]
+		#Fraction of growthMax the growth multiplier must reach for this tier.
+		# Default: 0.048
+		# Range: 0.0 ~ 10.0
+		threshold = 0.048
+		name = "barely alive"
+		tooltipName = "would struggle to survive"
+
+	[verdicts.dead]
+		name = "effectively dead"
+		tooltipName = "would not survive"
+
+[tolerance]
+	#Halving distance in degrees F outside the temperature band.
+	# Default: 15.0
+	# Range: 0.01 ~ 1000.0
+	tempTolerance = 15.0
+	#Halving distance (0-1 scale) outside the humidity band.
+	# Default: 0.1
+	# Range: 0.001 ~ 1.0
+	moistTolerance = 0.1
+	#Multiplies both tolerances above, saplings only.
+	# Default: 1.3
+	# Range: 1.0 ~ 100.0
+	treeForgiveness = 1.3
+
+[misc]
+	#Flat multiplier applied when the crop cannot see the sky.
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	skyPenalty = 0.85
+	#Flat multiplier applied when a nether crop CAN see the sky. Nether crops take no skyPenalty.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	netherSkyPenalty = 0.7
+	#Moisture used for a biome that cannot be resolved at all (should not happen in practice).
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	defaultBiomeMoisture = 0.4
+	#Temperature unit for Soil Tester and Hygrometer reports when a player's own Cold Sweat unit preference cannot be read.
+	#Allowed Values: F, C
+	displayUnits = "F"
+
+[weather]
+	#Added to humidity for as long as rain is actually falling on a crop (or an outdoor Hygrometer). Roofs, glass included, and sealed greenhouses block it.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	rainHumidityShift = 0.15
+
+[regression]
+	#Whether plants far outside their bands slowly lose growth stages (saplings eventually die to a dead bush).
+	regressionEnabled = true
+	#A plant regresses only while its temperature or humidity fit is below this (1.0 = ideal; 0.25 is two halvings outside the band).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	regressionFitThreshold = 0.25
+	#Chance per failed governed random tick of losing one stage. 0.02 is roughly one stage per in-game hour.
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	regressionChance = 0.02
+
+[performance]
+	#Ticks a cached temperature reading stays valid. Also what lets day/night reach crops.
+	# Default: 200
+	# Range: > 1
+	tempCacheTtl = 200
+	#Temperature cells (4x8x4 blocks each) kept cached. At the cap, cells unused for a while are dropped first, then the least recently used half. Keep it above the number of cells with growing plants: an uncached cell over the read budget goes unscored. Roughly 100 bytes each.
+	# Default: 65536
+	# Range: > 1
+	tempCacheCap = 65536
+	#Fresh Cold Sweat temperature reads allowed per game tick; over budget uses a stale reading, and a cell with none yet is left unscored for that tick.
+	# Default: 12
+	# Range: > 1
+	tempReadsPerTick = 12
+	#Logged failures before climate growth disables itself for the session and reverts to vanilla.
+	# Default: 8
+	# Range: > 1
+	errorLimit = 8
+
+[greenhouse]
+	#Whether a Hygrometer in a sealed room turns it into a greenhouse whose humidity replaces the biome's.
+	greenhouseEnabled = true
+	#Together with greenhouseMaxHeight, sets the largest greenhouse: a room may hold at most (2 * radius + 1)^2 * height interior cells (air, water, crops - not walls), and never more than 262144 whatever these are set to. Bigger rooms read as too large. Only the cell count is capped; the room's shape is free.
+	# Default: 32
+	# Range: 1 ~ 1024
+	greenhouseMaxRadius = 32
+	#See greenhouseMaxRadius. Large spruce trees grow to a max of 32 blocks tall for reference. At most 383, one short of the world's height.
+	# Default: 34
+	# Range: 1 ~ 383
+	greenhouseMaxHeight = 34
+	#Smallest sealed room, in interior cells, that counts as a greenhouse.
+	# Default: 12
+	# Range: > 1
+	greenhouseMinVolume = 12
+	#Blocks scanned upward per sky test. Matches the hearth's own value.
+	# Default: 64
+	# Range: > 1
+	greenhouseSkyScan = 64
+	#Cells all greenhouse scans in a dimension may visit per tick. Large rooms finish over several ticks.
+	# Default: 2048
+	# Range: > 1
+	greenhouseCellsPerTick = 2048
+	#Ticks between routine rescans of a greenhouse, as a backstop to change detection.
+	# Default: 1200
+	# Range: > 20
+	greenhouseRescanInterval = 1200
+	#Ticks between retries for a Hygrometer that is not in a sealed room. One in a space too large for a greenhouse does not retry; it waits for a shift-right-click.
+	# Default: 600
+	# Range: > 20
+	greenhouseUnsealedRetryInterval = 600
+	#Ticks to wait after a block changes in or around a greenhouse before rescanning, so a burst of changes costs one scan.
+	# Default: 20
+	# Range: > 1
+	greenhouseChangeDelay = 20
+	#Scale applied to net water/lava/desiccant/humidifier weight before dividing by the room's interior size (walls not counted) and adding to biome humidity. Water/humidifier +1, desiccant -1, lava -3. Sources in the walls still count.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	humidityBlockMultiplier = 4.0
+	#With Create installed: how many humidifiers an encased fan blowing through water (splashing) counts as at full speed (256 RPM), scaled down linearly with its speed. It counts while its splashing air crosses the greenhouse - from inside it or from its wall - pushing or pulling.
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	createSplashingFanWeight = 10.0
+	#With Create installed: how many desiccants an encased fan blowing through lava (blasting) counts as at full speed (256 RPM), scaled down linearly with its speed, the same way.
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	createBlastingFanWeight = 10.0
+	#With Create installed: how many desiccants an encased fan blowing through fire or a lit campfire (smoking) counts as at full speed (256 RPM), scaled down linearly with its speed, the same way. Half a blasting fan by default.
+	# Default: 5.0
+	# Range: 0.0 ~ 1000.0
+	createSmokingFanWeight = 5.0
+	#Humidity at/above which water drips from a greenhouse's ceiling.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	greenhouseDripHumidity = 0.9
+	#Drips per second for every 100 interior cells of a greenhouse at/above the drip humidity, falling from random spots on its ceiling. Only spawned with a player nearby.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	greenhouseDripRate = 0.5
+	#Humidity at/below which dust drifts up off a greenhouse's floor.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	greenhouseDustHumidity = 0.1
+	#Dust motes per second for every 100 interior cells of a greenhouse at/below the dust humidity, rising slowly from random spots on its floor. Only spawned with a player nearby.
+	# Default: 0.25
+	# Range: 0.0 ~ 100.0
+	greenhouseDustRate = 0.25

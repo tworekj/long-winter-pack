@@ -1,0 +1,71 @@
+#Cold from the weather, added to Cold Sweat's world temperature while you are under open sky.
+#A roof of any kind stops it, also a roof on a ship. Values are in degrees Fahrenheit.
+[storm]
+	enabled = true
+	#Chill while it rains (in a biome where it rains, not snows).
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	rainChill = 5.0
+	#Chill while it snows.
+	# Default: 6.0
+	# Range: 0.0 ~ 100.0
+	snowfallChill = 6.0
+	#Extra chill during a thunderstorm (a blizzard where it snows, half of this where it rains).
+	# Default: 18.0
+	# Range: 0.0 ~ 100.0
+	blizzardChill = 18.0
+
+#Effects from Starcatcher's Delight dishes. Better fish give stronger effects.
+[dishes]
+	enabled = true
+
+#The overworld's weather schedule, in real minutes (a Minecraft day is 20).
+#Clear breaks and snowfalls alternate; some snowfalls have a blizzard in the middle.
+#Set enabled = false to leave the weather to vanilla or another mod.
+[weather]
+	enabled = true
+	#Length of a full day and night in real minutes (vanilla: 20). 0 leaves it to vanilla or /neoforge day.
+	# Default: 40.0
+	# Range: 0.0 ~ 600.0
+	dayLengthMinutes = 40.0
+	# Default: 15.0
+	# Range: 0.5 ~ 600.0
+	clearMinutesMin = 15.0
+	# Default: 35.0
+	# Range: 0.5 ~ 600.0
+	clearMinutesMax = 35.0
+	# Default: 12.0
+	# Range: 2.0 ~ 600.0
+	snowMinutesMin = 12.0
+	# Default: 22.0
+	# Range: 2.0 ~ 600.0
+	snowMinutesMax = 22.0
+	#Chance that a snowfall has a blizzard in it.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	blizzardChance = 0.35
+	# Default: 6.0
+	# Range: 1.0 ~ 600.0
+	blizzardMinutesMin = 6.0
+	# Default: 12.0
+	# Range: 1.0 ~ 600.0
+	blizzardMinutesMax = 12.0
+
+#Farm animals (entity tag longwinter:needs_warmth_to_breed) only breed where it is at least this warm (°F, Cold Sweat).
+#Fires, furnaces and blaze burners warm a barn. Set to -1000 to turn this off.
+[animals]
+	# Default: 45.0
+	# Range: -1000.0 ~ 200.0
+	breedMinTemperature = 45.0
+
+#Wind adds cold according to nearby shelter and, when available, Living Wind's local strength.
+[wind]
+	enabled = true
+	#Maximum wind chill in degrees Fahrenheit.
+	# Default: 8.0
+	# Range: 0.0 ~ 50.0
+	maxChillF = 8.0
+	#How far to check for surrounding shelter, in blocks.
+	# Default: 6.0
+	# Range: 2.0 ~ 16.0
+	shelterRange = 6.0

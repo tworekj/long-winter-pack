@@ -1,0 +1,43 @@
+#Cold outside, warm inside. All of these read one warmth value: Cold Sweat's world temperature where you stand
+#(snowfall, wind through gaps, fires and hearths included), smoothed over a few seconds. Visual and sound only.
+[coldwarmth]
+	#Living Horizons colour grading leans cool and grey in the open cold and warm amber by a fire.
+	#Does nothing while a shader pack is on or Living Horizons grading is off.
+	colorGrade = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	colorGradeStrength = 1.0
+	#Cold Sweat's frost at the screen edges starts early and creeps in with exposure, and melts away slowly
+	#when you warm up. Cold Sweat's own "Freezing Overlay Opacity" still scales it.
+	frostCreep = true
+	#A few drips run down the screen while the frost melts.
+	frostDrips = false
+	#Living Horizons breath follows how cold you actually are: thick in a storm, none by a fire.
+	#Needs Living Horizons with airParticles on.
+	breath = true
+	#Other players and villagers breathe out in the cold too.
+	breathOthers = true
+	#See your own breath in first person: small, faint puffs at chin height that sink away below the view.
+	breathFirstPerson = true
+	#Soft crackle near lit campfires, fires, furnaces, fireplaces and Cold Sweat hearths.
+	firesideCrackle = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	firesideVolume = 1.0
+	#Wind whistles through a gap facing the wind when you are inside.
+	whistlingGaps = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	whistleVolume = 1.0
+	#Deep groans and cracks from large sheets of ice, more at night.
+	creakingSeaIce = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	seaIceVolume = 1.0
+	#First-person hands and held items tremble when you are cold. Visual only.
+	numbHands = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	numbHandsStrength = 1.0
+	#A quiet exhale when you come in from the cold.
+	exhale = true

@@ -1,0 +1,235 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw12"
+	group: ""
+	icon: {
+		id: "minecraft:nautilus_shell"
+	}
+	id: "097D70BBED309360"
+	images: [
+		{
+			height: 16.3333d
+			image: "longwinter:textures/quest/bg_nw12.png"
+			rotation: 0.0d
+			width: 32.6667d
+			x: 9.0d
+			y: -2.0d
+			corner: false
+		}
+	]
+	order_index: 12
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["59410E7F662E5C72"]
+			icon: {
+				id: "minecraft:salmon"
+			}
+			id: "54D9D2E021B82306"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "56F3A2AB4DDC5664"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/return_charter"
+					criterion: ""
+					id: "525C629FD1BC02C1"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["216DB923BD20B787"]
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "5737FF6309582FCE"
+			rewards: [
+				{
+					id: "05861CE99F5D74C7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/warm_road"
+					criterion: ""
+					id: "6C9B1E7A2CAFE555"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5737FF6309582FCE"]
+			icon: {
+				id: "minecraft:jungle_sapling"
+			}
+			id: "3CBA9A3EF6D851D4"
+			rewards: [
+				{
+					id: "30B385F373F72D37"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/ternholm_found"
+					criterion: ""
+					id: "0D709E0C366FDE2F"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CBA9A3EF6D851D4"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "64E2C4E5354E9138"
+			rewards: [
+				{
+					count: 4
+					id: "6E9E936B8A4ECFBD"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "12A89AB57E701E6E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/ternholm_lit"
+					criterion: ""
+					id: "75F79CA44DAB9EE4"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64E2C4E5354E9138"]
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "48B26BA2C8E0F242"
+			rewards: [
+				{
+					count: 12
+					id: "079C83087C241FB2"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6CCE1D6ED2A9011E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/ternholm_trade"
+					criterion: ""
+					id: "5A0912DA10E188C4"
+					type: "advancement"
+				}
+			]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48B26BA2C8E0F242"]
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "59410E7F662E5C72"
+			rewards: [
+				{
+					id: "69BEAD125728FF18"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "4D2EEBB988062135"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/southern_home"
+					criterion: ""
+					id: "73D66E1B7A872B7F"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5737FF6309582FCE"]
+			icon: {
+				id: "longwinter:southern_bluefin"
+			}
+			id: "398213AB3C377D99"
+			optional: true
+			rewards: [
+				{
+					id: "29A04D1DF4FF38C9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/bestiary_southern_bluefin"
+					criterion: ""
+					id: "5D36FC61D34B47BF"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -4.0d
+		}
+	]
+}

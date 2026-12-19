@@ -1,0 +1,158 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nws"
+	group: ""
+	icon: {
+		id: "starcatcher:message_in_a_bottle"
+	}
+	id: "52DD9D546A1244D9"
+	images: [
+		{
+			height: 20.1133d
+			image: "longwinter:textures/quest/bg_nws.png"
+			rotation: 0.0d
+			width: 20.5333d
+			x: 0.0d
+			y: -0.38d
+			corner: false
+		}
+	]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "01F061D6213F07F5"
+			invisible: true
+			rewards: [
+				{
+					id: "42B9A748074BCD01"
+					item: {
+						count: 1
+						id: "starcatcher_delight:weather_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "4D5C6EB62ED92C96"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:secret/eye_of_the_storm"
+					criterion: ""
+					id: "6809FB9F7CCA84AA"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "starcatcher_delight:weather_soup"
+			}
+			id: "2693FECA12F7B5E9"
+			invisible: true
+			rewards: [
+				{
+					id: "54150E09610CCF09"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:secret/storm_caller"
+					criterion: ""
+					id: "5B4B550E58D712B6"
+					type: "advancement"
+				}
+			]
+			x: 3.8d
+			y: -1.24d
+		}
+		{
+			icon: {
+				id: "starcatcher:message_in_a_bottle"
+			}
+			id: "1E044C61BEB35A93"
+			invisible: true
+			rewards: [
+				{
+					id: "65177CFE41CA5C8C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:secret/message_in_a_bottle"
+					criterion: ""
+					id: "4A1BB7F9AC155909"
+					type: "advancement"
+				}
+			]
+			x: 2.35d
+			y: 3.24d
+		}
+		{
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "1C4F58356247A7FB"
+			invisible: true
+			rewards: [
+				{
+					id: "4916BD4E1B29ACBC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:secret/all_pages"
+					criterion: ""
+					id: "5FF83054EFD384E8"
+					type: "advancement"
+				}
+			]
+			x: -2.35d
+			y: 3.24d
+		}
+		{
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "34AF86F96E2A0083"
+			invisible: true
+			rewards: [
+				{
+					id: "5BF4112C7432E51E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:secret/fulmar_harpoon"
+					criterion: ""
+					id: "371F1D1F0C89756D"
+					type: "advancement"
+				}
+			]
+			x: -3.8d
+			y: -1.24d
+		}
+	]
+}

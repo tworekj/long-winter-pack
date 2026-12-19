@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "intensity": 130,
+  "frequency": 100,
+  "depth": 24,
+  "morningFog": true,
+  "alwaysFog": true,
+  "rainMist": true,
+  "swampMist": true,
+  "sunGlow": true,
+  "wisps": true,
+  "cave_fog": true,
+  "underwater": true
+}

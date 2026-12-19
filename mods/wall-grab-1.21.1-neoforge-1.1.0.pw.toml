@@ -1,0 +1,12 @@
+name = "wall-grab-1.21.1-neoforge-1.1.0"
+filename = "wall-grab-1.21.1-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9258/2/wall-grab-1.21.1-neoforge-1.1.0.jar"
+hash-format = "sha1"
+hash = "211e0fcff60325dfa497e4e9affe8a5a99dd6522"
+
+[update.curseforge]
+project-id = 1749801
+file-id = 9258002

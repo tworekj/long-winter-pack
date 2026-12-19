@@ -1,0 +1,641 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw5"
+	group: ""
+	icon: {
+		id: "minecraft:emerald"
+	}
+	id: "5068B206BEDE1F6E"
+	images: [
+		{
+			height: 20.4167d
+			image: "longwinter:textures/quest/bg_nw5.png"
+			rotation: 0.0d
+			width: 37.9167d
+			x: 6.75d
+			y: 3.75d
+			corner: false
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12CA1AB9353A8E41"]
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "1B74D5AF71509391"
+			rewards: [
+				{
+					count: 8
+					id: "7485AE981BA0BC84"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "25C4A67DA9121507"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5113131A44071E0F"
+					structure: "villager_fish_shop:fish_shop"
+					type: "structure"
+				}
+			]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12CA1AB9353A8E41"]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "1FAFA4CE6B36C8E3"
+			rewards: [
+				{
+					count: 8
+					id: "38B12CC339F4684F"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "268F5C478B76D52B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6F21DA5CC5E43F93"
+					item: {
+						count: 1
+						id: "minecraft:flower_banner_pattern"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2C72C5BE937E33AE"
+					structure: "joshie:village_ocean"
+					type: "structure"
+				}
+				{
+					advancement: "longwinter:story/met_mo"
+					criterion: ""
+					id: "549534336F103E6E"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B74D5AF71509391"]
+			icon: {
+				id: "starcatcher:trophy_copper"
+			}
+			id: "445C0F0CB0D75D74"
+			rewards: [
+				{
+					count: 8
+					id: "09CF3185A22AD00E"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "4C00E7059DC2607F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6AB09606400E1641"
+					item: { count: 1, id: "starcatcher:trophy_copper" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "starcatcher:tournament_stand"
+			}
+			id: "1B788C209144B842"
+			optional: true
+			rewards: [
+				{
+					id: "4301809898AF3583"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "653FED8299CD15D4"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6185EA1E18983B6A"
+					item: {
+						count: 1
+						id: "minecraft:tide_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "36D8488BA50E15CC"
+					item: { count: 1, id: "starcatcher:tournament_stand" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["445C0F0CB0D75D74" "1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "starcatcher:trophy_iron"
+			}
+			id: "4B9D8C9D5CF90F81"
+			rewards: [
+				{
+					count: 16
+					id: "3E8267C711274F09"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "23E77EB6C11B8AED"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "7876C403F79C7A93"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "65E0AF217719EA28"
+					item: { count: 1, id: "starcatcher:trophy_iron" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "31D2BCF4A5049089"
+			optional: true
+			rewards: [
+				{
+					id: "734A02E3AA794875"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_auction"
+					criterion: ""
+					id: "67562CE1F9196285"
+					type: "advancement"
+				}
+			]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "starcatcher:ironjaw_herring"
+			}
+			id: "54F1DA5F47608C35"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "2E0EDDD6E5959AE0"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6B504E9A37C85305"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1C3DC2679EA61C8F"
+					item: {
+						count: 1
+						id: "minecraft:shaper_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "416D2CC9877561A0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "78BE71FC0978B773"
+					item: { count: 1, id: "starcatcher:ironjaw_herring" }
+					type: "item"
+				}
+				{
+					id: "4DCB295DB67B3797"
+					item: { count: 1, id: "starcatcher:silverfin_pike" }
+					type: "item"
+				}
+				{
+					id: "5455F19364321A30"
+					item: { count: 1, id: "starcatcher:black_eel" }
+					type: "item"
+				}
+				{
+					id: "59CB971E2B72259A"
+					item: { count: 1, id: "starcatcher:ghostly_pike" }
+					type: "item"
+				}
+				{
+					id: "6907E236695AC0DE"
+					item: { count: 1, id: "starcatcher:silverveil_perch" }
+					type: "item"
+				}
+				{
+					id: "2C4D5BB918131742"
+					item: { count: 1, id: "starcatcher:cryospine" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1B74D5AF71509391"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "6F79DCE73E2A8F65"
+			optional: true
+			rewards: [
+				{
+					id: "05CF4436C6ACC7F4"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "61E58A49F997C429"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6D0AE7BED0F9F6F9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 48L
+					id: "060E0FB961D8DA2A"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["31D2BCF4A5049089"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "1DB4ABCBB9A3FBE2"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "5A0619318480EF3F"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "494B5F3D1FB49671"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3BEE41EAACAE2DB7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_auction"
+					criterion: ""
+					id: "1EA396364EF5E3FF"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "longwinter:grappling_hook"
+			}
+			id: "4B26C13FAA2C61D4"
+			optional: true
+			rewards: [
+				{
+					id: "035AD0D4B27D14DD"
+					item: {
+						count: 1
+						id: "longwinter:grappling_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "1FB1F018C325F729"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/raid_held"
+					criterion: ""
+					id: "50AC02ADF10EDAEB"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B26C13FAA2C61D4"]
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "66F0E2A8A828233E"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6074A32BA46217BA"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "68998363C7C6C30F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/raid_held_3"
+					criterion: ""
+					id: "49CB7E858013F394"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["66F0E2A8A828233E"]
+			icon: {
+				id: "longwinter:holm_key"
+			}
+			id: "06F02A9FA74F77A1"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "6DE8E8F3C88AA0DD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2C06A306BE479ED9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/raid_end"
+					criterion: ""
+					id: "2CED5FAE0DC6F8F3"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "longwinter:shutter_lantern"
+			}
+			id: "522EC5FA5FD98478"
+			optional: true
+			rewards: [
+				{
+					id: "25CB5720266BD89A"
+					item: {
+						count: 1
+						id: "longwinter:shutter_lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "40F2AC82A26835CA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/rl_met"
+					criterion: ""
+					id: "23214C5A5F134E13"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["522EC5FA5FD98478"]
+			icon: {
+				id: "longwinter:company_crate"
+			}
+			id: "11EFA1A329FD68E6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "0DD16841E3D18D04"
+					item: {
+						count: 1
+						id: "longwinter:ship_lamp"
+					}
+					type: "item"
+				}
+				{
+					id: "32D8171761F2AD42"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/rl_1"
+					criterion: ""
+					id: "2D78EF567A51B4B9"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11EFA1A329FD68E6"]
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "3D1604147F97D913"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "09594C715BC217B2"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+				{
+					id: "071AE93FED13C15C"
+					type: "xp"
+					xp: 90
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/rl_2"
+					criterion: ""
+					id: "0523D22D65B6365D"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D1604147F97D913"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "7E4D2943CA95DDA5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2A7AAD4A34286F80"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "1A1353D5BF3957D8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/rl_3"
+					criterion: ""
+					id: "75EC6283F447BB12"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+}

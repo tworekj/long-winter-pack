@@ -1,0 +1,324 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "casino"
+	group: ""
+	icon: {
+		id: "longwinter:mo_chip"
+	}
+	id: "3731CE12B830EDBD"
+	images: [
+		{
+			height: 21.0d
+			image: "longwinter:textures/quest/bg_casino.png"
+			rotation: 0.0d
+			width: 26.8333d
+			x: 6.5d
+			y: 0.0d
+			corner: false
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "7644329F4CC6E56B"
+			rewards: [
+				{
+					count: 10
+					id: "26C7FE50356F3ACC"
+					item: {
+						count: 1
+						id: "longwinter:mo_chip"
+					}
+					type: "item"
+				}
+				{
+					id: "6083DBE95B6FAA2F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_idea"
+					criterion: ""
+					id: "65A89582BAFDE7D4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7644329F4CC6E56B"]
+			icon: {
+				id: "minecraft:jukebox"
+			}
+			id: "2368BCE7581BE5A5"
+			rewards: [
+				{
+					count: 8
+					id: "2DDC153EE8CCF5B0"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1F34F439C1325D1B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_slot"
+					criterion: ""
+					id: "48E9CDFE30723E6E"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7644329F4CC6E56B"]
+			icon: {
+				id: "minecraft:green_carpet"
+			}
+			id: "7CF37DA0D3353C19"
+			rewards: [
+				{
+					id: "7496D21EF6BB2012"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_double"
+					criterion: ""
+					id: "773702AF966C688A"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7644329F4CC6E56B"]
+			icon: {
+				id: "longwinter:drift_crate"
+			}
+			id: "13C82D5D7C1E9E81"
+			rewards: [
+				{
+					id: "376C4A7893CB206D"
+					item: {
+						count: 1
+						id: "longwinter:lucky_crate"
+					}
+					type: "item"
+				}
+				{
+					id: "1685D106A30A1C77"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_crates"
+					criterion: ""
+					id: "27732F3D407ED94D"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7644329F4CC6E56B"]
+			icon: {
+				id: "minecraft:lectern"
+			}
+			id: "3F8BDB3F5163975C"
+			rewards: [
+				{
+					id: "21B01E1B99021EFB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_derby"
+					criterion: ""
+					id: "5665211F254CDC33"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7644329F4CC6E56B"]
+			icon: {
+				id: "minecraft:warped_fungus_on_a_stick"
+			}
+			id: "0557452F5F5E50B4"
+			rewards: [
+				{
+					id: "5F9C4B6C8ACA514D"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "6EA0DCB869F3889D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_striders"
+					criterion: ""
+					id: "52DF45B6D357FE9E"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2368BCE7581BE5A5" "7CF37DA0D3353C19" "13C82D5D7C1E9E81" "3F8BDB3F5163975C" "0557452F5F5E50B4"]
+			icon: {
+				id: "minecraft:firework_rocket"
+			}
+			id: "5319E093B1598DE3"
+			rewards: [
+				{
+					count: 16
+					id: "66DF6C4CDE1D86B9"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0FEC223A918EF12B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_open"
+					criterion: ""
+					id: "56B218D2E5877B96"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5319E093B1598DE3"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "5EAE70D47D3172BC"
+			optional: true
+			rewards: [
+				{
+					id: "4F964B297A5420C1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_jackpot"
+					criterion: ""
+					id: "5A86B3FF976CF720"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5319E093B1598DE3"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "0A3AABEEE9F6BD85"
+			optional: true
+			rewards: [
+				{
+					id: "256CC4674FB68978"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_dice"
+					criterion: ""
+					id: "05F0B21799519939"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5319E093B1598DE3"]
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "6E2992B31C114989"
+			optional: true
+			rewards: [
+				{
+					id: "653E16E2289B68DC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/casino_lottery"
+					criterion: ""
+					id: "0B388BCF86E807B1"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: 2.0d
+		}
+	]
+}

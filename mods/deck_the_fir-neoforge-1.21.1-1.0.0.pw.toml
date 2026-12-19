@@ -1,0 +1,12 @@
+name = "deck_the_fir-neoforge-1.21.1-1.0.0"
+filename = "deck_the_fir-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10211/578/deck_the_fir-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "b15b49cec0f9a1c3f597f162986814c81ed5f70e"
+
+[update.curseforge]
+project-id = 1866910
+file-id = 10211578

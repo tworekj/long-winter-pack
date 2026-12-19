@@ -1,0 +1,12 @@
+name = "Clavis-NEOFORGE-0.2.10+1.21.1"
+filename = "Clavis-NEOFORGE-0.2.10+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y9Xnig6p/versions/OHyClNyr/Clavis-NEOFORGE-0.2.10%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d57c427649b56cfdb476c59754f4be4c4de0b9f67fd3a171a50f931f7ecd43a6c60d685e9affffa2483eeb8f747170989cb9134e4a56930f3254d5b014bdf4ec"
+
+[update.modrinth]
+mod-id = "y9Xnig6p"
+version = "OHyClNyr"

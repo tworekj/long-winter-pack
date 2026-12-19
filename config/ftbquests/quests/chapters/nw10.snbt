@@ -1,0 +1,229 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nw10"
+	group: ""
+	icon: {
+		id: "longwinter:lighthouse_lamp"
+	}
+	id: "2D753FD647162F5A"
+	images: [
+		{
+			height: 25.6667d
+			image: "longwinter:textures/quest/bg_nw10.png"
+			rotation: 0.0d
+			width: 18.6667d
+			x: 3.0d
+			y: 3.0d
+			corner: false
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	hide_quest_until_deps_complete: true
+	quests: [
+		{
+			dependencies: ["0C91AE272B129526"]
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "413B64F3730F0DCB"
+			rewards: [
+				{
+					id: "63B4C3DCA4DD68D2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/camp_found"
+					criterion: ""
+					id: "35B0AEF605BAFBE0"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["413B64F3730F0DCB"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "2B06CE24A70A07FD"
+			rewards: [
+				{
+					id: "441EBFE1C4F1BDDB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/camp_lit"
+					criterion: ""
+					id: "2920D1DBCC724359"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["413B64F3730F0DCB"]
+			icon: {
+				id: "longwinter:brazier"
+			}
+			id: "3B0D3FDD2D43870D"
+			rewards: [
+				{
+					id: "72996B3CBE993B1F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "723EF86CA6F72D8B"
+					item: { count: 1, id: "longwinter:brazier" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["413B64F3730F0DCB"]
+			icon: {
+				id: "longwinter:kings_head"
+			}
+			id: "4CCBA06EBFE97F0B"
+			rewards: [
+				{
+					id: "1069F1031F16D346"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7F1EC1B4DDF0D292"
+					item: { count: 1, id: "longwinter:kings_head" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["413B64F3730F0DCB"]
+			icon: {
+				id: "simulated:rope_winch"
+			}
+			id: "75052F2851C2B78E"
+			rewards: [
+				{
+					id: "59DCC7E92BE3A0CB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "487B40FA38FCD54F"
+					item: { count: 1, id: "simulated:rope_winch" }
+					type: "item"
+				}
+				{
+					advancement: "longwinter:story/winch_tested"
+					criterion: ""
+					id: "5130EFA031666839"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["413B64F3730F0DCB"]
+			icon: {
+				id: "longwinter:harpoon"
+			}
+			id: "7C7FE1C711D044C4"
+			rewards: [
+				{
+					id: "56CA888C13F5B4DE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "1EE56AB0AF9FF382"
+					item: { count: 1, id: "longwinter:harpoon" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["75052F2851C2B78E" "7C7FE1C711D044C4" "3B0D3FDD2D43870D"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7BC3184893B5C36C"
+			rewards: [
+				{
+					id: "5054622598109693"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4D98BDF410D52EDF"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2B06CE24A70A07FD" "3B0D3FDD2D43870D" "4CCBA06EBFE97F0B" "75052F2851C2B78E" "7BC3184893B5C36C"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "75FB17002289034D"
+			rewards: [
+				{
+					id: "340200846F0C5858"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/spring"
+					criterion: ""
+					id: "7582AA6E95B60A34"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+}

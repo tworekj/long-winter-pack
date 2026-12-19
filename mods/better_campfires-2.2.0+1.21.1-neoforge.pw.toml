@@ -1,0 +1,12 @@
+name = "better_campfires-2.2.0+1.21.1-neoforge"
+filename = "better_campfires-2.2.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8212/790/better_campfires-2.2.0%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "0f9cf8c24345586d9ee16ccd676749ad23db183b"
+
+[update.curseforge]
+project-id = 996598
+file-id = 8212790

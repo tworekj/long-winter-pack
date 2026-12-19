@@ -1,0 +1,48 @@
+[recipes]
+	#Список ID предметов, для которых полностью убираются ВСЕ рецепты крафта
+	#(верстак, печь, кузница, стол зачарований-крафт и т.д. — любой тип рецепта,
+	#у которого результатом является этот предмет).
+	#Формат: "namespace:item_id", например "minecraft:netherite_ingot".
+	#Список применяется при старте сервера и при каждом /reload.
+	blockedItemIds = [
+		"legendarysurvivaloverhaul:heater",
+		"legendarysurvivaloverhaul:cooler",
+		"legendarysurvivaloverhaul:sewing_table",
+		"legendarysurvivaloverhaul:thermometer",
+		"legendarysurvivaloverhaul:seasonal_calendar",
+		"legendarysurvivaloverhaul:snow_helmet",
+		"legendarysurvivaloverhaul:snow_chestplate",
+		"legendarysurvivaloverhaul:snow_leggings",
+		"legendarysurvivaloverhaul:snow_boots",
+		"legendarysurvivaloverhaul:desert_helmet",
+		"legendarysurvivaloverhaul:desert_chestplate",
+		"legendarysurvivaloverhaul:desert_leggings",
+		"legendarysurvivaloverhaul:desert_boots",
+		"legendarysurvivaloverhaul:cooling_coat_1",
+		"legendarysurvivaloverhaul:cooling_coat_2",
+		"legendarysurvivaloverhaul:cooling_coat_3",
+		"legendarysurvivaloverhaul:heating_coat_1",
+		"legendarysurvivaloverhaul:heating_coat_2",
+		"legendarysurvivaloverhaul:heating_coat_3",
+		"legendarysurvivaloverhaul:thermal_coat_1",
+		"legendarysurvivaloverhaul:thermal_coat_2",
+		"legendarysurvivaloverhaul:thermal_coat_3",
+		"legendarysurvivaloverhaul:cold_string",
+		"legendarysurvivaloverhaul:warm_string",
+		"legendarysurvivaloverhaul:ice_fern_leaf",
+		"legendarysurvivaloverhaul:ice_fern_gold_leaf",
+		"legendarysurvivaloverhaul:ice_fern_seeds",
+		"legendarysurvivaloverhaul:ice_fern_gold",
+		"legendarysurvivaloverhaul:sun_fern_leaf",
+		"legendarysurvivaloverhaul:sun_fern_gold_leaf",
+		"legendarysurvivaloverhaul:sun_fern_seeds",
+		"legendarysurvivaloverhaul:sun_fern_gold",
+		"legendarysurvivaloverhaul:cold_resistance_ring",
+		"legendarysurvivaloverhaul:heat_resistance_ring",
+		"legendarysurvivaloverhaul:thermal_resistance_ring"
+	]
+
+[general]
+	#Язык сообщений мода в логе сервера/консоли.
+	##all locale en,ru
+	locale = "en"

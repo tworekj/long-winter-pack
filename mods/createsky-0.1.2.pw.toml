@@ -1,0 +1,12 @@
+name = "createsky-0.1.2"
+filename = "createsky-0.1.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9772/735/createsky-0.1.2.jar"
+hash-format = "sha1"
+hash = "f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce"
+
+[update.curseforge]
+project-id = 1809901
+file-id = 9772735

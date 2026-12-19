@@ -1,0 +1,12 @@
+name = "livestock-0.1.25"
+filename = "livestock-0.1.25.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10399/481/livestock-0.1.25.jar"
+hash-format = "sha1"
+hash = "afb9113276033d0d847144b6c5d0af0c8f28aecb"
+
+[update.curseforge]
+project-id = 1678044
+file-id = 10399481

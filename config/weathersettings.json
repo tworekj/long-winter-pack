@@ -1,0 +1,34 @@
+{
+  "skipWeatherOnSleep": {
+    // Whether to skip weather after sleeping: 
+    // Default:false
+    "skipWeatherOnSleep": false
+  },
+
+  "clearWeatherCommand": {
+    // Command for clean weather
+    "clearWeatherCommand": "weather clear"
+  },
+
+  "weatherEntries": {
+    // Weather entries, duration in seconds. Weight is the chance to be chosen out of the sum of all weights
+    "weatherEntries": [
+      {
+        "world": "minecraft:overworld",
+        "rain": {
+          "command": "weather rain",
+          "weight": 500,
+          "duration": 600,
+          "clearDuration": 600
+        },
+
+        "thunder": {
+          "command": "weather thunder",
+          "weight": 250,
+          "duration": 400,
+          "clearDuration": 600
+        }
+      }
+    ]
+  }
+}

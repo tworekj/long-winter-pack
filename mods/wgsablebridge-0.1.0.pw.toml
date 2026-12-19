@@ -1,0 +1,12 @@
+name = "wgsablebridge-0.1.0"
+filename = "wgsablebridge-0.1.0.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9958/730/wgsablebridge-0.1.0.jar"
+hash-format = "sha1"
+hash = "8ae5242d051baee284f96b08dcf567e8bb9f8c75"
+
+[update.curseforge]
+project-id = 1845657
+file-id = 9958730

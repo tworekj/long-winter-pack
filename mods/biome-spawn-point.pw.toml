@@ -1,0 +1,12 @@
+name = "biomespawnpoint-1.21.1-4.1"
+filename = "biomespawnpoint-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mtfbtanr/versions/WtWc9RGZ/biomespawnpoint-1.21.1-4.1.jar"
+hash-format = "sha512"
+hash = "6cd895cdda949b713c5c8f3bea36156878ab30bcee44fca3b5616737332146008fc8ee33284e1ace0e7e9eb95e160fc12446f217ac6712fc3bc2d4884a9eaa74"
+
+[update.modrinth]
+mod-id = "mtfbtanr"
+version = "WtWc9RGZ"

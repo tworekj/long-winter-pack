@@ -1,0 +1,23 @@
+#Food from the sea feeds you best. Food from land (meat, bread, crops) fills you less and keeps you full for
+#a shorter time, so a cow or wheat farm can't replace fishing. Drinks (tea, cocoa, cider) are not changed.
+#A list of every changed item is written to logs/longwinter-food.csv at startup.
+[food]
+	enabled = true
+	#Hunger points of land food are multiplied by this (at least 1 stays).
+	# Default: 0.6
+	# Range: 0.0 ~ 4.0
+	landNutrition = 0.6
+	#Saturation (how long you stay full) of land food is multiplied by this.
+	# Default: 0.4
+	# Range: 0.0 ~ 4.0
+	landSaturation = 0.4
+	#Saturation of cooked sea food and fish dishes is multiplied by this. Raw fish is not changed.
+	# Default: 1.1
+	# Range: 0.0 ~ 4.0
+	seaSaturation = 1.1
+	#Every food from these mods counts as sea food.
+	seaMods = ["starcatcher", "starcatcher_delight", "hybrid_aquatic", "hybrid_aquatic_starcatcher_compat"]
+	#A food whose id contains one of these words counts as sea food.
+	seaWords = ["fish", "cod", "salmon", "tuna", "shrimp", "prawn", "crab", "lobster", "squid", "calamari", "octopus", "kelp", "seaweed", "nori", "sushi", "nigiri", "maki", "seafood", "caviar", "roe", "eel", "clam", "oyster", "mussel", "scallop", "urchin", "jellyfish", "shark", "herring", "trout", "bass", "pike", "carp", "perch", "tropical", "pufferfish", "starcaught", "fillet"]
+	#Items never changed (drinks are found by themselves).
+	unchanged = ["minecraft:golden_apple", "minecraft:enchanted_golden_apple", "minecraft:chorus_fruit", "minecraft:honey_bottle", "minecraft:suspicious_stew"]

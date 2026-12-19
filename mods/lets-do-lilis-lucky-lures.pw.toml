@@ -1,0 +1,12 @@
+name = "letsdo-lilis_lucky_lures-neoforge-1.1.2"
+filename = "letsdo-lilis_lucky_lures-neoforge-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DMDVFZSF/versions/3YkYXI0C/letsdo-lilis_lucky_lures-neoforge-1.1.2.jar"
+hash-format = "sha512"
+hash = "8ae29172c74b576e608ec6f3879a97488f8df0784a751b1c34944c36feaff6dcd0d626f2d22ca65c09dc130bb2a50cd956c10c9395709f101df6b3964e5a3f17"
+
+[update.modrinth]
+mod-id = "DMDVFZSF"
+version = "3YkYXI0C"

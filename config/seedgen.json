@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "structures": true,
+  "trees": true,
+  "waterFeatures": true,
+  "distantTerrain": "FULL",
+  "extendedDistanceChunks": 1024,
+  "extendedDistance": false,
+  "realTerrainRadiusChunks": 64,
+  "shareSeedWithClients": true,
+  "serverGeneration": true,
+  "serverSeeds": {},
+  "realTerrain": true,
+  "defaultsFrom": 8
+}
