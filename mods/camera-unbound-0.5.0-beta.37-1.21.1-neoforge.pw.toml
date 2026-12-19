@@ -3,6 +3,6 @@ filename = "camera-unbound-0.5.0-beta.37-1.21.1-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://gist.githubusercontent.com/tworekj/773f24ef22acfbd3f71f20a702ef431a/raw/8f1b5ff6bf89e76e2a3657c08455fedea82ac3ee/camera-unbound-0.5.0-beta.37-1.21.1-neoforge.jar"
+url = "https://gist.githubusercontent.com/tworekj/773f24ef22acfbd3f71f20a702ef431a/raw/c70116eee7545c9b79c677f5caf5ebaf6510102a/camera-unbound-0.5.0-beta.37-1.21.1-neoforge.jar"
 hash-format = "sha1"
 hash = "78e33a43b0693927d5d3e11ef91d93f8d023523b"

@@ -1,7 +1,7 @@
 {
 	enabled: true,
 	editorPausesGame: false,
-	autoDetectCameraMode: true,
+	autoDetectCameraMode: false,
 	viewMode: "THIRD_PERSON",
 	useCrosshairForFirstPerson: true,
 	mirrorThirdPerson: false,
@@ -12,7 +12,7 @@
 	inventory: true,
 	containers: true,
 	allScreens: false,
-	disableFirstPerson: true,
+	disableFirstPerson: false,
 	disableThirdPerson: false,
 	enabledScreens: [
 		"net.minecraft.client.gui.screens.inventory.BookViewScreen",
@@ -127,8 +127,8 @@
 	avatarMaxYawOffset: 40,
 	avatarMaxPitchOffset: 25,
 	adjustAvatarForFrontView: true,
-	transitionDurationMs: 400,
-	transitionSkipPercentage: 0,
+	transitionDurationMs: 300,
+	transitionSkipPercentage: 15,
 	thirdPersonMouseSensitivityYaw: 0.01,
 	thirdPersonMouseSensitivityPitch: 0.01,
 	curvedScreenEnabled: false,
