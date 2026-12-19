@@ -406,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b096f5b23e4bf1bd941c79c5669bdb1bfa26d9914bd2b4d3fee0daf50e175ae4"
+hash = "dbe7810081afb9d1e3d3592c9b5fc648efdff8d5f8d6ef662578bfb5621b9927"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -582,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "33e349569709fd3d141cf05359f478c00d518fa46a12d2f7c033ac42c4296619"
+hash = "05fc87cbd35e40ca6e6b8357f7fedaea98354db53e5fad2c7afd5bc4b2ca4f06"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -638,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b05d1c28b6fd909cb8b8b1fbbb036e677288276d6565835600f0e0922acf0355"
+hash = "4f778cac19ed1b04bbd2c880d4d1087d5d3ba05c12ea61817e3b5955af5215b5"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -781,6 +781,10 @@ file = "config/longwinter-packs-enabled.txt"
 hash = "023d494e5f3a9c227ba69986b4188b81839e4af03b89eb02e810c7291f28573c"
 
 [[files]]
+file = "config/longwinter-rendertest.properties"
+hash = "bda6aa435a57d63cdfd1bf8c3630881dd57eaebf014a002c3b73e1281149a23b"
+
+[[files]]
 file = "config/lumevale-camera.json"
 hash = "9cf7838391d3ed86c1e3c36e58f46cceeb13932b04b09c52d97fd9adbd7242a8"
 
@@ -830,7 +834,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "aa102dec14db5754369b374dab12c6158cf6b0acd97d6c85057f471995193639"
+hash = "4f5457eeb29f1d62cd3da82484bb37f9d9f46e293800e15ee4f3a010d7c14445"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -870,7 +874,7 @@ hash = "59fc2ed643a5c368536c65ce67337edf788b527ce7af35be6106cf153c63a82e"
 
 [[files]]
 file = "config/physicsmod/physics_client_config.json"
-hash = "d84d8297763ecd3d322bd96a290d728abc1b075787fa3327f364eef2d8b9d4a2"
+hash = "f3cc8febf294d366516d5e04db0fd5d5def1e9ff274b9301ebfa74204ad84677"
 
 [[files]]
 file = "config/physicsmod/physics_cloth_config.json"
@@ -1747,8 +1751,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.133.pw.toml"
-hash = "2d8c4f685e9ba9ff8ab158909ccbe9fe919e988d1efbe45498261427ce6da119"
+file = "mods/longwinter-2.5.134.pw.toml"
+hash = "e66b180658e31e8a45fb3a99fcd84211db096e78d010009673a4342b1c76668b"
 metafile = true
 
 [[files]]
