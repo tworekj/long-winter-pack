@@ -398,7 +398,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e56f77c3a08b336e7fa52fd5a97dc0a39c0abaf476960bd1b9d2e4753fe62d00"
+hash = "30985f488938a0ea352e2f75c7877c07e3c41c228fbbc2b57ff13e73eba33a32"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -574,7 +574,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "dc74ac040cca12fe35c92f2922e19cb609858a34477898aeb145e454fa2ba3d5"
+hash = "a200bd6b96482d2909df913f21655146ef56cc4762441b20486ae0a20bb7b4f1"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -630,7 +630,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "16bcb86ef2eb337494e96cb0423e1a62e72f05e08f84f065e9a4c79747943732"
+hash = "7567318eedf44cb8ac8f9e9188cd2b1ec8b048438243e2b14d38481cc33a4bec"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -773,6 +773,10 @@ file = "config/longwinter-packs-enabled.txt"
 hash = "7c63ace7eb120fa795b62ab368dc446735e282473b08cdae17058059ade20de4"
 
 [[files]]
+file = "config/lumevale-camera.json"
+hash = "dbd9359b5f576f89c2d5279e5ca703bee1ab959dede73980ef7598265f65a72e"
+
+[[files]]
 file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
@@ -818,7 +822,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "cc239118bdca40471fed546aabf34f32df818456a082b370268845787885f507"
+hash = "64455cb854c75c2e3d9cbd8495e36eff5fdc04c46aad8aaa852f715cd723cc0b"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -1332,6 +1336,11 @@ hash = "f265329246879e3c55028086555f3bb253938f64befce1aa2d21e6afcebd29c4"
 metafile = true
 
 [[files]]
+file = "mods/camera-unbound-0.5.0-beta.37-1.21.1-neoforge.pw.toml"
+hash = "be9c7223ba844bab4943e0535bf9d148465807068219e70d084bcba5224da364"
+metafile = true
+
+[[files]]
 file = "mods/cameraoverhaul.pw.toml"
 hash = "451acf8d47b0745bd5d698e5473004a6644806095e06f213937da01accca3dfd"
 metafile = true
@@ -1721,7 +1730,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "6dbc32be4966411e38992cbdc052b11652d494e103a71b0d7216f06afd29507d"
+hash = "3ac2d998a3a74a862fc99c856599a20294308a46b41a7e9103c9922f0b22fac0"
 metafile = true
 
 [[files]]
@@ -1731,7 +1740,7 @@ metafile = true
 
 [[files]]
 file = "mods/longwinter-2.5.128.pw.toml"
-hash = "54cb69da6ff608be59f42e3ff218af8a4b7d4b7ab5eb4988b7f53600ead7fecb"
+hash = "16debb529bc3c82281b7b2194d706bb385a927013a70eaf76de137f0637a2f71"
 metafile = true
 
 [[files]]
@@ -1811,7 +1820,7 @@ metafile = true
 
 [[files]]
 file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1.pw.toml"
-hash = "d7ba190863f9dd9eeb28996056b7d30474f4b408a5dd1409a9fe7fa1ef9709d8"
+hash = "6d9c14daa6d71a1aa845175a419e4cbf5b263aadb87174d656f5b728ad9a79e5"
 metafile = true
 
 [[files]]
