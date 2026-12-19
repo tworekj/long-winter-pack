@@ -3,6 +3,6 @@ filename = "livinghorizons-neoforge-1.14.3-1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://gist.githubusercontent.com/tworekj/b0a20654c425f3a7e2b2e5b9a1415f6b/raw/433e74c10cbf3ce33403b374b835ad7ad7610c55/livinghorizons-neoforge-1.14.3-1.21.1.jar"
+url = "https://gist.githubusercontent.com/tworekj/b0a20654c425f3a7e2b2e5b9a1415f6b/raw/04b82b6363d8781d6e68485f62dc76d187e0cbe4/livinghorizons-neoforge-1.14.3-1.21.1.jar"
 hash-format = "sha1"
 hash = "1eef474c12fb62595c2d3c3534c073c4ba10d04c"
