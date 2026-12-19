@@ -1721,7 +1721,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "f7dbbab5adfa0238a76b296e2351641d844e7c9f97ad0730ba8d5a6b716ccfec"
+hash = "3ad0d796a55ffc6c17f813b304015ad412d6c313402823378d40e65b933dfb5e"
 metafile = true
 
 [[files]]
@@ -1730,8 +1730,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.126.pw.toml"
-hash = "ece80f7638d51f7dc83fa7f17336938fdc48aae04175e6d8fb8f0ee535f31ff3"
+file = "mods/longwinter-2.5.127.pw.toml"
+hash = "b1055a86a916e37b333cbc2ce21ffa05c1c4dc595c810c9cd4d878abc58e9439"
 metafile = true
 
 [[files]]
@@ -1811,7 +1811,7 @@ metafile = true
 
 [[files]]
 file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1.pw.toml"
-hash = "c8a0eeeba71df1564a8c92b73dcafd138e7c8299092799ea3deb0404502a7390"
+hash = "63d9c436e3d6c72b5aac9652cd5689bc2dd54a91ebfb33b8b6432ddf94363574"
 metafile = true
 
 [[files]]
