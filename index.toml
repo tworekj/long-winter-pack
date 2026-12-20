@@ -6,7 +6,7 @@ hash = "2ad4414185df13191b8e9247bacfa39d0a19d7c6b10769b03dc4d7fd8a456685"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "2db2d509f03d629d2fd218cf5cbf74cd037d61ef44ab42065a56ee4a7b8c79dd"
+hash = "a88ab51f548138fa28fdbf022e07b4feda1b6ae72fa6099b5cfa2651c6359fd7"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -406,7 +406,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "bd824fe00c91a4e093899743b22a872e5db34fbe80a66a28ceebf34daafc20fc"
+hash = "6ac042b04910d995be6662eb3ea34dd2076c98529fefd3088f76175f454bf7ad"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -582,7 +582,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "83eaab714e1b2c94ec737010a4119f50bb724769c2e939411b4401431887872b"
+hash = "048322117457727aae5b0a040b985c3a740764e69000da03c61e89b28b935450"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -638,7 +638,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d8454fbe325f42f9ccf747a8773f5909dfecaa4f6adc438f0a9a159bf41665d0"
+hash = "d787f2c49a14aec3c230d68958628ebdbcda1742dd0b271f25c4eccceed25ba1"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -762,7 +762,7 @@ hash = "18b4016645a01ca23dd45fc02b8b92405af47c0a0bfcdc9b5eeb89b8ce9329ab"
 
 [[files]]
 file = "config/longwinter-client.toml"
-hash = "24c25ec43e38b17a9bc499bc58c8fc9b2a98a426d448b0e25e2be926563057bf"
+hash = "7fef0ff0d0fd26e104e72d9b529c48e3d6a91b079cbc6034b121e1c0d153805e"
 
 [[files]]
 file = "config/longwinter-common.toml"
@@ -778,7 +778,7 @@ hash = "023d494e5f3a9c227ba69986b4188b81839e4af03b89eb02e810c7291f28573c"
 
 [[files]]
 file = "config/longwinter-rendertest.properties"
-hash = "bda6aa435a57d63cdfd1bf8c3630881dd57eaebf014a002c3b73e1281149a23b"
+hash = "a76fb65d4846d2aa3a57cfd6a2e5270e360550374043cef718238ed8e0fc3582"
 
 [[files]]
 file = "config/lumevale-camera.json"
@@ -830,7 +830,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "76a6f9125dcccbdb28a8bb1df718527876ac33cb6852a426b526235445597044"
+hash = "2bdb66e44c163965f5c2a2d07d964b1f138b22ac7a451b1e13e1393f5b79f996"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -1745,8 +1745,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.137.pw.toml"
-hash = "9e0bda759e19dba774e8c62253a9e39d584daf64af01002ed120ef2e80e350c6"
+file = "mods/longwinter-2.5.138.pw.toml"
+hash = "b378dcecf78498606da50cd615cbf40f4851369f7bfc2908689ab08bf584b154"
 metafile = true
 
 [[files]]

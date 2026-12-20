@@ -542,7 +542,7 @@ _version = 5
 				# Holes are most likely to appear when flying through unloaded terrain. 
 				# 
 				# Increasing the vanilla render distance increases the effectiveness of this setting.
-				overdrawPrevention = "-1.0"
+				overdrawPrevention = "0.6"
 				#
 				# If set to true the overdraw prevention radius will get closer
 				# to the camera when flying/moving quickly.

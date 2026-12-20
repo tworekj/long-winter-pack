@@ -1,11 +1,11 @@
 name = "Long Winter"
-version = "2.5.137"
+version = "2.5.138"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a4e6af2da8b75727d27db3b2076e1f413702af41596ef1e8e4d4bb8bdc43ced3"
+hash = "dd4b8a709978532a4c8ef69201e1cf2bcf82bfbff92ec08380ed87fa38b57f58"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,3 +1,6 @@
+#Snow haze renderer: "new" hazes water, glass, clouds and Distant Horizons terrain in their own shaders (2.5.138); "legacy" is the 2.5.137 screen pass. Switches live, for comparing.
+renderAir = "new"
+
 #Cold outside, warm inside. All of these read one warmth value: Cold Sweat's world temperature where you stand
 #(snowfall, wind through gaps, fires and hearths included), smoothed over a few seconds. Visual and sound only.
 [coldwarmth]
