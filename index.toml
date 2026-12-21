@@ -142,11 +142,11 @@ hash = "ba113e5910eb54f230affbbf638aee153b3d3b0d4d920f6df44d309b57fdc36a"
 
 [[files]]
 file = "config/coldsweat/entity.toml"
-hash = "8ac342a2ade0ee7ff4300ea4d030f2783df4c0e5449051ac40340a0a3f43b79a"
+hash = "12650267e2ae8e90494a4ef7f5be02e2b5a520bfa6d3e0bb5152da71513ef8ad"
 
 [[files]]
 file = "config/coldsweat/item.toml"
-hash = "180b40601d26e9b8def7262ef8257f52787c406cc09332ee324d00dd689b901c"
+hash = "f6f42b692002656d0c9002d01e2ac3595cc15df0755224b97a704a3585121e78"
 
 [[files]]
 file = "config/coldsweat/main.toml"
@@ -353,6 +353,18 @@ file = "config/ecologics-common.toml"
 hash = "7a196d3e3e6435eca30e8f76b03f16a5cc938cabfa20155612824fc5690d4c0a"
 
 [[files]]
+file = "config/embersatlas/client-defaults.json"
+hash = "f0402158a5b98690021d7cf5e1f7b71a6aed26d79fdd65b176db0cc14be62848"
+
+[[files]]
+file = "config/embersatlas/client.json"
+hash = "e07a999ebf06782d3b64e9cc31af75310463fd4be68de8d8fed49037b411a383"
+
+[[files]]
+file = "config/embersatlas/rules.json"
+hash = "76c9df03e71c9273196057dc6f2d166ae76bbec67c790182d133f8cb6da29685"
+
+[[files]]
 file = "config/emf_compat.json"
 hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 
@@ -406,7 +418,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "6ac042b04910d995be6662eb3ea34dd2076c98529fefd3088f76175f454bf7ad"
+hash = "8a8d62d1086ec45ee7e9cdba2e734748f7a162ab2db176a49d55e880a1cf8dfa"
 
 [[files]]
 file = "config/fallingtrees/client.json"
@@ -470,11 +482,11 @@ hash = "78a133d4c97c65c99efbbfa20561f5de1630d18230490a2552f47325d5b0e9a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jobs.snbt"
-hash = "ee0fac12d6d71a3830fc72610400c4cf37c795821656e1ad00455debcb48f06e"
+hash = "4ff0866a92c80bf53d3c259270a4c0f62d2d412ad1e0676cfd9b6a3bb741da2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw1.snbt"
-hash = "df5c17cc0d90ae1ac7603220b96604869f62c6c028c73f863684aaad10f40535"
+hash = "3a61f247b6490cb9f9e70d4c6e60b2bd49bcbd09f4feed6eafadea21abacf60e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw10.snbt"
@@ -490,27 +502,27 @@ hash = "04dcceaba6c093132032adfc572889266162cf671edefb6fe838fd78d8244ed9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw2.snbt"
-hash = "80bf3aad511ce1a9176652af91006b4cfdb1279e7e83a7a25519b4a4ff0bd564"
+hash = "a716ebe08df69318dac4be54cffb270b670e09568e2f0e45a8c03662d63983b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw3.snbt"
-hash = "26a8acfe2c74174e4686ed011efb3a703193fb10056911c10f89504fa3479898"
+hash = "dbc7ab57d5e1fba99fbd34667f3c3203b249716c56170ddc5d201ce70515b8f1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw4.snbt"
-hash = "ec09c466659ef82d1a4c1959ac6a2b8665d14dbf08e9942ff3b01f38f1838951"
+hash = "04cf4981a3b3a9b21586f892130b8f619eb554b1b4096c28cff63f322cdb41ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw5.snbt"
-hash = "dc45c50f9d9d679704b5756132ada4e15dea7b5924c8bc522e7ce5ae6a2e98b3"
+hash = "2344371f2be1f61cb96f5e1de3422659ef6953bf2b0bfde247838c3f1dfe497e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw6.snbt"
-hash = "73117f939b6d1d25e5df2ba64d840e08a09a58569da4c1a8b8073abbd80d4a58"
+hash = "1713c2103b5e2b2000947f3c8de27ddecb79f7a18279eb157619763c85f6756c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw7.snbt"
-hash = "28a1d9de70b0cc4490cf9939ef9933fab97919ecaf45f202f16cb775973bd8ba"
+hash = "f43afb658b234cd8248b7fc080c11a87c1009b5641626c7256b0be39a98580b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw8.snbt"
@@ -522,7 +534,7 @@ hash = "8aed3a4707ecd48d3c40d258a2792a4e556990ebdee9da8157057a71dd063a07"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nws.snbt"
-hash = "6aac86ae6728a01a17efb64caa6f706c7d852d74658aea29ebd32571c911254c"
+hash = "d7384c7a2b4c6a5f077487e6dc1e86ec2d38b91d6315bc078aca782867d833c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nwsf.snbt"
@@ -530,7 +542,7 @@ hash = "2a7b0274eaee90239b1ecd31b749173e4719976ae0f0bea6d98a45a9b5c4ef71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/submarine.snbt"
-hash = "17a8c5fc128902cfedd519bf97925c9d656a270c0ecdd526abc1b50587bde2f4"
+hash = "40dc3a77647aeda5edc8eccde5ef44d1657fe376e44ec41facfbfb8ee229ae1a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -538,7 +550,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8485f5a8935c82f45c1f97af4e5042332b4b7201a94314eefddebd7d739c8b5f"
+hash = "b8407b3bf6e55af9a1e0f4022f0282ad891763523d492988aaac69c6a154a515"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -582,7 +594,7 @@ hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "048322117457727aae5b0a040b985c3a740764e69000da03c61e89b28b935450"
+hash = "3076db4ee8e82bb84ca2b5180c7f239cdf00295bc07b63aa07b8d4eb429afa88"
 
 [[files]]
 file = "config/handson_fishing-server.toml"
@@ -622,7 +634,7 @@ hash = "8888710349af801c9af01916a07916f62c98b18900d8abc8ec9d0a635aa828e6"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+hash = "2855f4c1f0d4aa33a2bd1ae4e40f4bf17471d13759adbd6e2c0fceb2e8268d9b"
 
 [[files]]
 file = "config/immersive_melodies.json"
@@ -638,7 +650,35 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d787f2c49a14aec3c230d68958628ebdbcda1742dd0b271f25c4eccceed25ba1"
+hash = "57ae4c2b0e69a377bdb3b55932365f543faa92812d51e913178807f921f71e3d"
+
+[[files]]
+file = "config/jacaranda/jacaranda.json"
+hash = "4c9acc608276ecd170536814e1f32dca67ac5d9a48c7fb732a10505e7a77615e"
+
+[[files]]
+file = "config/jacaranda/screen.properties"
+hash = "be2f4f2165808d9442d38c64752c4b1220f7bfab38418e31368b697802ee1311"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "67fb176854cdfae5544861dc5adf279b5bf93723ee4dfbde438f818a75a2c06c"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "a484c50933222ae74227984a3fce77a4334e9ad0980d1494a10194150311e5fe"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "3b1b4d68b603c8bd065a03fe914633fa5deeccd6059f0b553b250db2ec205804"
 
 [[files]]
 file = "config/jamlib/known_suspicious_jars.txt"
@@ -717,6 +757,10 @@ file = "config/lambdynlights.toml"
 hash = "29d319c5ed180c87b5dbc88429b70d64afe197d0c0765924582376b9f474094e"
 
 [[files]]
+file = "config/last-world-panorama.json"
+hash = "c8fff37ad782f9e7763fee7988aa4ed4c1d5f8d936be6fc85c6d4994e28b7d1d"
+
+[[files]]
 file = "config/legendarysurvivaloverhaul-client.toml"
 hash = "29fb8a7839987888da0c324c5cb1e193e62bd1e4302871a37b998cfcc0655357"
 
@@ -746,7 +790,7 @@ hash = "e17118f8a3007e06b9de7f9ef6cd9239e21c59886eabd3f1fa34836b1fe8b98f"
 
 [[files]]
 file = "config/livinghorizons.json"
-hash = "f134f1bb48efa52a970eec3cc5a3fd5952aefc67f66d66f4d36c56ead5e5c270"
+hash = "3fe510810825d0b47ac2a70bf314892d58694e43d215463b6a662883db7bf828"
 
 [[files]]
 file = "config/livingwind-client.toml"
@@ -762,7 +806,7 @@ hash = "18b4016645a01ca23dd45fc02b8b92405af47c0a0bfcdc9b5eeb89b8ce9329ab"
 
 [[files]]
 file = "config/longwinter-client.toml"
-hash = "7fef0ff0d0fd26e104e72d9b529c48e3d6a91b079cbc6034b121e1c0d153805e"
+hash = "bb8260889036f580d70b848382ad2199e175f34f552cd21291b6d3f0b35a0eec"
 
 [[files]]
 file = "config/longwinter-common.toml"
@@ -774,7 +818,7 @@ hash = "bb42c1352a9354c7d2c1e2b26ae35bc82c9a55dc64c5663883a13c23ff6325d5"
 
 [[files]]
 file = "config/longwinter-packs-enabled.txt"
-hash = "023d494e5f3a9c227ba69986b4188b81839e4af03b89eb02e810c7291f28573c"
+hash = "21a32133d27497507c1c9291081a81e375e76fb7e8b197f9e490ef371eb71ab0"
 
 [[files]]
 file = "config/longwinter-rendertest.properties"
@@ -782,7 +826,7 @@ hash = "a76fb65d4846d2aa3a57cfd6a2e5270e360550374043cef718238ed8e0fc3582"
 
 [[files]]
 file = "config/lumevale-camera.json"
-hash = "ced4e8e0871409eda960183e7a974c807059007a16c5c6de30683428ef1f0571"
+hash = "6c0713f714a2a3d2912ace782c51d37ca97ceb64d294197f498dd05aa77d0af6"
 
 [[files]]
 file = "config/midnightlib.json"
@@ -830,7 +874,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "2bdb66e44c163965f5c2a2d07d964b1f138b22ac7a451b1e13e1393f5b79f996"
+hash = "f996e647d7bd874caab37996b504a00fe6e9115b6b7d1a2857852c61afc5db2b"
 
 [[files]]
 file = "config/pandalib/pandalib_config.json"
@@ -870,7 +914,7 @@ hash = "59fc2ed643a5c368536c65ce67337edf788b527ce7af35be6106cf153c63a82e"
 
 [[files]]
 file = "config/physicsmod/physics_client_config.json"
-hash = "baf86483ac65a5da6eb13344476f7e711ddb0901f5a48116a3238682b3fc75ce"
+hash = "c21569e32d32218fe06a8dbce208bfe52aac09f12dbb25acd6ddf13c4a4889f8"
 
 [[files]]
 file = "config/physicsmod/physics_cloth_config.json"
@@ -918,7 +962,7 @@ hash = "8b725507ccd0b2bf944b6dd3453796c409540e528a6c53d71e69b263bfb8a31d"
 
 [[files]]
 file = "config/punchy/menu_prefs.json"
-hash = "7c4a1c09fef6d1c9cf11e61f0934765bf05aae930d2a185b3b2abb4028855e7d"
+hash = "bff27e8c552fc665b850030730e3bad7db0788e3ddb4ed14081a07d9c47e0656"
 
 [[files]]
 file = "config/punchy/profiles/.active_profile"
@@ -1039,6 +1083,10 @@ hash = "881bbc22f4dd20b10358a0157fcabb2571ec94cb30918a651be135d489bcc68c"
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
 hash = "d8ebc5a26f6f4fc0d27c3746a3aa6ec8d2652873bd3cec6f254be1628f0472f7"
+
+[[files]]
+file = "config/softimprints/softimprints-client.toml"
+hash = "1056c91120cfad4efabc09c94ffbd8fdbcf9fcac8021606571bec97393cbd5a6"
 
 [[files]]
 file = "config/sound_physics_aeronautics/.spra-config-schema.properties"
@@ -1210,7 +1258,7 @@ hash = "78dd742fba0785a52a14931624394784010adad37da3498198b479a47956258d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "2e3bada2f4f4a4b67c0c4899c55f364ddec4c5bb57ba012417bbcbfd781efb04"
+hash = "9bdec312cd17cac530f00d76f016aee5a46daf1a358239d29cdcacb3da70a352"
 
 [[files]]
 file = "config/terralith.json"
@@ -1243,10 +1291,6 @@ hash = "6de4697bca70fee954442274510b32638fd0ffb7acc8b2f3a27ae89f75ed6363"
 [[files]]
 file = "config/voicechat/translations.properties"
 hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
-
-[[files]]
-file = "config/voicechat/voicechat-client.properties"
-hash = "19558200ad38ad339fbc3c9de4491f944bc24c3f8874a3801cd8a54e9f2e7f47"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -1349,11 +1393,6 @@ metafile = true
 [[files]]
 file = "mods/boatload.pw.toml"
 hash = "f265329246879e3c55028086555f3bb253938f64befce1aa2d21e6afcebd29c4"
-metafile = true
-
-[[files]]
-file = "mods/camera-unbound-0.5.0-beta.37-1.21.1-neoforge.pw.toml"
-hash = "be9c7223ba844bab4943e0535bf9d148465807068219e70d084bcba5224da364"
 metafile = true
 
 [[files]]
@@ -1503,6 +1542,11 @@ metafile = true
 [[files]]
 file = "mods/ecologics.pw.toml"
 hash = "8ffa7bc5804c03c6135b8f9ded65d2b55c8fa3672756be3fa0b1172cd80e7608"
+metafile = true
+
+[[files]]
+file = "mods/embers-atlas.pw.toml"
+hash = "a6a5062b3c8df2b93d719e1f48cf8c181e13a7307ca40a1273d143534b79c70e"
 metafile = true
 
 [[files]]
@@ -1670,6 +1714,16 @@ hash = "c0e6f59d8b13925f065899f6a027f361becd3e29cca2c9f949b03342ab024ef1"
 metafile = true
 
 [[files]]
+file = "mods/jacaranda.pw.toml"
+hash = "ea054c4b375ce24da1b578b8257862991cb31c869dad7643a37546e65e492943"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "ee19373b41e928f8a2aadf027cd64724a7d7f801e6b31a63ff6e20c30010e381"
+metafile = true
+
+[[files]]
 file = "mods/jamlib.pw.toml"
 hash = "b6d7b45068de7b72435f4669127a00f5ba05ba036d7114d2807b29263bb90b33"
 metafile = true
@@ -1705,6 +1759,11 @@ hash = "d279d65f1d5935cb98db01f62c1bff5fb76d2b95b836c5a2d742289737ff1423"
 metafile = true
 
 [[files]]
+file = "mods/last-world-panorama.pw.toml"
+hash = "60d5810cc32116b46abfc3b0031d29df4b98dc3d1c7fd6f9df31453f66025ba1"
+metafile = true
+
+[[files]]
 file = "mods/legendary-tooltips.pw.toml"
 hash = "064a7de16b69dd325a610d2ae66207fe1c85cbfc40ab9169b11f0a0168113711"
 metafile = true
@@ -1736,7 +1795,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "3ac2d998a3a74a862fc99c856599a20294308a46b41a7e9103c9922f0b22fac0"
+hash = "8dbe5d6fc72f9ef768ce89d76a27bac544dfafa923b03e21b566176a50670df0"
 metafile = true
 
 [[files]]
@@ -1745,8 +1804,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.138.pw.toml"
-hash = "b378dcecf78498606da50cd615cbf40f4851369f7bfc2908689ab08bf584b154"
+file = "mods/longwinter-2.5.150.pw.toml"
+hash = "78cd57beaeecb442df7bdaf580fbabb5047f65936fd9a202243cabe4fe681ac4"
 metafile = true
 
 [[files]]
@@ -1830,11 +1889,6 @@ hash = "6d9c14daa6d71a1aa845175a419e4cbf5b263aadb87174d656f5b728ad9a79e5"
 metafile = true
 
 [[files]]
-file = "mods/ping-wheel.pw.toml"
-hash = "2d748a6787e6be4c5889bb80feede3fb8652609cf68887428f5f0a834901d3ec"
-metafile = true
-
-[[files]]
 file = "mods/polytone.pw.toml"
 hash = "5e229d82e5fd57432458ebff6ca91e7c4271b867a508194a5bb5f1c164346d50"
 metafile = true
@@ -1902,6 +1956,11 @@ metafile = true
 [[files]]
 file = "mods/simulated-copycats.pw.toml"
 hash = "ec88c54ac25de831011b6b164b7c18090fdd8109b21fc48cb0123a7e2345ab88"
+metafile = true
+
+[[files]]
+file = "mods/snow-imprints.pw.toml"
+hash = "f767ce1312ca1e9f280917a4beeac99e7d5167a68bf314b04d9cc97d406ba53c"
 metafile = true
 
 [[files]]
@@ -2010,11 +2069,6 @@ hash = "d6d0cd0d88aee11afc198a07e509696e62bb7306ad3227cda73a5e386347bcd5"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "62b3c8c1f628587dfc0d3dad1da0121edaf72f32e11d54186fea3c100df33bf7"
-metafile = true
-
-[[files]]
 file = "mods/yacl.pw.toml"
 hash = "142d8fe3c8c2bc9a476652216919ac91f97f794bdfce237dc78abf5aedbb9b34"
 metafile = true
@@ -2027,6 +2081,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/FreshAnimations_v1.10.3.pw.toml"
 hash = "cc32c4cc6b3b4956a61df2d7cf309ecd229cfa672c82ffc51d80d5d901a32187"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Overlays 1.21\u00a77.pw.toml"
+hash = "480185a530e335c1a2dffc5472c25931f6acf21c76eb60042a6574d0ae3ed5f1"
 metafile = true
 
 [[files]]

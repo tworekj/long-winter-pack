@@ -576,6 +576,10 @@
 					id: "1E8F15E3F8742069"
 					type: "advancement"
 				}
+				{
+					id: "43CC63C3C8E6BD93"
+					type: "checkmark"
+				}
 			]
 			x: 5.0d
 			y: 11.0d
@@ -619,6 +623,10 @@
 					criterion: ""
 					id: "1DDB0D46A0144703"
 					type: "advancement"
+				}
+				{
+					id: "30FCCF3389491202"
+					type: "checkmark"
 				}
 			]
 			x: 9.0d

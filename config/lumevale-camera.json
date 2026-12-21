@@ -112,11 +112,16 @@
     "landingRecovery": 0.9,
     "finishSeconds": 1.05,
     "breakMode": 1,
-    "placeMode": 1,
+    "placeMode": 0,
     "breakKick": 0.46,
-    "placeKick": 0.25,
+    "placeKick": 0.0,
     "sequenceGap": 0.38,
-    "tuning": {}
+    "tuning": {
+      "place": {
+        "cap": 0.0,
+        "curve": 0
+      }
+    }
   },
   "viewRules": {
     "entry": "@last",
@@ -124,7 +129,7 @@
     "placementDelay": 0.7,
     "combatDelay": 3.0,
     "rememberRides": false,
-    "lastManual": "@first",
+    "lastManual": "37805266-022d-4e47-a183-89041bf4a8a7",
     "rides": {},
     "timings": {}
   },
@@ -448,7 +453,7 @@
   "vehicleCurve": true,
   "overlookFraming": true,
   "combatFraming": true,
-  "sequenceBuilding": true,
+  "sequenceBuilding": false,
   "highDive": false,
   "shieldBlockKick": true,
   "reactions": {
@@ -882,7 +887,7 @@
   "shoulderReturnDelay": 2.0,
   "rememberPerspectiveDirection": true,
   "faceMiningBlock": true,
-  "facePlacedBlock": true,
+  "facePlacedBlock": false,
   "framePlacedBlock": false,
   "useBowPerspective": false,
   "bowReturnDelay": 0.0,

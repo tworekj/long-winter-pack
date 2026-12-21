@@ -138,10 +138,7 @@
 				{
 					count: 8L
 					id: "7C2A5C0A29F72605"
-					item: {
-						count: 1
-						id: "create:iron_sheet"
-					}
+					item: { count: 1, id: "create:iron_sheet" }
 					type: "item"
 				}
 			]
@@ -422,19 +419,13 @@
 				{
 					count: 12L
 					id: "273A1E13295F70EA"
-					item: {
-						count: 1
-						id: "minecraft:white_wool"
-					}
+					item: { count: 1, id: "minecraft:white_wool" }
 					type: "item"
 				}
 				{
 					count: 24L
 					id: "6F4C1DC711F6109D"
-					item: {
-						count: 1
-						id: "minecraft:string"
-					}
+					item: { count: 1, id: "minecraft:string" }
 					type: "item"
 				}
 			]
@@ -474,28 +465,19 @@
 				{
 					count: 8L
 					id: "5944F54F079F3C41"
-					item: {
-						count: 1
-						id: "create:shaft"
-					}
+					item: { count: 1, id: "create:shaft" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "5C247724E1A40CAF"
-					item: {
-						count: 1
-						id: "create:cogwheel"
-					}
+					item: { count: 1, id: "create:cogwheel" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "577AB07FE28A70AD"
-					item: {
-						count: 1
-						id: "create:andesite_casing"
-					}
+					item: { count: 1, id: "create:andesite_casing" }
 					type: "item"
 				}
 			]
@@ -541,6 +523,10 @@
 					criterion: ""
 					id: "6C6C4C8AA2FBB602"
 					type: "advancement"
+				}
+				{
+					id: "0BE93B06666EC105"
+					type: "checkmark"
 				}
 			]
 			x: -7.0d
@@ -590,10 +576,7 @@
 			tasks: [
 				{
 					id: "208C7E2B03B497F2"
-					item: {
-						count: 1
-						id: "createthrusters:entity_launcher"
-					}
+					item: { count: 1, id: "createthrusters:entity_launcher" }
 					type: "item"
 				}
 				{
@@ -621,10 +604,7 @@
 			tasks: [
 				{
 					id: "6C2DFA39E32C9B60"
-					item: {
-						count: 1
-						id: "copycats:copycat_board"
-					}
+					item: { count: 1, id: "copycats:copycat_board" }
 					type: "item"
 				}
 				{
@@ -652,10 +632,7 @@
 			tasks: [
 				{
 					id: "5D3BF6859E8873C4"
-					item: {
-						count: 1
-						id: "backpacked:spruce_backpack_shelf"
-					}
+					item: { count: 1, id: "backpacked:spruce_backpack_shelf" }
 					type: "item"
 				}
 			]
@@ -702,10 +679,7 @@
 			tasks: [
 				{
 					id: "11EC21E47D94CB81"
-					item: {
-						count: 1
-						id: "create:goggles"
-					}
+					item: { count: 1, id: "create:goggles" }
 					type: "item"
 				}
 			]
@@ -730,10 +704,7 @@
 				{
 					count: 2L
 					id: "4F19FA58D6B11783"
-					item: {
-						count: 1
-						id: "create:redstone_link"
-					}
+					item: { count: 1, id: "create:redstone_link" }
 					type: "item"
 				}
 			]

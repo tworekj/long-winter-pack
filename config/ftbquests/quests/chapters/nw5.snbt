@@ -390,6 +390,10 @@
 					id: "1EA396364EF5E3FF"
 					type: "advancement"
 				}
+				{
+					id: "2323F568CFEBCDD3"
+					type: "checkmark"
+				}
 			]
 			x: 1.5d
 			y: 7.5d

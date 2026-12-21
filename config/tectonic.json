@@ -29,7 +29,7 @@
   },
   "continents": {
     // Horizontally scales continents. Lower values = larger continents and oceans between them.
-    "continents_scale": 0.18,
+    "continents_scale": 0.14,
     // Horizontally scales erosion, primarily impacting mountains. Lower values = thicker mountain ranges and terrain between them.
     "erosion_scale": 0.08,
     // The threshold where plateau terrain becomes flatter terrain. Positive numbers favor flat terrain and negative numbers favor plateau terrain.
@@ -81,11 +81,11 @@
   "minor_version": 1,
   "oceans": {
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "deep_ocean_depth": -0.45,
+    "deep_ocean_depth": -0.58,
     // Offsets (vanilla) ocean monuments to adjust for deeper oceans.
-    "monument_offset": -30,
+    "monument_offset": -46,
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "ocean_depth": -0.22,
+    "ocean_depth": -0.28,
     // Removes the surface ice from Frozen Oceans, making them as navigable as Deep Frozen Oceans.
     "remove_frozen_ocean_ice": true
   }

@@ -49,18 +49,12 @@
 			tasks: [
 				{
 					id: "6CFD42A0A419A33E"
-					item: {
-						count: 1
-						id: "minecraft:glass_bottle"
-					}
+					item: { count: 1, id: "minecraft:glass_bottle" }
 					type: "item"
 				}
 				{
 					id: "5C6B37F9D56994B1"
-					item: {
-						count: 1
-						id: "starcatcher:letter"
-					}
+					item: { count: 1, id: "starcatcher:letter" }
 					type: "item"
 				}
 			]
@@ -94,10 +88,7 @@
 			tasks: [
 				{
 					id: "107EAD3DF2138323"
-					item: {
-						count: 1
-						id: "starcatcher:bottled_letter"
-					}
+					item: { count: 1, id: "starcatcher:bottled_letter" }
 					type: "item"
 				}
 			]
@@ -164,10 +155,7 @@
 			tasks: [
 				{
 					id: "13D94B8947CC326B"
-					item: {
-						count: 1
-						id: "starcatcher:message_in_a_bottle"
-					}
+					item: { count: 1, id: "starcatcher:message_in_a_bottle" }
 					type: "item"
 				}
 			]
@@ -202,10 +190,7 @@
 				{
 					count: 2L
 					id: "3F595F89E83F1E45"
-					item: {
-						count: 1
-						id: "minecraft:rabbit_stew"
-					}
+					item: { count: 1, id: "minecraft:rabbit_stew" }
 					type: "item"
 				}
 			]
@@ -231,10 +216,7 @@
 				{
 					count: 2L
 					id: "3B5890191915272E"
-					item: {
-						count: 1
-						id: "herbalbrews:yerba_mate_tea"
-					}
+					item: { count: 1, id: "herbalbrews:yerba_mate_tea" }
 					type: "item"
 				}
 			]
@@ -301,10 +283,7 @@
 			tasks: [
 				{
 					id: "64CA4AD46896F0F2"
-					item: {
-						count: 1
-						id: "starcatcher:cooked_starcaught_fish"
-					}
+					item: { count: 1, id: "starcatcher:cooked_starcaught_fish" }
 					type: "item"
 				}
 				{
@@ -343,10 +322,7 @@
 				{
 					count: 4L
 					id: "0A4966DAAE403D00"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
+					item: { count: 1, id: "minecraft:lantern" }
 					type: "item"
 				}
 			]
@@ -405,10 +381,7 @@
 				{
 					count: 2L
 					id: "5039E0205F360E79"
-					item: {
-						count: 1
-						id: "minecraft:soul_lantern"
-					}
+					item: { count: 1, id: "minecraft:soul_lantern" }
 					type: "item"
 				}
 			]
@@ -479,26 +452,17 @@
 			tasks: [
 				{
 					id: "1C8E6808136CB00B"
-					item: {
-						count: 1
-						id: "starcatcher:glimmergill"
-					}
+					item: { count: 1, id: "starcatcher:glimmergill" }
 					type: "item"
 				}
 				{
 					id: "11441269E7CFFF0D"
-					item: {
-						count: 1
-						id: "starcatcher:frostjaw_trout"
-					}
+					item: { count: 1, id: "starcatcher:frostjaw_trout" }
 					type: "item"
 				}
 				{
 					id: "754FF20D9AC92DA8"
-					item: {
-						count: 1
-						id: "starcatcher:blue_herring"
-					}
+					item: { count: 1, id: "starcatcher:blue_herring" }
 					type: "item"
 				}
 			]
@@ -524,10 +488,7 @@
 				{
 					count: 3L
 					id: "351938A3AD97B1B9"
-					item: {
-						count: 1
-						id: "starcatcher:cooked_starcaught_fish"
-					}
+					item: { count: 1, id: "starcatcher:cooked_starcaught_fish" }
 					type: "item"
 				}
 			]

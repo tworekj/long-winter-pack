@@ -39,10 +39,7 @@
 			tasks: [
 				{
 					id: "31566B447B67EBD3"
-					item: {
-						count: 1
-						id: "create_submarine:pressure_goggles"
-					}
+					item: { count: 1, id: "create_submarine:pressure_goggles" }
 					type: "item"
 				}
 				{
@@ -71,18 +68,12 @@
 			tasks: [
 				{
 					id: "44138A2872F00353"
-					item: {
-						count: 1
-						id: "create_submarine:ballast_tank"
-					}
+					item: { count: 1, id: "create_submarine:ballast_tank" }
 					type: "item"
 				}
 				{
 					id: "3E7AD7BBCE89C8AC"
-					item: {
-						count: 1
-						id: "create_submarine:ballast_vent"
-					}
+					item: { count: 1, id: "create_submarine:ballast_vent" }
 					type: "item"
 				}
 			]
@@ -108,10 +99,7 @@
 				{
 					count: 4L
 					id: "0FE1E9D2D5EA7376"
-					item: {
-						count: 1
-						id: "create_submarine:submarine_propeller"
-					}
+					item: { count: 1, id: "create_submarine:submarine_propeller" }
 					type: "item"
 				}
 			]
@@ -136,18 +124,12 @@
 			tasks: [
 				{
 					id: "763F8685784AA393"
-					item: {
-						count: 1
-						id: "create_submarine:electrolyzer"
-					}
+					item: { count: 1, id: "create_submarine:electrolyzer" }
 					type: "item"
 				}
 				{
 					id: "6C792EF23551A2EC"
-					item: {
-						count: 1
-						id: "create_submarine:oxygene_diffuser"
-					}
+					item: { count: 1, id: "create_submarine:oxygene_diffuser" }
 					type: "item"
 				}
 			]
@@ -173,10 +155,7 @@
 				{
 					count: 2L
 					id: "74F956B8AE09FD60"
-					item: {
-						count: 1
-						id: "create_submarine:decompression_chamber"
-					}
+					item: { count: 1, id: "create_submarine:decompression_chamber" }
 					type: "item"
 				}
 			]
@@ -201,10 +180,7 @@
 			tasks: [
 				{
 					id: "7907DB68CCA72756"
-					item: {
-						count: 1
-						id: "create_submarine:barometer"
-					}
+					item: { count: 1, id: "create_submarine:barometer" }
 					type: "item"
 				}
 				{
@@ -233,18 +209,12 @@
 			tasks: [
 				{
 					id: "09DF828F5F232BD6"
-					item: {
-						count: 1
-						id: "create_submarine:command_sub"
-					}
+					item: { count: 1, id: "create_submarine:command_sub" }
 					type: "item"
 				}
 				{
 					id: "0D45818004583DED"
-					item: {
-						count: 1
-						id: "create_submarine:pump_controller"
-					}
+					item: { count: 1, id: "create_submarine:pump_controller" }
 					type: "item"
 				}
 			]
@@ -321,10 +291,7 @@
 			tasks: [
 				{
 					id: "172A6F5B412E4E09"
-					item: {
-						count: 1
-						id: "longwinter:lantern_minnow"
-					}
+					item: { count: 1, id: "longwinter:lantern_minnow" }
 					type: "item"
 				}
 				{

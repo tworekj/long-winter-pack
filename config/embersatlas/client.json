@@ -1,0 +1,12 @@
+{
+  "theme": "embersatlas:antique",
+  "mapReach": "TEAM",
+  "autoMarkStructures": false,
+  "worldMapLayerButton": false,
+  "waypointBeams": false,
+  "waypointShortDistance": true,
+  "pingLocal": true,
+  "portalMarkers": false,
+  "bedMarkers": false,
+  "contraptionMarkers": false
+}

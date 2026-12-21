@@ -69,3 +69,45 @@ renderAir = "new"
 	weatherMusic = true
 	#A small caption with the place's name the first time you reach a named place, and the chapter's name when one opens.
 	arrivalCards = true
+
+[shadows]
+	enabled = true
+	# Default: 32
+	# Range: 8 ~ 48
+	distance = 48
+	# Default: 0.26
+	# Range: 0.0 ~ 1.0
+	strength = 0.26
+	pixelated = true
+	# Default: 16
+	# Range: 2 ~ 32
+	pixelsPerBlock = 16
+	entityShadows = true
+	#Simple uses body dimensions. Detailed projects animated model geometry.
+	#Allowed Values: SIMPLE, DETAILED
+	entityStyle = "DETAILED"
+	leafShadows = true
+	moonlightShadows = true
+	#How grass and ferns cast shadows. Silhouettes: blade shapes near you (within 12 blocks). Columns: the old
+	#solid-column approximation, out to the full distance. Grass always receives shadows from terrain and mobs.
+	#Allowed Values: OFF, SILHOUETTES, COLUMNS
+	grassCasting = "OFF"
+	#Shadows fade out with the distance between the caster and the surface they fall on; gone at this many blocks.
+	# Default: 24
+	# Range: 8 ~ 48
+	casterFade = 48
+	#Tilts the sun and moon path toward the south by this many degrees, in the sky and for shadows, so noon
+	#still has short shadows. 0 is vanilla (straight overhead). Try /lwshadows tilt <degrees>.
+	# Default: 0.0
+	# Range: 0.0 ~ 30.0
+	sunTilt = 0.0
+	#Shadows take a cool blue cast like Living Horizons' (the sky still lights the shade), instead of plain grey.
+	coolShadows = true
+
+[camera]
+	#Temporary (2.5.147): a shoulder offset in rear view while Camera Unbound is not installed, to compare
+	#offset aiming on deck and on land. /lwshoulder <offset> or /lwshoulder off.
+	shoulderTest = true
+	# Default: 0.75
+	# Range: -1.5 ~ 1.5
+	shoulderOffset = 0.75

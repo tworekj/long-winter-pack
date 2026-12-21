@@ -75,10 +75,7 @@
 			tasks: [
 				{
 					id: "66F2B4817B5574D7"
-					item: {
-						count: 1
-						id: "minecraft:crafting_table"
-					}
+					item: { count: 1, id: "minecraft:crafting_table" }
 					type: "item"
 				}
 			]
@@ -111,10 +108,7 @@
 			tasks: [
 				{
 					id: "2888D077461BDA79"
-					item: {
-						count: 1
-						id: "minecraft:campfire"
-					}
+					item: { count: 1, id: "minecraft:campfire" }
 					type: "item"
 				}
 				{
@@ -153,10 +147,7 @@
 			tasks: [
 				{
 					id: "78C31DCAD43D1BC7"
-					item: {
-						count: 1
-						id: "minecraft:stone_pickaxe"
-					}
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
 					type: "item"
 				}
 			]
@@ -190,10 +181,7 @@
 			tasks: [
 				{
 					id: "019EF68FDFFE56D6"
-					item: {
-						count: 1
-						id: "handson_fishing:rod"
-					}
+					item: { count: 1, id: "handson_fishing:rod" }
 					type: "item"
 				}
 			]
@@ -231,10 +219,7 @@
 			tasks: [
 				{
 					id: "13F71BA2037DE40B"
-					item: {
-						count: 1
-						id: "starcatcher:blue_herring"
-					}
+					item: { count: 1, id: "starcatcher:blue_herring" }
 					type: "item"
 				}
 			]
@@ -276,10 +261,7 @@
 			tasks: [
 				{
 					id: "18DEF433A67921E5"
-					item: {
-						count: 1
-						id: "starcatcher:frostjaw_trout"
-					}
+					item: { count: 1, id: "starcatcher:frostjaw_trout" }
 					type: "item"
 				}
 			]
@@ -318,10 +300,7 @@
 				{
 					count: 4L
 					id: "6F6EE3AF8D8DF3B1"
-					item: {
-						count: 1
-						id: "starcatcher:cooked_starcaught_fish"
-					}
+					item: { count: 1, id: "starcatcher:cooked_starcaught_fish" }
 					type: "item"
 				}
 			]
@@ -388,10 +367,7 @@
 			tasks: [
 				{
 					id: "0EDF9CDAA157593D"
-					item: {
-						count: 1
-						id: "cold_sweat:thermometer"
-					}
+					item: { count: 1, id: "cold_sweat:thermometer" }
 					type: "item"
 				}
 			]
@@ -424,10 +400,7 @@
 			tasks: [
 				{
 					id: "4301838387ABB619"
-					item: {
-						count: 1
-						id: "cold_sweat:sewing_table"
-					}
+					item: { count: 1, id: "cold_sweat:sewing_table" }
 					type: "item"
 				}
 				{
@@ -471,10 +444,7 @@
 			tasks: [
 				{
 					id: "312D94FA5003DBAA"
-					item: {
-						count: 1
-						id: "longwinter:barometer"
-					}
+					item: { count: 1, id: "longwinter:barometer" }
 					type: "item"
 				}
 			]
@@ -517,19 +487,13 @@
 				{
 					count: 16L
 					id: "13F30E6E04D67E23"
-					item: {
-						count: 1
-						id: "minecraft:sweet_berries"
-					}
+					item: { count: 1, id: "minecraft:sweet_berries" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "77B9F775D346D36F"
-					item: {
-						count: 1
-						id: "minecraft:rabbit"
-					}
+					item: { count: 1, id: "minecraft:rabbit" }
 					type: "item"
 				}
 			]
@@ -576,18 +540,12 @@
 			tasks: [
 				{
 					id: "13BD9019EEE66DF6"
-					item: {
-						count: 1
-						id: "deck_the_fir:fir_tree"
-					}
+					item: { count: 1, id: "deck_the_fir:fir_tree" }
 					type: "item"
 				}
 				{
 					id: "2545BC1C4B825CA4"
-					item: {
-						count: 1
-						id: "deck_the_fir:red_bauble"
-					}
+					item: { count: 1, id: "deck_the_fir:red_bauble" }
 					type: "item"
 				}
 			]
@@ -634,18 +592,12 @@
 			tasks: [
 				{
 					id: "01257ACE080A4CC3"
-					item: {
-						count: 1
-						id: "minersdelight:cave_carrot"
-					}
+					item: { count: 1, id: "minersdelight:cave_carrot" }
 					type: "item"
 				}
 				{
 					id: "768F63C9B369B455"
-					item: {
-						count: 1
-						id: "minersdelight:copper_pot"
-					}
+					item: { count: 1, id: "minersdelight:copper_pot" }
 					type: "item"
 				}
 			]
@@ -669,10 +621,7 @@
 			tasks: [
 				{
 					id: "3DFABE26CFB790F1"
-					item: {
-						count: 1
-						id: "handson_fishing:glow_float"
-					}
+					item: { count: 1, id: "handson_fishing:glow_float" }
 					type: "item"
 				}
 			]

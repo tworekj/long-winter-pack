@@ -47,10 +47,7 @@
 			tasks: [
 				{
 					id: "1FEB370CF02CE340"
-					item: {
-						count: 1
-						id: "farmersdelight:stove"
-					}
+					item: { count: 1, id: "farmersdelight:stove" }
 					type: "item"
 				}
 				{
@@ -112,10 +109,7 @@
 			tasks: [
 				{
 					id: "40AE0F3A06CF210B"
-					item: {
-						count: 1
-						id: "cold_sweat:waterskin"
-					}
+					item: { count: 1, id: "cold_sweat:waterskin" }
 					type: "item"
 				}
 			]
@@ -155,10 +149,7 @@
 			tasks: [
 				{
 					id: "7F17C300A76D8387"
-					item: {
-						count: 1
-						id: "longwinter:storm_detector"
-					}
+					item: { count: 1, id: "longwinter:storm_detector" }
 					type: "item"
 				}
 			]
@@ -281,10 +272,7 @@
 			tasks: [
 				{
 					id: "197EE6E30ECB225E"
-					item: {
-						count: 1
-						id: "starcatcher:aquarium"
-					}
+					item: { count: 1, id: "starcatcher:aquarium" }
 					type: "item"
 				}
 			]
@@ -381,10 +369,7 @@
 			tasks: [
 				{
 					id: "7075B0DCC18CDBC5"
-					item: {
-						count: 1
-						id: "minecraft:soul_lantern"
-					}
+					item: { count: 1, id: "minecraft:soul_lantern" }
 					type: "item"
 				}
 			]
@@ -418,10 +403,7 @@
 			tasks: [
 				{
 					id: "3D8690461340E250"
-					item: {
-						count: 1
-						id: "minecraft:bell"
-					}
+					item: { count: 1, id: "minecraft:bell" }
 					type: "item"
 				}
 			]
@@ -455,10 +437,7 @@
 			tasks: [
 				{
 					id: "47D57CCF3E054A2C"
-					item: {
-						count: 1
-						id: "minecraft:carved_pumpkin"
-					}
+					item: { count: 1, id: "minecraft:carved_pumpkin" }
 					type: "item"
 				}
 			]
@@ -544,9 +523,88 @@
 					id: "7E97826B1A8D192D"
 					type: "advancement"
 				}
+				{
+					id: "2B81E2FFA57500F9"
+					type: "checkmark"
+				}
 			]
 			x: -6.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "longwinter:sketch_light"
+			}
+			id: "25F4FF4C4B330CB2"
+			optional: true
+			rewards: [
+				{
+					id: "3C5B0AF41B172A5A"
+					item: {
+						count: 1
+						id: "longwinter:sketch_light"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5DF30DFF0F4D6BA9"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["25F4FF4C4B330CB2"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "359ECA27ABF35080"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "03B2DF5F5DB8A884"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "580CF363F6A906E6"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "75EB115D15719F0D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/light_relit"
+					criterion: ""
+					id: "43204DE6BC03E2C4"
+					type: "advancement"
+				}
+				{
+					id: "6CFDFB0AE8731721"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -598,10 +656,7 @@
 			tasks: [
 				{
 					id: "06D7A53EF33A2BB2"
-					item: {
-						count: 1
-						id: "immersive_melodies:flute"
-					}
+					item: { count: 1, id: "immersive_melodies:flute" }
 					type: "item"
 				}
 				{
@@ -629,18 +684,12 @@
 			tasks: [
 				{
 					id: "0E82B3348FFC42A7"
-					item: {
-						count: 1
-						id: "livestock:spruce_feeding_trough"
-					}
+					item: { count: 1, id: "livestock:spruce_feeding_trough" }
 					type: "item"
 				}
 				{
 					id: "3D5E39744B2D2687"
-					item: {
-						count: 1
-						id: "livestock:water_trough"
-					}
+					item: { count: 1, id: "livestock:water_trough" }
 					type: "item"
 				}
 			]
@@ -664,10 +713,7 @@
 			tasks: [
 				{
 					id: "7C364C7ECE0A23FD"
-					item: {
-						count: 1
-						id: "another_furniture:spruce_chair"
-					}
+					item: { count: 1, id: "another_furniture:spruce_chair" }
 					type: "item"
 				}
 			]
@@ -691,10 +737,7 @@
 			tasks: [
 				{
 					id: "78AFAE0309B9AC1A"
-					item: {
-						count: 1
-						id: "incubation:hay_nest"
-					}
+					item: { count: 1, id: "incubation:hay_nest" }
 					type: "item"
 				}
 			]
@@ -718,10 +761,7 @@
 			tasks: [
 				{
 					id: "2CF43A824F944597"
-					item: {
-						count: 1
-						id: "alpinewhispers:arolla_pine_dresser"
-					}
+					item: { count: 1, id: "alpinewhispers:arolla_pine_dresser" }
 					type: "item"
 				}
 			]
@@ -745,10 +785,7 @@
 			tasks: [
 				{
 					id: "536E20C1BACA4D54"
-					item: {
-						count: 1
-						id: "naturalist:whistle"
-					}
+					item: { count: 1, id: "naturalist:whistle" }
 					type: "item"
 				}
 			]
@@ -772,10 +809,7 @@
 			tasks: [
 				{
 					id: "08977F6C6114C488"
-					item: {
-						count: 1
-						id: "exposure:album"
-					}
+					item: { count: 1, id: "exposure:album" }
 					type: "item"
 				}
 			]
@@ -799,10 +833,7 @@
 			tasks: [
 				{
 					id: "66E54577A8786B02"
-					item: {
-						count: 1
-						id: "cold_sweat:thermolith"
-					}
+					item: { count: 1, id: "cold_sweat:thermolith" }
 					type: "item"
 				}
 			]

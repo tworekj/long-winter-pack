@@ -109,7 +109,6 @@
 	# ⌄ 
 	"Insulation Ingredients" = [
 	    ["minecraft:leather", 1, 1],
-	    ["cold_sweat:chameleon_molt", 2, 0.0085, "adaptive"],
 	    ["cold_sweat:hoglin_hide", 0, 2],
 	    ["#minecraft:wool", 1.5, 0]
 	]
@@ -131,11 +130,7 @@
 	    ["cold_sweat:goat_fur_helmet", 10, 0],
 	    ["cold_sweat:goat_fur_chestplate", 14, 0],
 	    ["cold_sweat:goat_fur_leggings", 12, 0],
-	    ["cold_sweat:goat_fur_boots", 10, 0],
-	    ["cold_sweat:chameleon_helmet", 10, 0.0085, "adaptive"],
-	    ["cold_sweat:chameleon_chestplate", 14, 0.0085, "adaptive"],
-	    ["cold_sweat:chameleon_leggings", 12, 0.0085, "adaptive"],
-	    ["cold_sweat:chameleon_boots", 10, 0.0085, "adaptive"]
+	    ["cold_sweat:goat_fur_boots", 10, 0]
 	]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Defines the items that provide insulation when worn in a curio slot
@@ -192,15 +187,6 @@
 	    ["cold_sweat:filled_waterskin", "{item:cold_sweat:temperature}"],
 	    ["farmersdelight:hot_cocoa", 20, "{}", 2400],
 	    ["farmersdelight:apple_cider", 20, "{}", 2400],
-	    ["herbalbrews:green_tea", 20, "{}", 2400],
-	    ["herbalbrews:black_tea", 20, "{}", 2400],
-	    ["herbalbrews:oolong_tea", 20, "{}", 2400],
-	    ["herbalbrews:hibiscus_tea", 20, "{}", 2400],
-	    ["herbalbrews:lavender_tea", 20, "{}", 2400],
-	    ["herbalbrews:rooibos_tea", 20, "{}", 2400],
-	    ["herbalbrews:yerba_mate_tea", 20, "{}", 2400],
-	    ["herbalbrews:coffee", 20, "{}", 2400],
-	    ["herbalbrews:milk_coffee", 20, "{}", 2400],
 	    ["farmersdelight:fish_stew", 15, "{}", 1800],
 	    ["farmersdelight:baked_cod_stew", 15, "{}", 1800],
 	    ["farmersdelight:beef_stew", 15, "{}", 1800],

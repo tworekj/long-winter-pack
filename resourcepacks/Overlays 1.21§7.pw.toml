@@ -1,0 +1,12 @@
+name = "Overlays 1.21\u00a77"
+filename = "Overlays 1.21\u00a77.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1PGegzf5/versions/WnKRH4xO/Overlays%201.21%C2%A77.zip"
+hash-format = "sha512"
+hash = "0d16d41f1669706251e4d71bbcb8658fd152f5946f25f7ea2504d34fe688084086875d9e394f68ac34078b2ccd21144b010646fe21455310d6b103bf725277ad"
+
+[update.modrinth]
+mod-id = "1PGegzf5"
+version = "WnKRH4xO"

@@ -1,0 +1,12 @@
+name = "embersatlas-neoforge-1.21.1-1.2.0"
+filename = "embersatlas-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dssQIXdp/versions/lZYftNNc/embersatlas-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "8ccd68efdbf2ee76c8c3aad5900fd15f34d2688578668762f527593cd1045caeff595f91e1f9dbf716687d0aca8d410e4543a248149e0999fbe8924f6b0a1666"
+
+[update.modrinth]
+mod-id = "dssQIXdp"
+version = "lZYftNNc"

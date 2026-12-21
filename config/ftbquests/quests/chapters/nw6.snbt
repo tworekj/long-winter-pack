@@ -485,6 +485,10 @@
 					id: "0A66200587C7E6D4"
 					type: "advancement"
 				}
+				{
+					id: "4FA9DDFB8F5B5A6D"
+					type: "checkmark"
+				}
 			]
 			x: -10.0d
 			y: 1.0d
