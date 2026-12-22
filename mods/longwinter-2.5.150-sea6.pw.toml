@@ -1,0 +1,8 @@
+name = "longwinter-2.5.150-sea6"
+filename = "longwinter-2.5.150-sea6.jar"
+side = "both"
+
+[download]
+url = "https://gist.githubusercontent.com/tworekj/e6af8cc8174adc9ddc6249561a8da3ea/raw/c0eeb7711508b9615fb4cb3237884d3d15e29322/longwinter-2.5.150-sea6.jar"
+hash-format = "sha1"
+hash = "94b61198dcc9f6eddc2c503f4b07de37c9fa7f93"
