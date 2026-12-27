@@ -125,7 +125,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["43FCAF202F11E480"]
+			dependencies: ["0A36636DC892755F"]
 			icon: {
 				id: "minecraft:paper"
 			}

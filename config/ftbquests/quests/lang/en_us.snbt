@@ -82,7 +82,7 @@
 	quest.0980EEFA07170A83.title: "Heeling Over"
 	quest.09CFB688060E6261.quest_desc: ["A storm from the north drove the Kittiwake onto the rocks. Varga is missing, and so is the dinghy.", "You have his Crew Manual, full of his notes, his wireless, and a winter that should have ended a year ago."]
 	quest.09CFB688060E6261.title: "The Wreck"
-	quest.0A36636DC892755F.quest_desc: ["Lie at anchor in the &bfrozen ocean&r at &bnight&r, with the wireless aboard and the lamps burning.", "", "Over deep water, if you have the nerve."]
+	quest.0A36636DC892755F.quest_desc: ["The way home runs through the &bfrozen ocean&r. Be out there at &bnight&r, aboard your ship over deep water, with the whole crew, the &bwireless&r and every lamp you have.", "", "Go when you have ten minutes. Stay on the ship, whatever happens. If it goes wrong, it lets you try again.", "", "&6Captain Varga, in the margin: &r&7&o\"Every lamp you have. I mean it.\"&r"]
 	quest.0A36636DC892755F.title: "I Can See You"
 	quest.0A3AABEEE9F6BD85.quest_desc: ["Beat Mo at Liar's Dice."]
 	quest.0A3AABEEE9F6BD85.title: "Mo's Bluff"
@@ -96,7 +96,7 @@
 	quest.0C91AE272B129526.title: "Where the Lines Meet"
 	quest.0CF126F159EFEE27.quest_desc: ["Go back to where it started: the &bKittiwake&r, on the riverbank where the storm left her.", "", "Something is waiting for you there."]
 	quest.0CF126F159EFEE27.title: "The Last Page"
-	quest.0D1E8CEB73287FEE.quest_desc: ["You sailed into the frozen sea and on to the hot springs, where Varga's notes end.", "His last lead is Holm, the only one who ever hooked the King. It is time somebody fetched him home."]
+	quest.0D1E8CEB73287FEE.quest_desc: ["You found the hot springs, where Varga's notes end. On the way home through the frozen sea, something under the ice came after the ship.", "Somebody with red flares brought you out. Holm says he was worried. It is time somebody fetched him home."]
 	quest.0D1E8CEB73287FEE.title: "Far Waters"
 	quest.0DA80992EDCD92F9.quest_desc: ["The riverbank is covered with what's left of the Kittiwake: planks, rope, a torn sail. All of it is soaked. A barrel is still lashed to her deck. Whatever is in it is yours. Her cabin is still above water, and Varga kept two things in there he never let anybody touch: her log and her wireless.", "", "&7&oCrew Manual: Section 2. Wood. Spruce grows fine in the cold. Get some and make a crafting table. Everything else starts here.&r", "", "JEI tip: Hover over an item and press R for its recipe or U to see what you can make with it."]
 	quest.0DA80992EDCD92F9.title: "Salvage"
@@ -177,7 +177,7 @@
 	quest.226DFC27B0A6B13C.quest_desc: ["Make a Create Toolbox in any colour. Stock it with shafts and cogwheels, then link a hotbar slot to a compartment.", "Use a few parts nearby and watch the slot refill. Tick this off after your first repair."]
 	quest.226DFC27B0A6B13C.quest_subtitle: "Create"
 	quest.226DFC27B0A6B13C.title: "Dockside Repairs"
-	quest.2368BCE7581BE5A5.quest_desc: ["Bring Mo a Create hand crank, 8 copper ingots and three kinds of fish for the reels, then talk to him.", "", "The slot machine costs one chip a pull. If the upgrade wheel is installed, you can also wager spare items there and see your odds before spinning."]
+	quest.2368BCE7581BE5A5.quest_desc: ["Bring Mo a Create hand crank, 8 copper ingots and three kinds of fish for the reels, then talk to him.", "", "The slot machine costs one chip a pull. A small prize wheel goes in beside it: wager spare items there and see your odds before spinning. Once the hall is open, the big wheel at its far end takes over."]
 	quest.2368BCE7581BE5A5.title: "The One-Armed Winch"
 	quest.23D6F0AA8033AD62.quest_desc: ["You found the town on the water. Old Mo told you about the King of the Frost. He says whoever catches it ends the winter.", "He has a song about voices on the water, and a bill for Holm."]
 	quest.23D6F0AA8033AD62.title: "Trade Winds"
@@ -404,7 +404,7 @@
 	quest.522EC5FA5FD98478.quest_desc: ["Once you have met Old Mo, a fisher stands near him with a job that has to be done quietly: a sealed crate that must reach a post out on the water.", "", "The Company sends patrol boats against anyone carrying one. A shutter lantern, a ship lamp you can put out, fog and the shadow of an island are what you have. A thin bar above your hotbar shows how much of you they have seen.", "", "&6Captain Varga, in the margin: &r&7&o\"Whatever is in it, it's heavier than fish should be.\"&r"]
 	quest.522EC5FA5FD98478.quest_subtitle: "Someone beside Old Mo wants a word"
 	quest.522EC5FA5FD98478.title: "Running Lights"
-	quest.5319E093B1598DE3.quest_desc: ["With every game in, talk to Mo. Old Mo's Lucky Catch opens with fireworks over the pier.", "", "The lottery (a ticket at the cashier, drawn every dawn) and Liar's Dice against Mo come with it."]
+	quest.5319E093B1598DE3.quest_desc: ["With every game in, talk to Mo. Old Mo's Lucky Catch opens with fireworks over the pier.", "", "The lottery (a ticket at the cashier, drawn every dawn) and Liar's Dice against Mo in the hall come with it."]
 	quest.5319E093B1598DE3.title: "Grand Opening"
 	quest.53BD7E1344D3DFB6.quest_desc: ["Five legs north, past every marker, to where the boats used to fish before the winter.", "", "Bring the boats all the way to &bThe Far Grounds&r. The last leg pays &a24 emeralds&r extra."]
 	quest.53BD7E1344D3DFB6.title: "The Far Grounds"
@@ -579,7 +579,7 @@
 	quest.762BEC36690D818D.title: "Below the Surface"
 	quest.762CAD5B0A66E3D0.quest_desc: ["Put a lantern by your bed as a reminder to keep the camp visible, then tick the checkmark.", "", "Nobody on the coast can say what the pale frost was. It came out of the dark, it crept for the warm thing, and it only ever came from the north side of the bed.", "", "Hale would have written the bearing down. You can too: &7north.&r"]
 	quest.762CAD5B0A66E3D0.title: "Cold Mornings"
-	quest.7644329F4CC6E56B.quest_desc: ["Once you have met Old Mo at the pier, talk to him again about his plans for the shack.", "", "Talk to him with empty hands any time for his list. The barrel by his steps is the cashier: emeralds for chips and back, one for one."]
+	quest.7644329F4CC6E56B.quest_desc: ["Once you have met Old Mo at the pier, talk to him again about his plans for the shack.", "", "Every game you help him with also gets his building further, from a raft beside the shack to a hall with a hearth. Keep your boat clear of it.", "", "Talk to him with empty hands any time for his list. The barrel by his steps is the cashier: emeralds for chips and back, one for one."]
 	quest.7644329F4CC6E56B.title: "Mo's Big Idea"
 	quest.7724D831712C7C11.quest_desc: ["Some nights now, out on deep water, the wireless stops and the wind stops with it. Something has come to find out who is aboard.", "", "Stop the ship. Don't run, jump or build until it has gone, and &bdon't talk&r: with voice chat on, it hears that too. Whispering hardly counts. If it hears you, hold on to something. It won't break the ship.", "", "&7The bar shows how much it has heard. The host can switch this off, or just the talking part, in the config.&r"]
 	quest.7724D831712C7C11.title: "It's Listening"
@@ -594,7 +594,7 @@
 	quest.7984E7CCEDB91615.title: "Captain"
 	quest.79A7752A9239F50D.quest_desc: ["Sail until the sea goes white. Fish between the ice floes in a frozen ocean and catch a &bGlimmergill&r.", "", "&6Captain Varga, in the margin: &r&7&o\"Mo's grandfather sailed into ice like this a hundred years ago, on the Fulmar. Go in with every lamp you have. Lamps are for you, not for whoever is asking.\"&r"]
 	quest.79A7752A9239F50D.title: "The Frozen Sea"
-	quest.7A29D036B75A0C1D.quest_desc: ["Varga's notes stop at the hot springs. The rest of the manual is blank.", "", "One line is left, and it's about the King of the Frost: &6&o\"Holm hooked it once.\"&r", "", "And Holm is out there, on half a ship, asking every night if anybody is awake. You have a ship. Go and get him.", "", "A new chapter is open: &b8. The King of the Frost&r."]
+	quest.7A29D036B75A0C1D.quest_desc: ["Varga's notes stop at the hot springs, and after them there is only a page in a flare tin. The rest of the manual is blank.", "", "One line is left, and it's about the King of the Frost: &6&o\"Holm hooked it once.\"&r", "", "And Holm is still out there on half a ship, asking every night if anybody is awake. You have a ship. Go and get him.", "", "A new chapter is open: &b8. The King of the Frost&r."]
 	quest.7A29D036B75A0C1D.title: "The Next Page"
 	quest.7B83F89EE6FACD65.quest_desc: ["Put a &bNameplate&r on your ship and give her a name.", "", "&6Captain Varga, in the margin: &r&7&o\"She was the Kittiwake. Whatever you build now is yours, so name her yourself. And take my hat. Holm gave it to me with my first ship. A captain needs a hat.\"&r", "", "From now on this ship is your home. Fish from her deck, cook in her galley, sleep in her cabin."]
 	quest.7B83F89EE6FACD65.title: "Name Her"

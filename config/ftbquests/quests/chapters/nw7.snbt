@@ -302,17 +302,7 @@
 					xp_levels: 10
 				}
 				{
-					auto: "invisible"
-					command: "/longwinter reveal springs"
-					elevate_perms: true
 					id: "4378EC63BE5D5C32"
-					permission_level: 2
-					silent: true
-					team_reward: true
-					type: "command"
-				}
-				{
-					id: "0908197BB3D50D48"
 					type: "xp_levels"
 					xp_levels: 8
 				}
@@ -330,7 +320,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["43FCAF202F11E480"]
+			dependencies: ["0A36636DC892755F"]
 			icon: {
 				id: "minecraft:written_book"
 			}
@@ -352,7 +342,7 @@
 					type: "advancement"
 				}
 			]
-			x: 7.5d
+			x: 11.5d
 			y: 2.5d
 		}
 		{
@@ -780,12 +770,11 @@
 			y: 9.0d
 		}
 		{
-			dependencies: ["30E13ED2B5625F7A" "79A7752A9239F50D"]
+			dependencies: ["43FCAF202F11E480"]
 			icon: {
 				id: "longwinter:ship_lamp"
 			}
 			id: "0A36636DC892755F"
-			optional: true
 			rewards: [
 				{
 					count: 2
@@ -799,10 +788,30 @@
 				{
 					id: "64DF169F9E2E8801"
 					type: "xp"
-					xp: 80
+					xp: 300
+				}
+				{
+					count: 8
+					id: "47B1C84DCBC11677"
+					item: {
+						count: 1
+						id: "longwinter:signal_flare"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/longwinter reveal springs"
+					elevate_perms: true
+					id: "093CD2B90648AB9E"
+					permission_level: 2
+					silent: true
+					team_reward: true
+					type: "command"
 				}
 			]
-			size: 0.8d
+			shape: "hexagon"
+			size: 1.75d
 			tasks: [
 				{
 					advancement: "longwinter:story/radio_lamps"
@@ -810,9 +819,15 @@
 					id: "341546CAED223071"
 					type: "advancement"
 				}
+				{
+					advancement: "longwinter:story/ice_run"
+					criterion: ""
+					id: "340B4AD314D79AE7"
+					type: "advancement"
+				}
 			]
-			x: 0.0d
-			y: 12.0d
+			x: 11.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["43FCAF202F11E480" "6697D5BD590F29A2"]

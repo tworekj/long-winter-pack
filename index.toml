@@ -458,7 +458,7 @@ hash = "ecd95389db85d3c10b557cb2b59714f347b0fbd819b5b6e9c933d9e9666508f7"
 
 [[files]]
 file = "config/fml.toml"
-hash = "514ca389c59f890c74e1a83f82f74a250f106f1a7bab77045a158366badd473a"
+hash = "d24ac280a04cc51c6a433b1e66e5dd24a286597344d4257f460265458ae61ff7"
 
 [[files]]
 file = "config/fog/config.json"
@@ -526,11 +526,11 @@ hash = "af69c3d52e770b96ba97e3f11c95abeaf7e5cbf6d9255264a6162645d99f44fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw7.snbt"
-hash = "90274d69ff01a957d6c172fda30b6c3ee011e0f911e913c244278927db1f88eb"
+hash = "9ba4721cda19368d273dac8faf386ce1682f30da36045ed5729f15deb13fc112"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw8.snbt"
-hash = "3deacac8b92f7c0e6fa7c87bf4874a0c7c79284a85b3c28e7b756d1fb5902fd6"
+hash = "28e46dcd72442788c046ea720b3482d39a032aa9210b9914064ab86c056885ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw9.snbt"
@@ -542,7 +542,7 @@ hash = "d7384c7a2b4c6a5f077487e6dc1e86ec2d38b91d6315bc078aca782867d833c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nwsf.snbt"
-hash = "2a7b0274eaee90239b1ecd31b749173e4719976ae0f0bea6d98a45a9b5c4ef71"
+hash = "ab8b7894d9174367944c1ceb26ad8b2a071739e708e26cae89f9c94a87f85757"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/submarine.snbt"
@@ -554,7 +554,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7c0b5a3579246004f203223ee562a0403829ac111ab5f9c2298a50b447570cb6"
+hash = "7cb1a707e285c52d04594ad102b19f5f9e55092a5f2bf87c9c6e939e30abe7af"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1425,7 +1425,7 @@ metafile = true
 
 [[files]]
 file = "mods/clavis.pw.toml"
-hash = "7c62d686be6103e16351f627c7f52fb1c6c9edc9797c295e902539442c52ee54"
+hash = "e7eaa0622c1ce22a946baa1beeab09a600f7352fe4041ee92614db70ee678508"
 metafile = true
 
 [[files]]
@@ -1817,7 +1817,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "0a0e5cf473042b948fc0aa650987a697be1c02090726fcd597901949417cbd9f"
+hash = "e903e2eef8bfbeea4c8838c3522e56d10dcb0947dd29c4947d2ac11fbc2f972f"
 metafile = true
 
 [[files]]
@@ -1826,8 +1826,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.155.pw.toml"
-hash = "6b606c4d5767928bc184faf9cb31bb9bec535150bdd76a17b32d03cffd98cefa"
+file = "mods/longwinter-2.5.156.pw.toml"
+hash = "7729c9b4ac02a26aec623178655f8d9490617f1f469d5efe76d9d98720e4e85e"
 metafile = true
 
 [[files]]
