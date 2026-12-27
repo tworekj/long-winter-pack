@@ -640,6 +640,110 @@
 			y: -4.0d
 		}
 		{
+			dependencies: ["6340AD94DE762863"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "4BA3FE98D94E8869"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6685BE7C18E0AF99"
+					item: {
+						count: 1
+						id: "minecraft:white_carpet"
+					}
+					type: "item"
+				}
+				{
+					id: "52BCA5E57593776A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/warm_room"
+					criterion: ""
+					id: "45AD44013B373002"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7B83F89EE6FACD65"]
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "46A8B9205603A745"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "57CFAF4A8648F52E"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "3567C569416F5CDD"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_bed"
+					criterion: ""
+					id: "7675BA52E5A8ADEC"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["29F7143E671D522E"]
+			icon: {
+				id: "subterrous:root_fruit"
+			}
+			id: "6697D5BD590F29A2"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "44412F7717A9B010"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "0FA2FCA128B537C0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					biome: "subterrous:rootwood_thicket"
+					id: "75E5FDD96DBA04FB"
+					type: "biome"
+				}
+			]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
 			icon: {
 				id: "immersive_melodies:flute"
 			}

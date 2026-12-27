@@ -239,7 +239,8 @@
 			tasks: [
 				{
 					id: "2BF44CF8A9EBFDA2"
-					type: "checkmark"
+					item: { count: 1, id: "longwinter:kings_page" }
+					type: "item"
 				}
 			]
 			x: 26.5d

@@ -547,6 +547,41 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["6D1BB1014AAB1B37"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "59A05A94667EE44C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "52D4B0386E23478B"
+					item: {
+						count: 1
+						id: "starcatcher:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "28FBE2722626468F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/petrel_crate"
+					criterion: ""
+					id: "3E073F7E84B15C09"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
 			icon: {
 				id: "exposure:camera"
 			}

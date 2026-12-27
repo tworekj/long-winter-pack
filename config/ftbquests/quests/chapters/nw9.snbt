@@ -202,8 +202,10 @@
 			size: 1.75d
 			tasks: [
 				{
+					advancement: "longwinter:story/lines_meet"
+					criterion: ""
 					id: "49BEDE217FC00EE5"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 7.0d
@@ -226,8 +228,10 @@
 			shape: "diamond"
 			tasks: [
 				{
+					advancement: "longwinter:story/black_noon"
+					criterion: ""
 					id: "175D0CDD7CB82601"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 11.0d
@@ -444,6 +448,146 @@
 			]
 			x: -7.0d
 			y: -4.0d
+		}
+		{
+			dependencies: ["3849CF45B229DBC6"]
+			icon: {
+				id: "minecraft:sculk_sensor"
+			}
+			id: "7724D831712C7C11"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "35513491F1B36510"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "0AABBBDC99A6E078"
+					type: "xp"
+					xp: 120
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/hunted"
+					criterion: ""
+					id: "27173CF2ECB0F841"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7724D831712C7C11"]
+			icon: {
+				id: "longwinter:wireless"
+			}
+			id: "2E957C88084B298E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "58FE4CCCF6C75E1E"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+				{
+					id: "1930848AC81CC04C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_own_words"
+					criterion: ""
+					id: "05B02DB9BB18E626"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2E957C88084B298E"]
+			icon: {
+				id: "minecraft:recovery_compass"
+			}
+			id: "610CD63EC78B53D2"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "26B2FF1F6756175D"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "4BF398125E90D47E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_two"
+					criterion: ""
+					id: "3E17C2199512E8D2"
+					type: "advancement"
+				}
+			]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F09913AD813FF03"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "70B77381445D67C3"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "5D8D78505DCAE52D"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6AD38C2690F6BAD6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/order"
+					criterion: ""
+					id: "6AEFE66E90A63563"
+					type: "advancement"
+				}
+			]
+			x: -2.6d
+			y: -8.7d
 		}
 	]
 }

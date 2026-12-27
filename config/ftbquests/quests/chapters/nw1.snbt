@@ -501,6 +501,109 @@
 			y: -7.0d
 		}
 		{
+			dependencies: ["0DA80992EDCD92F9"]
+			icon: {
+				id: "longwinter:wireless"
+			}
+			id: "2425B4713D28B860"
+			rewards: [
+				{
+					count: 4
+					id: "0E01BD3E0876DC71"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+				{
+					id: "56197EE918A93F03"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/wireless"
+					criterion: ""
+					id: "60616309D0E8E2FC"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2425B4713D28B860"]
+			icon: {
+				id: "minecraft:candle"
+			}
+			id: "6D1BB1014AAB1B37"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "210AB9239823D18C"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+				{
+					id: "0E2CAB14078D9CD6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_first"
+					criterion: ""
+					id: "1EE5968D74521C22"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["301698CBA04A970F"]
+			icon: {
+				id: "longwinter:chopping_block"
+			}
+			id: "06FD56A5048363E7"
+			optional: true
+			rewards: [
+				{
+					id: "1BE3FE34BF53DB86"
+					item: {
+						count: 1
+						id: "minecraft:iron_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "201A0414991E1F6D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/split_firewood"
+					criterion: ""
+					id: "1118F092B40A2294"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
 			icon: {
 				id: "minecraft:note_block"
 			}

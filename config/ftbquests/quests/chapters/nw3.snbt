@@ -552,8 +552,10 @@
 			shape: "rsquare"
 			tasks: [
 				{
+					advancement: "longwinter:story/sea_trial"
+					criterion: ""
 					id: "389488DBF8240D48"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 9.0d

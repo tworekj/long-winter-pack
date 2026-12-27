@@ -346,8 +346,10 @@
 			shape: "diamond"
 			tasks: [
 				{
+					advancement: "longwinter:story/hot_springs"
+					criterion: ""
 					id: "68BB998B6859D545"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 7.5d
@@ -776,6 +778,109 @@
 			]
 			x: 9.0d
 			y: 9.0d
+		}
+		{
+			dependencies: ["30E13ED2B5625F7A" "79A7752A9239F50D"]
+			icon: {
+				id: "longwinter:ship_lamp"
+			}
+			id: "0A36636DC892755F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "283773D2ED6312B6"
+					item: {
+						count: 1
+						id: "longwinter:ship_lamp"
+					}
+					type: "item"
+				}
+				{
+					id: "64DF169F9E2E8801"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_lamps"
+					criterion: ""
+					id: "341546CAED223071"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["43FCAF202F11E480" "6697D5BD590F29A2"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "24B034534877459A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "3453D7B91745E635"
+					item: {
+						count: 1
+						id: "minecraft:cooked_salmon"
+					}
+					type: "item"
+				}
+				{
+					id: "43C6F87A020C148F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					biome: "subterrous:redstone_caves"
+					id: "191F4CAE78510B31"
+					type: "biome"
+				}
+			]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["24B034534877459A"]
+			icon: {
+				id: "subterrous:citrine_spectacles"
+			}
+			id: "6EE577A202B3D155"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "4783CFCF3EB64AC0"
+					item: {
+						count: 1
+						id: "minecraft:glow_ink_sac"
+					}
+					type: "item"
+				}
+				{
+					id: "4601B9A6D3948842"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "57B5CF6E9025713F"
+					item: { count: 1, id: "subterrous:citrine_spectacles" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
 		}
 	]
 }

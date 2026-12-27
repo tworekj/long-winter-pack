@@ -641,5 +641,74 @@
 			x: 18.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["6697D5BD590F29A2"]
+			icon: {
+				id: "subterrous:wolfram_ingot"
+			}
+			id: "60608B4D303F5B7B"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "2227516D2F7D9992"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "42556A2809427379"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "67BC5FAF9CE22210"
+					item: { count: 1, id: "subterrous:wolfram_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "4949436D4826512B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "59A59EE4308C014D"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+				{
+					id: "1DD84D71D2501ED2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/mo_verse"
+					criterion: ""
+					id: "347742CBD27CFC45"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: -3.0d
+		}
 	]
 }

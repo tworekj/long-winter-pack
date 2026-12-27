@@ -514,5 +514,65 @@
 			x: -8.0d
 			y: 6.5d
 		}
+		{
+			dependencies: ["623B511D566AADF1"]
+			icon: {
+				id: "minecraft:iron_nugget"
+			}
+			id: "0DDBD24BF7D0F6DC"
+			rewards: [
+				{
+					count: 32
+					id: "723983817B7A4D64"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "1B7C4698E12B1A3D"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "longwinter:story/paid_in_full"
+					criterion: ""
+					id: "7DFED13AC3EB8576"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2A97761742042812"]
+			icon: {
+				id: "create_engines:crankshaft"
+			}
+			id: "013C9834EB7FDB11"
+			optional: true
+			rewards: [
+				{
+					id: "2A7CAAD9D0EDE971"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "0835CBB34CA280A3"
+					item: { count: 1, id: "create_engines:crankshaft" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 3.5d
+		}
 	]
 }

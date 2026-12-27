@@ -231,5 +231,40 @@
 			x: 4.5d
 			y: -4.0d
 		}
+		{
+			dependencies: ["59410E7F662E5C72"]
+			icon: {
+				id: "minecraft:candle"
+			}
+			id: "15EDDF0CFA6E587C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "06E56C9A077C588D"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "4727E474EB02629F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_stranger"
+					criterion: ""
+					id: "2440D853C5E2F768"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: -4.0d
+		}
 	]
 }

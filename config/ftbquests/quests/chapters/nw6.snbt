@@ -628,5 +628,40 @@
 			x: -8.0d
 			y: 7.0d
 		}
+		{
+			dependencies: ["2CF51959FE537A26"]
+			icon: {
+				id: "longwinter:wireless"
+			}
+			id: "30E13ED2B5625F7A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "744A281FED2627AB"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					id: "0DB99A36F0A2749D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/radio_nether"
+					criterion: ""
+					id: "26D53213C6837025"
+					type: "advancement"
+				}
+			]
+			x: -8.0d
+			y: 10.0d
+		}
 	]
 }
