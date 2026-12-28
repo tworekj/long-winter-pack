@@ -526,7 +526,7 @@ hash = "9779fb4bd84e326132b39004eebcf1fccca8f9d080b3ed80cb6660261e409ce2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw7.snbt"
-hash = "fb535f6a599b1ae585730c3c7f6289865fbab2b13f4ff7a8561fec77aab9cf52"
+hash = "227f86c808345e7e22d2c27f9dbbb067a22c73a10949d55c7e43e4a85860d0a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw8.snbt"
@@ -554,7 +554,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3e3d469ddc5d91d57eab6a53593adb8868b29fdae879e0000ff52d642772a914"
+hash = "d2a3fddad3b98eae98a8275445a4ad1388d1ad55be5c3992f03986536e817fad"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -985,14 +985,6 @@ file = "config/selling_bin-server.toml"
 hash = "4066c5339cd925118e1a307727a9e37386a325fd257bdbd8f9298655571c95cd"
 
 [[files]]
-file = "config/serilum/biomespawnpoint.json"
-hash = "5f2d25de6ce88dec606528498f8c38a62c112bcdce5b56b251a32ae1336fd781"
-
-[[files]]
-file = "config/serilum/collective.json"
-hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
-
-[[files]]
 file = "config/simplefog.json"
 hash = "aa71c135a6888b647c96242305e3a96dd028f4e121169a1c1ecf1774250fff9d"
 
@@ -1230,7 +1222,7 @@ hash = "78dd742fba0785a52a14931624394784010adad37da3498198b479a47956258d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "9bdec312cd17cac530f00d76f016aee5a46daf1a358239d29cdcacb3da70a352"
+hash = "637e61b20c64657fb5c12fe2e132e65f10a15dc54b951be7c3365636450f59f5"
 
 [[files]]
 file = "config/terralith.json"
@@ -1358,11 +1350,6 @@ hash = "50d2ef3b3aa2aa663738bb8901675f18502bf6df6befa1964b0fe6097126b810"
 metafile = true
 
 [[files]]
-file = "mods/biome-spawn-point.pw.toml"
-hash = "b7ae89f8e0296f5857de02720b66d2c76b09bcb078b6374f1af238320444c4e7"
-metafile = true
-
-[[files]]
 file = "mods/blueprint.pw.toml"
 hash = "5671741cc92e6364fd8171d90323436fbd57cd7b330ef5a624a10bf0c73bf2d3"
 metafile = true
@@ -1410,11 +1397,6 @@ metafile = true
 [[files]]
 file = "mods/cold-sweat.pw.toml"
 hash = "17e8c50bbb87dcd0c4fcc2d856e02ca763e35596cba506c23653050f7a998ecb"
-metafile = true
-
-[[files]]
-file = "mods/collective.pw.toml"
-hash = "f0aed00b59500237ba96aeaeb09f9e956dc47f28c9914f4a6805bdb611cafb86"
 metafile = true
 
 [[files]]
@@ -1786,7 +1768,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "f69e5df8be52e689d0b8d6166e42ea2fb54dc8cfa5e41bfbc115a9fb061f47c7"
+hash = "23099533c921152123eb8423fa51263b5a4c4fc5524db77c57e6b1d6c66577cd"
 metafile = true
 
 [[files]]
@@ -1795,8 +1777,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.6.0.pw.toml"
-hash = "448816a21f57244f5261dd99bb9700b1c25384cce551737db749b3a853393e60"
+file = "mods/longwinter-2.7.0.pw.toml"
+hash = "ff18fc5d2d1416b9d2f3bbe829450a34cbad3c70d8dff6237253e58f471671dc"
 metafile = true
 
 [[files]]

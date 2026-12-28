@@ -762,7 +762,7 @@
 			y: 4.8d
 		}
 		{
-			dependencies: ["29953DC9BBF8215E"]
+			dependencies: ["79A7752A9239F50D"]
 			icon: {
 				id: "minecraft:lectern"
 			}
@@ -796,8 +796,8 @@
 					}
 				}
 			]
-			x: -8.8d
-			y: 6.6d
+			x: -10.0d
+			y: 3.2d
 		}
 		{
 			dependencies: ["43FCAF202F11E480"]

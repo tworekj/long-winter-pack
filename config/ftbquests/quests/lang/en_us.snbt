@@ -105,7 +105,7 @@
 	quest.0DDDB6328CEACB17.quest_desc: ["Craft a Spruce Backpack Shelf. Hang a spare pack by the gangway with food and tackle for a quick trip ashore."]
 	quest.0DDDB6328CEACB17.quest_subtitle: "Backpacked"
 	quest.0DDDB6328CEACB17.title: "Bags by the Door"
-	quest.0EE91DCE8CC37080.quest_desc: ["Go under the ice and listen for the &bbell&r. It comes from where you need to go. From a deck you can see a &bcold green light&r under the water that way.", "", "There is a ledger on the lectern in the hall."]
+	quest.0EE91DCE8CC37080.quest_desc: ["A side trip for chapter 7, not needed to go on.", "", "No need to search, and you can't miss it: once you have been to the Nether, sail into a frozen ocean. A &bbell&r starts under the ice, with a &bcold green light&r that way.", "", "Bring a diving suit and a dive lamp.", "", "There is a ledger on the lectern in the hall."]
 	quest.0EE91DCE8CC37080.title: "The Drowned Harbour"
 	quest.1003A1C7F6BD827E.quest_desc: ["Cold Sweat's &bSoulspring Lamp&r keeps you cool in the Nether. You need a &bHeart of the Sea&r (from buried treasure) to make it, and &bSoul Sprouts&r to fuel it."]
 	quest.1003A1C7F6BD827E.title: "Soulspring Lamp"
@@ -181,7 +181,7 @@
 	quest.2368BCE7581BE5A5.title: "The One-Armed Winch"
 	quest.23D6F0AA8033AD62.quest_desc: ["You found the town on the water. Old Mo says whoever catches the King of the Frost ends the winter."]
 	quest.23D6F0AA8033AD62.title: "Trade Winds"
-	quest.2425B4713D28B860.quest_desc: ["The big white &bshell&r in the Kittiwake's cabin. Every Company ship carries one. What is said into one is heard in the others.", "", "Set it down near where you live, or carry it. Everybody close to it hears it. Right-click it to hear everything again. You can make another one from bone meal, copper and planks.", "", "&6Captain Varga, in the margin: &r&7&o\"If you can hear them, they can hear you.\"&r"]
+	quest.2425B4713D28B860.quest_desc: ["The big white &bshell&r in the Kittiwake's cabin. Every Company ship carries one. What is said into one is heard in the others.", "", "Both work: set it down, on land or aboard a ship, or just carry it. Everybody close to it hears it. You can make another one from bone meal, copper and planks.", "", "When it calls, &bright-click&r it, or press the &bswap-hands key&r if it is in your pack. It keeps calling until someone picks up. Right-click a quiet shell to read what was said.", "", "&6Captain Varga, in the margin: &r&7&o\"If you can hear them, they can hear you.\"&r"]
 	quest.2425B4713D28B860.title: "The Ship's Shell"
 	quest.242B7E73CBA64948.quest_desc: ["At a &bSewing Table&r you sew warm material into any armor. Each piece takes one slot (a chestplate has 6). Better material, warmer armor:", "&7Leather: 1 cold, 1 heat. Plain.&r", "&7Rabbit hide: 1 cold, half heat.&r", "&7Wool: 1.5 cold.&r", "&7Penguin feather: 1.5 cold. Water-repellent: you get less cold from being wet.&r", "&7Goat fur (shear a goat): 2 cold. Sturdy: freezing hurts you less.&r", "&7Homespun wool (Alpine Whispers): 2 cold, half heat. Snug: you freeze more slowly.&r", "&7Boar hide (Naturalist): 1.5 cold, 1.5 heat. Even: you freeze and overheat a bit more slowly.&r", "&7Bear fur (Naturalist): 3 cold, the warmest. Too warm near fires: you overheat sooner.&r", "Bare metal makes both cold and heat harder to bear. Insulating each metal piece protects you. At the hot springs, fish for &bCichlid&r to sew in a heat lining. Hover over a material to see its stats.", "", "Insulate one piece of armor. With lined clothes you can work outside in daylight. At night, still get inside.", "", "&bWeather matters.&r Snowfall makes it colder outside, and a blizzard (a thunderstorm) much colder. Lined clothes are not enough for a blizzard. A roof helps on land and at sea. Close low doors against the draft and vent smoke overhead. Sleeping does not end a storm.", "", "&6Captain Varga, in the margin: &r&7&o\"The wind at sea is worse than anything on land. Line everything.\"&r"]
 	quest.242B7E73CBA64948.title: "Lined Clothes"
@@ -197,7 +197,7 @@
 	quest.2693FECA12F7B5E9.title: "Storm Caller"
 	quest.2883782F7A5874DB.quest_desc: ["Make &bMurkwater Bait&r from a lily pad and bone meal (fish lily pads up in swamps and ice marshes). Catch a &bLily Snapper&r in a swamp or ice marsh."]
 	quest.2883782F7A5874DB.title: "Murky Water"
-	quest.29953DC9BBF8215E.quest_desc: ["Dive under the pack ice of a frozen ocean with a diving suit on. A dive lamp (a lantern, glass and a copper ingot) lights the way; it burns fuel under water, and you refuel it with coal at an anvil.", "", "&6Captain Varga, in the margin: &r&7&o\"Nothing lives down there that likes a lamp.\"&r"]
+	quest.29953DC9BBF8215E.quest_desc: ["Training for the dive to the drowned harbour.", "", "Dive under the pack ice of a frozen ocean with a diving suit on. A dive lamp (a lantern, glass and a copper ingot) lights the way; it burns fuel under water, and you refuel it with coal at an anvil.", "", "&6Captain Varga, in the margin: &r&7&o\"Nothing lives down there that likes a lamp.\"&r"]
 	quest.29953DC9BBF8215E.quest_subtitle: "Take a lamp"
 	quest.29953DC9BBF8215E.title: "Under the Ice"
 	quest.29F7143E671D522E.quest_desc: ["Be out under open sky on a clear night, with the shell. Look north."]
@@ -239,7 +239,7 @@
 	quest.301698CBA04A970F.title: "Make Camp"
 	quest.3027DBF954776232.quest_desc: ["Fish the debris out with a &bFishing Net&r. Sometimes you pull up a &bSoaked Bag&r. Open it and see what the sea kept.", "", "&6Captain Varga, in the margin: &r&7&o\"Half my cargo is out there. Keep what you find. Call it back pay.\"&r"]
 	quest.3027DBF954776232.title: "Salvage Net"
-	quest.30E13ED2B5625F7A.quest_desc: ["Hold the shell to your ear on the other side of the portal.", "", "Stay a minute or more, then come home."]
+	quest.30E13ED2B5625F7A.quest_desc: ["Take the shell to the other side of the portal.", "", "Stay a minute or more, then come home and pick up when it calls."]
 	quest.30E13ED2B5625F7A.title: "Not Even the Sea"
 	quest.310242AD6C4C38CF.quest_desc: ["Take her out for real, with the &bshell&r aboard, and steer for the &6small light&r low on the water. Right-click the shell if you lose it.", "", "Make a turn on the way, bring her to a stop, and check that everybody can reach the helm and climb back on deck.", "", "&7No shell? Three hundred blocks under way count too.&r"]
 	quest.310242AD6C4C38CF.title: "Sea Trial"
@@ -349,7 +349,7 @@
 	quest.45BD807F092F346C.title: "Fresh Eggs"
 	quest.45C5D3073EB7618C.quest_desc: ["Click the checkmark when the charm is up and the argument has started."]
 	quest.45C5D3073EB7618C.title: "The Ship's Luck"
-	quest.46A8B9205603A745.quest_desc: ["Keep the shell near you at night once your ship has a name.", "", "&6Captain Varga, in the margin: &r&7&o\"On my ship nobody tells a stranger where the bunks are.\"&r"]
+	quest.46A8B9205603A745.quest_desc: ["Keep the shell near you at night once your ship has a name, and pick up when it calls.", "", "&6Captain Varga, in the margin: &r&7&o\"On my ship nobody tells a stranger where the bunks are.\"&r"]
 	quest.46A8B9205603A745.title: "Up Late"
 	quest.47A04EA4953826B2.quest_desc: ["A &bStorm Detector&r gives a redstone signal from the weather: 15 in a blizzard, 10 when a blizzard is less than three minutes away, 5 while it snows, 0 when it's clear.", "", "Put one on deck and wire it to a bell or a lamp, so the crew below knows when to come inside. With a comparator or Create's redstone links you can also start machines with it.", "", "&6Captain Varga, in the margin: &r&7&o\"Hale's design too. He wrote down every storm for thirty years, and the Company never paid him for it.\"&r"]
 	quest.47A04EA4953826B2.quest_subtitle: "Long Winter"
@@ -474,7 +474,7 @@
 	quest.609BF89217484019.title: "Charts"
 	quest.60D7742EAF596EE9.quest_desc: ["You built a real ship and named her yourself. Varga's hat is yours now."]
 	quest.60D7742EAF596EE9.title: "Build Her"
-	quest.610CD63EC78B53D2.quest_desc: ["Once the King is caught, listen at night.", "", "Holm's log has the right question, on the last page."]
+	quest.610CD63EC78B53D2.quest_desc: ["Once the King is caught, keep the shell near you at night and pick up when it calls.", "", "Holm's log has the right question, on the last page."]
 	quest.610CD63EC78B53D2.title: "One of Them Is Lying"
 	quest.622F402030BA2DE9.quest_desc: ["Optional. In an Ice Spikes biome, at night, something glows in the water. Use Legendary Bait and catch the &bAurora&r."]
 	quest.622F402030BA2DE9.title: "Aurora"
@@ -528,7 +528,7 @@
 	quest.6B55ED627FDF151E.title: "A Light on Every Corner"
 	quest.6CE7EB2C9DBE297C.quest_desc: ["You got back on the water. At night somebody talks in the shell: Captain Holm, on what's left of the Petrel."]
 	quest.6CE7EB2C9DBE297C.title: "On the Water"
-	quest.6D1BB1014AAB1B37.quest_desc: ["Sit by a &blit fire at night&r with the shell close by, and listen.", "", "When somebody asks you a question, open the chat and click an answer. The first answer counts for the whole crew. Saying nothing is an answer too."]
+	quest.6D1BB1014AAB1B37.quest_desc: ["Sit by a &blit fire at night&r with the shell set down close by or in your pack, on land or aboard.", "", "When it calls, right-click it, or press the swap-hands key if it is in your pack. It keeps calling until someone picks up.", "", "When he asks something, everybody picks an answer on the screen and most votes win. Saying nothing is an answer too."]
 	quest.6D1BB1014AAB1B37.title: "Any Ship"
 	quest.6E2992B31C114989.quest_desc: ["Win Mo's dawn lottery."]
 	quest.6E2992B31C114989.title: "Lucky Number"
