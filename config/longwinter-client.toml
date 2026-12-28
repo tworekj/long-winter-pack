@@ -97,7 +97,7 @@ renderAir = "new"
 	# Range: 8 ~ 48
 	casterFade = 48
 	#Tilts the sun and moon path toward the south by this many degrees, in the sky and for shadows, so noon
-	#still has short shadows. 0 is vanilla (straight overhead). Try /lwshadows tilt <degrees>.
+	#still has short shadows. 0 is vanilla (straight overhead). Try /lw view shadows tilt <degrees>.
 	# Default: 0.0
 	# Range: 0.0 ~ 30.0
 	sunTilt = 0.0
@@ -106,7 +106,7 @@ renderAir = "new"
 
 [camera]
 	#Temporary (2.5.147): a shoulder offset in rear view while Camera Unbound is not installed, to compare
-	#offset aiming on deck and on land. /lwshoulder <offset> or /lwshoulder off.
+	#offset aiming on deck and on land. /lw view shoulder <offset> or /lw view shoulder off.
 	shoulderTest = true
 	# Default: 0.75
 	# Range: -1.5 ~ 1.5

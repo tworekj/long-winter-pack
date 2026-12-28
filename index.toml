@@ -594,7 +594,7 @@ hash = "6509ae4ffdec69d81c54f5d52e42c6d7d507b68bd019e658486b37908c1a7ed8"
 
 [[files]]
 file = "config/gravestone-server.toml"
-hash = "d6bee13ae45904562fc651630ce48fa4e70cd3853fe2f488403c9b67d0c74c2a"
+hash = "68d3dedfc0d971ab30ad65ae96776fa9862b7a3d99c9574a4795c7e1bfdebb5a"
 
 [[files]]
 file = "config/handson_delight.properties"
@@ -810,7 +810,7 @@ hash = "18b4016645a01ca23dd45fc02b8b92405af47c0a0bfcdc9b5eeb89b8ce9329ab"
 
 [[files]]
 file = "config/longwinter-client.toml"
-hash = "bb8260889036f580d70b848382ad2199e175f34f552cd21291b6d3f0b35a0eec"
+hash = "8ec3e5b4bfb1da1b60d00a8c28f901b5da7dc7cdfc0af64d9d95e799fea0da58"
 
 [[files]]
 file = "config/longwinter-common.toml"
@@ -819,10 +819,6 @@ hash = "aae70fe19d187a30bfa0aef3a855d3203721e7012ecfb7be30601985d61be7c4"
 [[files]]
 file = "config/longwinter-food.toml"
 hash = "bb42c1352a9354c7d2c1e2b26ae35bc82c9a55dc64c5663883a13c23ff6325d5"
-
-[[files]]
-file = "config/longwinter-packs-enabled.txt"
-hash = "21a32133d27497507c1c9291081a81e375e76fb7e8b197f9e490ef371eb71ab0"
 
 [[files]]
 file = "config/longwinter-rendertest.properties"
@@ -907,38 +903,6 @@ hash = "e9915b61cdecca74b329441452b2a13b7619bf0bf1aab3f54278e1415b2085e1"
 [[files]]
 file = "config/petrichor-common.toml"
 hash = "96e19ceca5593ec94987f3ae7faa9207d19c5e32bfcce1c55bce3178681fc4b7"
-
-[[files]]
-file = "config/physicsmod/physics_animations_client_config.json"
-hash = "d8a629b25da461374926b02b6649ed90154cb1bb6ab7e5208f519b5bcf29b08b"
-
-[[files]]
-file = "config/physicsmod/physics_blocks_client_config.json"
-hash = "59fc2ed643a5c368536c65ce67337edf788b527ce7af35be6106cf153c63a82e"
-
-[[files]]
-file = "config/physicsmod/physics_client_config.json"
-hash = "c21569e32d32218fe06a8dbce208bfe52aac09f12dbb25acd6ddf13c4a4889f8"
-
-[[files]]
-file = "config/physicsmod/physics_cloth_config.json"
-hash = "c004242898b912a2ad1a836a4e017d921c1e8660180565ce56dc4cadc027e939"
-
-[[files]]
-file = "config/physicsmod/physics_mobs_client_config.json"
-hash = "752775debf65550a6a11ae2cc27c6f5c649cb8ac833a496e5c222d484bc63c14"
-
-[[files]]
-file = "config/physicsmod/physics_server_config.json"
-hash = "13b11a674a24d1ee83164140d00e0ded88ab9099a6e3f641eba3a9897dac083c"
-
-[[files]]
-file = "config/physicsmod/physics_snow_client_config.json"
-hash = "2756f1489ff1c62269b2d1af2d68a77137fbce5ca38bf88cdefd8c74e8a24f4f"
-
-[[files]]
-file = "config/physicsmod/physics_vines_client_config.json"
-hash = "69dbe0b01dc4556fb555641a99e409aa9695fdf6e52f5210560c6dab28ff11b8"
 
 [[files]]
 file = "config/pingwheel.json"
@@ -1822,7 +1786,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "848d2f095f32305463d93cd007cf2a089af28a130b05277ea8ed0d34f1a24e21"
+hash = "f69e5df8be52e689d0b8d6166e42ea2fb54dc8cfa5e41bfbc115a9fb061f47c7"
 metafile = true
 
 [[files]]
@@ -1831,8 +1795,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.5.157.pw.toml"
-hash = "b50af9c50cdc4502e915eff495421392e29c62afbbad554c97ea302bef890e1c"
+file = "mods/longwinter-2.6.0.pw.toml"
+hash = "448816a21f57244f5261dd99bb9700b1c25384cce551737db749b3a853393e60"
 metafile = true
 
 [[files]]
@@ -1913,11 +1877,6 @@ metafile = true
 [[files]]
 file = "mods/pf-neoforge.pw.toml"
 hash = "0e7805cc170c71cab41b100afbf212b9a665cf0c99875b3b2536a943fa99bb21"
-metafile = true
-
-[[files]]
-file = "mods/physics-mod-pro-v188l-neoforge-mc-1.21.1.pw.toml"
-hash = "6d9c14daa6d71a1aa845175a419e4cbf5b263aadb87174d656f5b728ad9a79e5"
 metafile = true
 
 [[files]]
