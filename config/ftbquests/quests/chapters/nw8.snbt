@@ -9,12 +9,12 @@
 	id: "313463DA8FF4B1E4"
 	images: [
 		{
-			height: 27.4167d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw8.png"
 			rotation: 0.0d
-			width: 49.0d
-			x: 11.5d
-			y: 2.25d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -45,8 +45,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -12.0d
+			y: -4.4d
 		}
 		{
 			dependencies: ["17D78ACE98F8118D"]
@@ -84,8 +84,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 0.0d
+			x: -8.4d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6A02744DDFBFA597"]
@@ -108,8 +108,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 3.5d
+			x: -8.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["7ED734CE2C84038A"]
@@ -141,8 +141,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 0.0d
+			x: 2.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["41C42D94C7758AF3"]
@@ -175,8 +175,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 4.0d
+			x: 2.0d
+			y: 4.4d
 		}
 		{
 			dependencies: ["41C42D94C7758AF3"]
@@ -192,7 +192,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/longwinter reveal captain"
+					command: "/lw story reveal captain"
 					elevate_perms: true
 					id: "26C0DD8933543625"
 					permission_level: 2
@@ -218,8 +218,8 @@
 					type: "item"
 				}
 			]
-			x: 21.5d
-			y: 0.0d
+			x: 8.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["7984E7CCEDB91615"]
@@ -243,8 +243,8 @@
 					type: "item"
 				}
 			]
-			x: 26.5d
-			y: 0.0d
+			x: 12.4d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0A36636DC892755F"]
@@ -267,8 +267,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -3.5d
+			x: -12.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["6A02744DDFBFA597"]
@@ -305,8 +305,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: -1.8d
+			x: -8.0d
+			y: -1.3d
 		}
 		{
 			dependencies: ["1211DBF0F4FB1A91" "5567A0013000166B"]
@@ -329,8 +329,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: 0.0d
+			x: -4.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["67368397AF5CBFF4"]
@@ -362,16 +362,22 @@
 					criterion: ""
 					id: "4284AB5A86FF3F1E"
 					type: "advancement"
+					icon: {
+						id: "longwinter:glass_bream"
+					}
 				}
 				{
 					advancement: "longwinter:story/bestiary_glow_pike"
 					criterion: ""
 					id: "27BC05D11D79D050"
 					type: "advancement"
+					icon: {
+						id: "longwinter:glow_pike"
+					}
 				}
 			]
-			x: 6.0d
-			y: 8.0d
+			x: 11.0d
+			y: 5.0d
 		}
 	]
 }

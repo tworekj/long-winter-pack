@@ -9,12 +9,12 @@
 	id: "691DCB27ED327892"
 	images: [
 		{
-			height: 32.0833d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw9.png"
 			rotation: 0.0d
-			width: 32.6667d
-			x: 2.0d
-			y: -1.75d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -43,7 +43,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.0d
+			x: -11.6d
 			y: 0.0d
 		}
 		{
@@ -76,8 +76,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -7.0d
+			x: -3.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3849CF45B229DBC6"]
@@ -109,8 +109,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 0.0d
+			x: -3.4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["3849CF45B229DBC6"]
@@ -142,8 +142,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: -3.4d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6F09913AD813FF03" "2BEBBDA9235CC89E" "1344ECC999FAD847" "1211DBF0F4FB1A91"]
@@ -172,7 +172,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -189,7 +189,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/longwinter reveal meet"
+					command: "/lw story reveal meet"
 					elevate_perms: true
 					id: "5F18E9F73B96F53A"
 					permission_level: 2
@@ -206,9 +206,12 @@
 					criterion: ""
 					id: "49BEDE217FC00EE5"
 					type: "advancement"
+					icon: {
+						id: "minecraft:heart_of_the_sea"
+					}
 				}
 			]
-			x: 7.0d
+			x: 7.4d
 			y: 0.0d
 		}
 		{
@@ -232,9 +235,12 @@
 					criterion: ""
 					id: "175D0CDD7CB82601"
 					type: "advancement"
+					icon: {
+						id: "minecraft:heart_of_the_sea"
+					}
 				}
 			]
-			x: 11.0d
+			x: 11.6d
 			y: 0.0d
 		}
 		{
@@ -258,8 +264,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: -3.5d
+			x: 3.4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1344ECC999FAD847"]
@@ -282,8 +288,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 3.5d
+			x: 3.4d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6F09913AD813FF03"]
@@ -325,10 +331,13 @@
 					criterion: ""
 					id: "596B8D14D70762E7"
 					type: "advancement"
+					icon: {
+						id: "longwinter:fulmar_pay_chest"
+					}
 				}
 			]
-			x: 0.0d
-			y: -10.5d
+			x: -6.4d
+			y: -1.3d
 		}
 		{
 			dependencies: ["3849CF45B229DBC6"]
@@ -345,10 +354,13 @@
 					criterion: ""
 					id: "5FF6EB63206DD45C"
 					type: "advancement"
+					icon: {
+						id: "minecraft:spruce_boat"
+					}
 				}
 			]
-			x: 2.6d
-			y: -8.7d
+			x: -11.6d
+			y: -4.0d
 		}
 		{
 			dependencies: ["6AB666094C806983"]
@@ -375,10 +387,13 @@
 					criterion: ""
 					id: "6A8CB7EC05DFE340"
 					type: "advancement"
+					icon: {
+						id: "simulated:rope_winch"
+					}
 				}
 			]
-			x: 6.0d
-			y: -8.7d
+			x: -8.2d
+			y: -5.4d
 		}
 		{
 			dependencies: ["16F62C340B47086D"]
@@ -410,10 +425,13 @@
 					criterion: ""
 					id: "5C56AC49BD3D24D3"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ember_eel"
+					}
 				}
 			]
-			x: 8.0d
-			y: 5.0d
+			x: 11.0d
+			y: 4.8d
 		}
 		{
 			dependencies: ["41C42D94C7758AF3"]
@@ -444,10 +462,13 @@
 					criterion: ""
 					id: "34D66C462BEC4EDD"
 					type: "advancement"
+					icon: {
+						id: "minecraft:amethyst_shard"
+					}
 				}
 			]
-			x: -7.0d
-			y: -4.0d
+			x: 11.0d
+			y: -4.6d
 		}
 		{
 			dependencies: ["3849CF45B229DBC6"]
@@ -479,15 +500,18 @@
 					criterion: ""
 					id: "27173CF2ECB0F841"
 					type: "advancement"
+					icon: {
+						id: "minecraft:sculk_sensor"
+					}
 				}
 			]
-			x: -7.0d
-			y: 4.0d
+			x: -11.6d
+			y: 3.8d
 		}
 		{
 			dependencies: ["7724D831712C7C11"]
 			icon: {
-				id: "longwinter:wireless"
+				id: "longwinter:ship_shell"
 			}
 			id: "2E957C88084B298E"
 			optional: true
@@ -514,10 +538,13 @@
 					criterion: ""
 					id: "05B02DB9BB18E626"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ship_shell"
+					}
 				}
 			]
-			x: -7.0d
-			y: 7.0d
+			x: -9.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["2E957C88084B298E"]
@@ -549,10 +576,13 @@
 					criterion: ""
 					id: "3E17C2199512E8D2"
 					type: "advancement"
+					icon: {
+						id: "minecraft:recovery_compass"
+					}
 				}
 			]
-			x: -3.5d
-			y: 7.0d
+			x: -5.8d
+			y: 6.4d
 		}
 		{
 			dependencies: ["6F09913AD813FF03"]
@@ -584,10 +614,13 @@
 					criterion: ""
 					id: "6AEFE66E90A63563"
 					type: "advancement"
+					icon: {
+						id: "minecraft:writable_book"
+					}
 				}
 			]
-			x: -2.6d
-			y: -8.7d
+			x: -6.4d
+			y: 1.3d
 		}
 	]
 }

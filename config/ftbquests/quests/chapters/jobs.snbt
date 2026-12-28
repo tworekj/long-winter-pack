@@ -9,12 +9,12 @@
 	id: "7678D89644B6D643"
 	images: [
 		{
-			height: 23.9167d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_jobs.png"
 			rotation: 0.0d
-			width: 20.4167d
-			x: 3.75d
-			y: 1.75d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -58,8 +58,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -9.0d
+			y: -5.1d
 		}
 		{
 			dependencies: ["59B95D90DF713761"]
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 0.0d
+			x: -3.0d
+			y: -5.1d
 		}
 		{
 			dependencies: ["1A26E2860E2C1618"]
@@ -125,8 +125,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.0d
-			y: 0.0d
+			x: 3.0d
+			y: -5.1d
 		}
 		{
 			dependencies: ["5C55D105B4AA6935"]
@@ -159,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 0.0d
+			x: 9.0d
+			y: -5.1d
 		}
 		{
 			dependencies: ["1E044C61BEB35A93"]
@@ -194,8 +194,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.5d
+			x: -9.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["790AD39ADA366864"]
@@ -220,8 +220,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.5d
+			x: -3.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["1B481F1A37CB365A" "1FAFA4CE6B36C8E3"]
@@ -253,8 +253,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.0d
-			y: 3.5d
+			x: 3.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["5B3E0F5BD403FA10"]
@@ -291,8 +291,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: 3.5d
+			x: 9.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["01F061D6213F07F5"]
@@ -326,8 +326,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -3.5d
+			x: -9.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["03651433B3180C13"]
@@ -350,8 +350,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.5d
-			y: -3.5d
+			x: -3.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["6B55ED627FDF151E" "2CF51959FE537A26"]
@@ -385,8 +385,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -3.5d
+			x: 3.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["7CDFBEF992B6E889"]
@@ -422,8 +422,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: -3.5d
+			x: 9.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -466,8 +466,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: -9.0d
+			y: 5.1d
 		}
 		{
 			dependencies: ["5DBE5692A2585CF9"]
@@ -492,8 +492,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 7.0d
+			x: -3.0d
+			y: 5.1d
 		}
 		{
 			dependencies: ["150F85E18362AD80"]
@@ -525,8 +525,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.0d
-			y: 7.0d
+			x: 3.0d
+			y: 5.1d
 		}
 	]
 }

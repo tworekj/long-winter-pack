@@ -9,12 +9,12 @@
 	id: "2D753FD647162F5A"
 	images: [
 		{
-			height: 25.6667d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw10.png"
 			rotation: 0.0d
-			width: 18.6667d
-			x: 3.0d
-			y: 3.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -43,9 +43,12 @@
 					criterion: ""
 					id: "35B0AEF605BAFBE0"
 					type: "advancement"
+					icon: {
+						id: "minecraft:packed_ice"
+					}
 				}
 			]
-			x: 0.0d
+			x: -11.0d
 			y: 0.0d
 		}
 		{
@@ -68,10 +71,13 @@
 					criterion: ""
 					id: "2920D1DBCC724359"
 					type: "advancement"
+					icon: {
+						id: "longwinter:lighthouse_lamp"
+					}
 				}
 			]
-			x: 3.0d
-			y: -3.0d
+			x: -4.4d
+			y: -5.0d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -94,8 +100,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: -4.4d
+			y: -0.2d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -118,8 +124,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 3.0d
+			x: -4.4d
+			y: -2.6d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -146,10 +152,13 @@
 					criterion: ""
 					id: "5130EFA031666839"
 					type: "advancement"
+					icon: {
+						id: "simulated:rope_winch"
+					}
 				}
 			]
-			x: 3.0d
-			y: 6.0d
+			x: -4.4d
+			y: 4.6d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -173,8 +182,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 9.0d
+			x: -4.4d
+			y: 2.2d
 		}
 		{
 			dependencies: ["75052F2851C2B78E" "7C7FE1C711D044C4" "3B0D3FDD2D43870D"]
@@ -196,8 +205,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
-			y: 8.0d
+			x: 2.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["2B06CE24A70A07FD" "3B0D3FDD2D43870D" "4CCBA06EBFE97F0B" "75052F2851C2B78E" "7BC3184893B5C36C"]
@@ -220,10 +229,13 @@
 					criterion: ""
 					id: "7582AA6E95B60A34"
 					type: "advancement"
+					icon: {
+						id: "minecraft:heart_of_the_sea"
+					}
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 9.0d
+			y: 1.7d
 		}
 	]
 }

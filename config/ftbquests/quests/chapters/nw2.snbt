@@ -9,10 +9,10 @@
 	id: "382CB2AB0C747C8D"
 	images: [
 		{
-			height: 25.6667d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw2.png"
 			rotation: 0.0d
-			width: 25.6667d
+			width: 37.3333d
 			x: 0.0d
 			y: 0.0d
 			corner: false
@@ -44,7 +44,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/longwinter reveal pier"
+					command: "/lw story reveal pier"
 					elevate_perms: true
 					id: "04EE85D19088E026"
 					permission_level: 2
@@ -62,7 +62,7 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -11.0d
 			y: 0.0d
 		}
 		{
@@ -100,7 +100,7 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -8.0d
 			y: -3.0d
 		}
 		{
@@ -139,8 +139,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: -6.0d
+			x: -5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["38D631BDBDC9E1C5"]
@@ -174,7 +174,7 @@
 					type: "advancement"
 				}
 			]
-			x: -3.0d
+			x: -12.5d
 			y: -3.0d
 		}
 		{
@@ -209,7 +209,7 @@
 					type: "advancement"
 				}
 			]
-			x: -3.0d
+			x: -8.0d
 			y: 3.0d
 		}
 		{
@@ -250,8 +250,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 3.0d
+			x: -11.0d
+			y: 3.6d
 		}
 		{
 			dependencies: ["38D631BDBDC9E1C5"]
@@ -282,8 +282,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -1.0d
+			y: -1.4d
 		}
 		{
 			dependencies: ["2176C98B86134F13"]
@@ -327,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -3.0d
+			x: 2.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["38D631BDBDC9E1C5"]
@@ -355,8 +355,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: 3.0d
+			x: -1.0d
+			y: 1.4d
 		}
 		{
 			dependencies: ["569B910D7644E152"]
@@ -398,8 +398,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 6.0d
+			x: 2.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4CEA15226688614B"]
@@ -431,8 +431,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 6.0d
+			x: -5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2176C98B86134F13" "569B910D7644E152"]
@@ -455,7 +455,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
+			x: 6.5d
 			y: 0.0d
 		}
 		{
@@ -517,8 +517,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -6.0d
+			x: 11.5d
+			y: -2.4d
 		}
 		{
 			dependencies: ["569B910D7644E152"]
@@ -543,8 +543,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.0d
+			x: -1.6d
+			y: 4.2d
 		}
 		{
 			dependencies: ["6D1BB1014AAB1B37"]
@@ -576,10 +576,13 @@
 					criterion: ""
 					id: "3E073F7E84B15C09"
 					type: "advancement"
+					icon: {
+						id: "minecraft:barrel"
+					}
 				}
 			]
-			x: -9.0d
-			y: 0.0d
+			x: 11.5d
+			y: 2.4d
 		}
 		{
 			icon: {
@@ -611,8 +614,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.0d
-			y: 3.0d
+			x: 1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -640,8 +643,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -6.0d
+			x: -3.9d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -663,8 +666,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.0d
-			y: -6.0d
+			x: -6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -691,8 +694,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: -6.0d
+			x: 3.9d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -715,8 +718,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -740,8 +743,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: -1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -764,8 +767,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 6.0d
+			x: -9.1d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -788,8 +791,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 9.1d
+			y: 6.55d
 		}
 	]
 }

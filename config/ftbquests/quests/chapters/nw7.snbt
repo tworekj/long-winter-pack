@@ -9,12 +9,12 @@
 	id: "1042EA39EA2025DB"
 	images: [
 		{
-			height: 35.0d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw7.png"
 			rotation: 0.0d
-			width: 31.5d
-			x: 6.5d
-			y: 4.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -52,8 +52,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -12.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -89,8 +89,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -3.0d
+			x: -7.6d
+			y: -4.4d
 		}
 		{
 			dependencies: ["5DCA526C5C435C09"]
@@ -123,8 +123,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -3.0d
+			x: -4.4d
+			y: -5.2d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -160,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -1.0d
+			x: -7.6d
+			y: -2.1d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -192,8 +192,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 1.0d
+			x: -7.6d
+			y: 0.2d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -238,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.0d
+			x: -7.6d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2FB02916F6742D54"]
@@ -285,8 +285,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 0.5d
+			x: -4.4d
+			y: -0.3d
 		}
 		{
 			dependencies: ["5DCA526C5C435C09" "2883782F7A5874DB" "75D90F394F67EF1A" "785B889B4D9F8AB8"]
@@ -316,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0A36636DC892755F"]
@@ -340,10 +340,13 @@
 					criterion: ""
 					id: "68BB998B6859D545"
 					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
 				}
 			]
-			x: 11.5d
-			y: 2.5d
+			x: 11.4d
+			y: -1.0d
 		}
 		{
 			dependencies: ["43FCAF202F11E480"]
@@ -368,8 +371,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 0.0d
+			y: -4.6d
 		}
 		{
 			dependencies: ["43FCAF202F11E480"]
@@ -415,8 +418,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.0d
+			x: 3.2d
+			y: -4.2d
 		}
 		{
 			icon: {
@@ -439,10 +442,13 @@
 					criterion: ""
 					id: "436EF55A94B3D42D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:dolphin_spawn_egg"
+					}
 				}
 			]
-			x: 5.0d
-			y: 8.0d
+			x: -4.6d
+			y: 5.6d
 		}
 		{
 			icon: {
@@ -465,10 +471,13 @@
 					criterion: ""
 					id: "788E82E2130E9D0E"
 					type: "advancement"
+					icon: {
+						id: "minecraft:goat_horn"
+					}
 				}
 			]
-			x: 9.0d
-			y: 8.0d
+			x: 2.6d
+			y: 5.6d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -528,8 +537,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.5d
+			x: -12.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["037E3AE0B32ABDA2"]
@@ -567,14 +576,17 @@
 					criterion: ""
 					id: "1E8F15E3F8742069"
 					type: "advancement"
+					icon: {
+						id: "minecraft:dolphin_spawn_egg"
+					}
 				}
 				{
 					id: "43CC63C3C8E6BD93"
 					type: "checkmark"
 				}
 			]
-			x: 5.0d
-			y: 11.0d
+			x: -1.6d
+			y: 5.6d
 		}
 		{
 			dependencies: ["2B437DB15F9F150C"]
@@ -615,14 +627,17 @@
 					criterion: ""
 					id: "1DDB0D46A0144703"
 					type: "advancement"
+					icon: {
+						id: "minecraft:note_block"
+					}
 				}
 				{
 					id: "30FCCF3389491202"
 					type: "checkmark"
 				}
 			]
-			x: 9.0d
-			y: 11.0d
+			x: 5.6d
+			y: 5.6d
 		}
 		{
 			dependencies: ["596BF008B40467FE"]
@@ -654,16 +669,22 @@
 					criterion: ""
 					id: "52E3B135B1CE0F0E"
 					type: "advancement"
+					icon: {
+						id: "longwinter:tide_candle"
+					}
 				}
 				{
 					advancement: "longwinter:story/bestiary_moon_perch"
 					criterion: ""
 					id: "78ACCF577796ABAF"
 					type: "advancement"
+					icon: {
+						id: "longwinter:moon_perch"
+					}
 				}
 			]
-			x: 13.0d
-			y: 8.0d
+			x: 11.0d
+			y: 5.6d
 		}
 		{
 			dependencies: ["762BEC36690D818D"]
@@ -694,10 +715,13 @@
 					criterion: ""
 					id: "73C4ABD138E6CE5F"
 					type: "advancement"
+					icon: {
+						id: "longwinter:dive_lamp"
+					}
 				}
 			]
-			x: 3.0d
-			y: 9.0d
+			x: -12.0d
+			y: 5.6d
 		}
 		{
 			dependencies: ["29953DC9BBF8215E"]
@@ -729,13 +753,16 @@
 					criterion: ""
 					id: "4CDB7761864CDA9C"
 					type: "advancement"
+					icon: {
+						id: "minecraft:glow_ink_sac"
+					}
 				}
 			]
-			x: 6.0d
-			y: 9.0d
+			x: -8.8d
+			y: 4.8d
 		}
 		{
-			dependencies: ["1CFA0ED914C5B2D4"]
+			dependencies: ["29953DC9BBF8215E"]
 			icon: {
 				id: "minecraft:lectern"
 			}
@@ -764,10 +791,13 @@
 					criterion: ""
 					id: "5CE9186BFD4CC87D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lectern"
+					}
 				}
 			]
-			x: 9.0d
-			y: 9.0d
+			x: -8.8d
+			y: 6.6d
 		}
 		{
 			dependencies: ["43FCAF202F11E480"]
@@ -801,7 +831,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/longwinter reveal springs"
+					command: "/lw story reveal springs"
 					elevate_perms: true
 					id: "093CD2B90648AB9E"
 					permission_level: 2
@@ -818,16 +848,22 @@
 					criterion: ""
 					id: "341546CAED223071"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ship_lamp"
+					}
 				}
 				{
 					advancement: "longwinter:story/ice_run"
 					criterion: ""
 					id: "340B4AD314D79AE7"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ship_lamp"
+					}
 				}
 			]
-			x: 11.5d
-			y: 0.0d
+			x: 6.4d
+			y: -1.0d
 		}
 		{
 			dependencies: ["43FCAF202F11E480" "6697D5BD590F29A2"]
@@ -860,8 +896,8 @@
 					type: "biome"
 				}
 			]
-			x: 3.0d
-			y: 12.0d
+			x: 1.2d
+			y: 2.4d
 		}
 		{
 			dependencies: ["24B034534877459A"]
@@ -894,8 +930,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 12.0d
+			x: 4.4d
+			y: 2.4d
 		}
 	]
 }

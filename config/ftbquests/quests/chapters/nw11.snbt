@@ -9,12 +9,12 @@
 	id: "0CCE3E82860331B2"
 	images: [
 		{
-			height: 33.8333d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw11.png"
 			rotation: 0.0d
-			width: 42.0d
-			x: 5.0d
-			y: -1.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -43,9 +43,12 @@
 					criterion: ""
 					id: "705BC72FC9970D0F"
 					type: "advancement"
+					icon: {
+						id: "minecraft:sunflower"
+					}
 				}
 			]
-			x: -5.0d
+			x: -12.0d
 			y: 0.0d
 		}
 		{
@@ -68,10 +71,13 @@
 					criterion: ""
 					id: "18C36E55D7296EB1"
 					type: "advancement"
+					icon: {
+						id: "minecraft:paper"
+					}
 				}
 			]
-			x: -3.5d
-			y: -4.5d
+			x: -10.0d
+			y: -3.2d
 		}
 		{
 			dependencies: ["2A97761742042812"]
@@ -93,9 +99,12 @@
 					criterion: ""
 					id: "393331074B1FA545"
 					type: "advancement"
+					icon: {
+						id: "minecraft:oak_sign"
+					}
 				}
 			]
-			x: 0.0d
+			x: -7.0d
 			y: 0.0d
 		}
 		{
@@ -119,10 +128,13 @@
 					criterion: ""
 					id: "24F701E7A6B5C241"
 					type: "advancement"
+					icon: {
+						id: "longwinter:lighthouse_lamp"
+					}
 				}
 			]
-			x: -8.0d
-			y: -2.5d
+			x: -13.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["0CF126F159EFEE27" "623B511D566AADF1"]
@@ -153,8 +165,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.5d
-			y: -8.5d
+			x: -7.0d
+			y: -4.4d
 		}
 		{
 			dependencies: ["623B511D566AADF1"]
@@ -176,10 +188,13 @@
 					criterion: ""
 					id: "189CE1D08BA13ADD"
 					type: "advancement"
+					icon: {
+						id: "minecraft:salmon"
+					}
 				}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: -2.6d
+			y: 3.4d
 		}
 		{
 			dependencies: ["4FAF554744D047E5"]
@@ -211,10 +226,13 @@
 					criterion: ""
 					id: "6D11413A1DEFB965"
 					type: "advancement"
+					icon: {
+						id: "simulated:rope_winch"
+					}
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 1.0d
+			y: 3.4d
 		}
 		{
 			dependencies: ["2D6B5F8AE2B70E2E"]
@@ -236,10 +254,13 @@
 					criterion: ""
 					id: "0A9EDF2AEB104952"
 					type: "advancement"
+					icon: {
+						id: "longwinter:cabin_hook"
+					}
 				}
 			]
-			x: 13.5d
-			y: 0.0d
+			x: 4.6d
+			y: 3.4d
 		}
 		{
 			dependencies: ["623B511D566AADF1"]
@@ -261,10 +282,13 @@
 					criterion: ""
 					id: "026377D7D4F0C8DF"
 					type: "advancement"
+					icon: {
+						id: "longwinter:barometer"
+					}
 				}
 			]
-			x: 1.2d
-			y: -4.5d
+			x: -2.6d
+			y: -3.4d
 		}
 		{
 			dependencies: ["2BE2283E57F146D2"]
@@ -286,10 +310,13 @@
 					criterion: ""
 					id: "10797D0C25A49BA4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:blue_ice"
+					}
 				}
 			]
-			x: 4.5d
-			y: -7.8d
+			x: 0.6d
+			y: -3.4d
 		}
 		{
 			dependencies: ["7F6C5C8D9226FE64"]
@@ -321,10 +348,13 @@
 					criterion: ""
 					id: "3174A064CD0C8A88"
 					type: "advancement"
+					icon: {
+						id: "longwinter:fire_basket"
+					}
 				}
 			]
-			x: 13.5d
-			y: -7.8d
+			x: 4.0d
+			y: -3.4d
 		}
 		{
 			dependencies: ["2CA93A487C75CCF0"]
@@ -346,10 +376,13 @@
 					criterion: ""
 					id: "29CA8CF6A88CDEE2"
 					type: "advancement"
+					icon: {
+						id: "longwinter:aldous_stone"
+					}
 				}
 			]
-			x: 16.8d
-			y: -4.5d
+			x: 7.4d
+			y: -3.4d
 		}
 		{
 			dependencies: ["623B511D566AADF1"]
@@ -372,10 +405,13 @@
 					criterion: ""
 					id: "1D63EF59CD9AD2BF"
 					type: "advancement"
+					icon: {
+						id: "longwinter:pilots_whistle"
+					}
 				}
 			]
-			x: 9.0d
-			y: -4.2d
+			x: 1.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4E74C4D51D3424C0"]
@@ -406,10 +442,13 @@
 					criterion: ""
 					id: "303C4F7C395B32C4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:red_banner"
+					}
 				}
 			]
-			x: 9.0d
-			y: -6.2d
+			x: 4.6d
+			y: -1.3d
 		}
 		{
 			dependencies: ["3EBB03465EA8F673" "4423AB95D25896D6" "4E74C4D51D3424C0"]
@@ -440,9 +479,12 @@
 					criterion: ""
 					id: "29A37D10395CBCB1"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lantern"
+					}
 				}
 			]
-			x: 18.0d
+			x: 11.4d
 			y: 0.0d
 		}
 		{
@@ -475,10 +517,13 @@
 					criterion: ""
 					id: "2DFF416CAF0B250C"
 					type: "advancement"
+					icon: {
+						id: "longwinter:late_light"
+					}
 				}
 			]
-			x: -8.0d
-			y: 3.0d
+			x: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["37443223655BE9B0"]
@@ -509,10 +554,13 @@
 					criterion: ""
 					id: "7E6FFBC6A950C98E"
 					type: "advancement"
+					icon: {
+						id: "longwinter:glow_set"
+					}
 				}
 			]
-			x: -8.0d
-			y: 6.5d
+			x: 12.2d
+			y: 6.0d
 		}
 		{
 			dependencies: ["623B511D566AADF1"]
@@ -544,10 +592,13 @@
 					criterion: ""
 					id: "7DFED13AC3EB8576"
 					type: "advancement"
+					icon: {
+						id: "minecraft:iron_nugget"
+					}
 				}
 			]
-			x: 0.0d
-			y: 3.5d
+			x: -7.0d
+			y: 3.6d
 		}
 		{
 			dependencies: ["2A97761742042812"]
@@ -571,8 +622,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 3.5d
+			x: -12.0d
+			y: 3.4d
 		}
 	]
 }

@@ -9,12 +9,12 @@
 	id: "78BCBEAA0DE07A17"
 	images: [
 		{
-			height: 24.5d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw4.png"
 			rotation: 0.0d
-			width: 32.6667d
+			width: 37.3333d
 			x: 0.0d
-			y: -1.5d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -56,7 +56,7 @@
 				}
 			]
 			x: 0.0d
-			y: -4.0d
+			y: -4.2d
 		}
 		{
 			dependencies: ["6340AD94DE762863"]
@@ -89,8 +89,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.0d
-			y: 0.0d
+			x: -2.6d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6340AD94DE762863"]
@@ -113,8 +113,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 1.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["1094C4D15B548ED3"]
@@ -153,8 +153,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 2.0d
+			x: 2.6d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6340AD94DE762863"]
@@ -199,8 +199,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 4.4d
+			y: -2.4d
 		}
 		{
 			dependencies: ["54BB10363BACD56D"]
@@ -234,8 +234,8 @@
 					type: "advancement"
 				}
 			]
-			x: -6.0d
-			y: 2.0d
+			x: -6.8d
+			y: -1.0d
 		}
 		{
 			dependencies: ["70CD1C577E46B84E"]
@@ -276,8 +276,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 5.4d
+			y: 1.0d
 		}
 		{
 			dependencies: ["54BB10363BACD56D" "1094C4D15B548ED3"]
@@ -313,8 +313,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 4.0d
+			x: -0.8d
+			y: 2.8d
 		}
 		{
 			icon: {
@@ -337,10 +337,13 @@
 					criterion: ""
 					id: "4BB0B1D756B8B808"
 					type: "advancement"
+					icon: {
+						id: "minecraft:light_blue_carpet"
+					}
 				}
 			]
-			x: -9.0d
-			y: 0.0d
+			x: -12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["70CD1C577E46B84E"]
@@ -373,8 +376,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.0d
+			x: 7.8d
+			y: -4.4d
 		}
 		{
 			dependencies: ["70CD1C577E46B84E"]
@@ -407,8 +410,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 7.8d
+			y: -2.4d
 		}
 		{
 			dependencies: ["70CD1C577E46B84E"]
@@ -441,8 +444,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 7.8d
+			y: -0.4d
 		}
 		{
 			dependencies: ["72427C18438BFA2F" "340A6B97FD66EDE6" "21B16919EA63B932"]
@@ -480,8 +483,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 11.4d
+			y: -2.4d
 		}
 		{
 			dependencies: ["35F974C4706A4248"]
@@ -522,14 +525,17 @@
 					criterion: ""
 					id: "7E97826B1A8D192D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:light_blue_carpet"
+					}
 				}
 				{
 					id: "2B81E2FFA57500F9"
 					type: "checkmark"
 				}
 			]
-			x: -6.0d
-			y: -2.0d
+			x: -9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["310242AD6C4C38CF"]
@@ -555,8 +561,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -9.0d
-			y: -5.0d
+			x: -12.0d
+			y: -1.8d
 		}
 		{
 			dependencies: ["25F4FF4C4B330CB2"]
@@ -597,14 +603,17 @@
 					criterion: ""
 					id: "43204DE6BC03E2C4"
 					type: "advancement"
+					icon: {
+						id: "longwinter:lighthouse_lamp"
+					}
 				}
 				{
 					id: "6CFDFB0AE8731721"
 					type: "checkmark"
 				}
 			]
-			x: -6.0d
-			y: -5.0d
+			x: -9.4d
+			y: -1.8d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -634,10 +643,13 @@
 					criterion: ""
 					id: "66468843C61CE492"
 					type: "advancement"
+					icon: {
+						id: "minecraft:spyglass"
+					}
 				}
 			]
-			x: 3.0d
-			y: -4.0d
+			x: -12.0d
+			y: -4.2d
 		}
 		{
 			dependencies: ["6340AD94DE762863"]
@@ -669,10 +681,13 @@
 					criterion: ""
 					id: "45AD44013B373002"
 					type: "advancement"
+					icon: {
+						id: "minecraft:campfire"
+					}
 				}
 			]
-			x: -3.0d
-			y: -7.0d
+			x: -3.2d
+			y: -4.2d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -704,10 +719,13 @@
 					criterion: ""
 					id: "7675BA52E5A8ADEC"
 					type: "advancement"
+					icon: {
+						id: "minecraft:white_bed"
+					}
 				}
 			]
-			x: -9.0d
-			y: 2.5d
+			x: -7.4d
+			y: 3.0d
 		}
 		{
 			dependencies: ["29F7143E671D522E"]
@@ -740,8 +758,8 @@
 					type: "biome"
 				}
 			]
-			x: 3.0d
-			y: -7.0d
+			x: -9.0d
+			y: -4.2d
 		}
 		{
 			icon: {
@@ -768,8 +786,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.0d
-			y: -4.0d
+			x: -1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -797,8 +815,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 4.0d
+			x: 3.9d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -821,8 +839,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 4.0d
+			x: -9.1d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -845,8 +863,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.0d
+			x: 6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -869,8 +887,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 2.0d
+			x: -6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -893,8 +911,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -2.0d
+			x: 9.1d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -917,8 +935,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -7.0d
+			x: 1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -941,8 +959,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -2.0d
+			x: -3.9d
+			y: 6.55d
 		}
 	]
 }

@@ -9,12 +9,12 @@
 	id: "097D70BBED309360"
 	images: [
 		{
-			height: 16.3333d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw12.png"
 			rotation: 0.0d
-			width: 32.6667d
-			x: 9.0d
-			y: -2.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -47,10 +47,13 @@
 					criterion: ""
 					id: "525C629FD1BC02C1"
 					type: "advancement"
+					icon: {
+						id: "minecraft:salmon"
+					}
 				}
 			]
-			x: 13.5d
-			y: -4.0d
+			x: 8.8d
+			y: -2.0d
 		}
 		{
 			dependencies: ["216DB923BD20B787"]
@@ -73,10 +76,13 @@
 					criterion: ""
 					id: "6C9B1E7A2CAFE555"
 					type: "advancement"
+					icon: {
+						id: "minecraft:nautilus_shell"
+					}
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5737FF6309582FCE"]
@@ -98,10 +104,13 @@
 					criterion: ""
 					id: "0D709E0C366FDE2F"
 					type: "advancement"
+					icon: {
+						id: "minecraft:jungle_sapling"
+					}
 				}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: -6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["3CBA9A3EF6D851D4"]
@@ -132,10 +141,13 @@
 					criterion: ""
 					id: "75F79CA44DAB9EE4"
 					type: "advancement"
+					icon: {
+						id: "longwinter:lighthouse_lamp"
+					}
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["64E2C4E5354E9138"]
@@ -166,10 +178,13 @@
 					criterion: ""
 					id: "5A0912DA10E188C4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
 				}
 			]
-			x: 13.5d
-			y: 0.0d
+			x: 6.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["48B26BA2C8E0F242"]
@@ -200,10 +215,13 @@
 					criterion: ""
 					id: "73D66E1B7A872B7F"
 					type: "advancement"
+					icon: {
+						id: "minecraft:note_block"
+					}
 				}
 			]
-			x: 18.0d
-			y: 0.0d
+			x: 12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5737FF6309582FCE"]
@@ -226,10 +244,13 @@
 					criterion: ""
 					id: "5D36FC61D34B47BF"
 					type: "advancement"
+					icon: {
+						id: "longwinter:southern_bluefin"
+					}
 				}
 			]
-			x: 4.5d
-			y: -4.0d
+			x: -9.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["59410E7F662E5C72"]
@@ -261,10 +282,13 @@
 					criterion: ""
 					id: "2440D853C5E2F768"
 					type: "advancement"
+					icon: {
+						id: "minecraft:candle"
+					}
 				}
 			]
-			x: 18.0d
-			y: -4.0d
+			x: 12.0d
+			y: -2.8d
 		}
 	]
 }

@@ -12,8 +12,8 @@
 			height: 21.0d
 			image: "longwinter:textures/quest/bg_casino.png"
 			rotation: 0.0d
-			width: 26.8333d
-			x: 6.5d
+			width: 37.3333d
+			x: 0.0d
 			y: 0.0d
 			corner: false
 		}
@@ -52,10 +52,13 @@
 					criterion: ""
 					id: "65A89582BAFDE7D4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:oak_sign"
+					}
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -11.0d
+			y: -0.7d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -86,10 +89,13 @@
 					criterion: ""
 					id: "48E9CDFE30723E6E"
 					type: "advancement"
+					icon: {
+						id: "minecraft:jukebox"
+					}
 				}
 			]
-			x: 4.5d
-			y: -4.0d
+			x: -3.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -111,10 +117,13 @@
 					criterion: ""
 					id: "773702AF966C688A"
 					type: "advancement"
+					icon: {
+						id: "minecraft:green_carpet"
+					}
 				}
 			]
-			x: 4.5d
-			y: -2.0d
+			x: -3.5d
+			y: -3.1d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -144,10 +153,13 @@
 					criterion: ""
 					id: "27732F3D407ED94D"
 					type: "advancement"
+					icon: {
+						id: "longwinter:drift_crate"
+					}
 				}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: -3.5d
+			y: -0.7d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -169,10 +181,13 @@
 					criterion: ""
 					id: "5665211F254CDC33"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lectern"
+					}
 				}
 			]
-			x: 4.5d
-			y: 2.0d
+			x: -3.5d
+			y: 1.7d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -202,10 +217,13 @@
 					criterion: ""
 					id: "52DF45B6D357FE9E"
 					type: "advancement"
+					icon: {
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
 				}
 			]
-			x: 4.5d
-			y: 4.0d
+			x: -3.5d
+			y: 4.1d
 		}
 		{
 			dependencies: ["2368BCE7581BE5A5" "7CF37DA0D3353C19" "13C82D5D7C1E9E81" "3F8BDB3F5163975C" "0557452F5F5E50B4"]
@@ -237,10 +255,13 @@
 					criterion: ""
 					id: "56B218D2E5877B96"
 					type: "advancement"
+					icon: {
+						id: "minecraft:firework_rocket"
+					}
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 4.0d
+			y: -0.7d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -263,10 +284,13 @@
 					criterion: ""
 					id: "5A86B3FF976CF720"
 					type: "advancement"
+					icon: {
+						id: "minecraft:emerald"
+					}
 				}
 			]
-			x: 13.0d
-			y: -2.0d
+			x: 11.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -289,10 +313,13 @@
 					criterion: ""
 					id: "05F0B21799519939"
 					type: "advancement"
+					icon: {
+						id: "minecraft:bone_block"
+					}
 				}
 			]
-			x: 13.0d
-			y: 0.0d
+			x: 11.0d
+			y: -0.7d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -315,10 +342,13 @@
 					criterion: ""
 					id: "0B388BCF86E807B1"
 					type: "advancement"
+					icon: {
+						id: "minecraft:paper"
+					}
 				}
 			]
-			x: 13.0d
-			y: 2.0d
+			x: 11.0d
+			y: 2.1d
 		}
 	]
 }

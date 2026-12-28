@@ -9,12 +9,12 @@
 	id: "52DD9D546A1244D9"
 	images: [
 		{
-			height: 20.1133d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nws.png"
 			rotation: 0.0d
-			width: 20.5333d
+			width: 37.3333d
 			x: 0.0d
-			y: -0.3800000000000008d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -49,10 +49,13 @@
 					criterion: ""
 					id: "6809FB9F7CCA84AA"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lightning_rod"
+					}
 				}
 			]
-			x: 0.0d
-			y: -4.0d
+			x: -9.0d
+			y: 3.2d
 		}
 		{
 			icon: {
@@ -74,10 +77,13 @@
 					criterion: ""
 					id: "5B4B550E58D712B6"
 					type: "advancement"
+					icon: {
+						id: "starcatcher_delight:weather_soup"
+					}
 				}
 			]
-			x: 3.8d
-			y: -1.24d
+			x: -4.5d
+			y: 3.2d
 		}
 		{
 			icon: {
@@ -99,10 +105,13 @@
 					criterion: ""
 					id: "4A1BB7F9AC155909"
 					type: "advancement"
+					icon: {
+						id: "starcatcher:message_in_a_bottle"
+					}
 				}
 			]
-			x: 2.35d
-			y: 3.24d
+			x: 0.0d
+			y: 3.2d
 		}
 		{
 			icon: {
@@ -124,10 +133,13 @@
 					criterion: ""
 					id: "5FF83054EFD384E8"
 					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
 				}
 			]
-			x: -2.35d
-			y: 3.24d
+			x: 4.5d
+			y: 3.2d
 		}
 		{
 			icon: {
@@ -149,10 +161,13 @@
 					criterion: ""
 					id: "371F1D1F0C89756D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:trident"
+					}
 				}
 			]
-			x: -3.8d
-			y: -1.24d
+			x: 9.0d
+			y: 3.2d
 		}
 	]
 }

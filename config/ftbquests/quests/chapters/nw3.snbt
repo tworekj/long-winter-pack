@@ -9,10 +9,10 @@
 	id: "34F306E45B8F121F"
 	images: [
 		{
-			height: 23.3333d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw3.png"
 			rotation: 0.0d
-			width: 32.6667d
+			width: 37.3333d
 			x: 0.0d
 			y: 0.0d
 			corner: false
@@ -52,7 +52,7 @@
 					type: "advancement"
 				}
 			]
-			x: -9.0d
+			x: -12.0d
 			y: 0.0d
 		}
 		{
@@ -77,8 +77,8 @@
 					type: "advancement"
 				}
 			]
-			x: -7.0d
-			y: -2.0d
+			x: -9.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["3C3425233C492AA3"]
@@ -102,11 +102,11 @@
 					type: "advancement"
 				}
 			]
-			x: -7.0d
-			y: 2.0d
+			x: -9.0d
+			y: 1.7d
 		}
 		{
-			dependencies: ["3AA3463AB071A302" "2AD3E52E27839004" "3C3425233C492AA3"]
+			dependencies: ["3AA3463AB071A302" "2AD3E52E27839004"]
 			icon: {
 				id: "create:mechanical_press"
 			}
@@ -142,7 +142,7 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
+			x: -6.0d
 			y: 0.0d
 		}
 		{
@@ -176,8 +176,8 @@
 					type: "advancement"
 				}
 			]
-			x: -2.5d
-			y: -4.33d
+			x: -3.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["2A5B9AE80262080A"]
@@ -215,8 +215,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.5d
-			y: -4.33d
+			x: 0.0d
+			y: -1.7d
 		}
 		{
 			dependencies: ["376BB5B53179D093"]
@@ -240,8 +240,8 @@
 					type: "advancement"
 				}
 			]
-			x: -2.5d
-			y: 4.33d
+			x: -3.0d
+			y: 1.7d
 		}
 		{
 			dependencies: ["68B35B4B4C279CDA"]
@@ -279,11 +279,11 @@
 					type: "advancement"
 				}
 			]
-			x: 2.5d
-			y: 4.33d
+			x: 0.0d
+			y: 1.7d
 		}
 		{
-			dependencies: ["660056686C9FC299" "34BEE3CFFE80A89E" "376BB5B53179D093"]
+			dependencies: ["660056686C9FC299" "34BEE3CFFE80A89E"]
 			icon: {
 				id: "simulated:red_portable_engine"
 			}
@@ -313,7 +313,7 @@
 					type: "advancement"
 				}
 			]
-			x: 5.0d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -379,10 +379,13 @@
 					criterion: ""
 					id: "4E7E00A90649FC45"
 					type: "advancement"
+					icon: {
+						id: "minecraft:iron_ingot"
+					}
 				}
 			]
-			x: -4.33d
-			y: 2.5d
+			x: 7.5d
+			y: 3.6d
 		}
 		{
 			dependencies: ["3C3425233C492AA3"]
@@ -429,8 +432,8 @@
 					type: "item"
 				}
 			]
-			x: -7.0d
-			y: -5.0d
+			x: -12.0d
+			y: -3.2d
 		}
 		{
 			dependencies: ["376BB5B53179D093"]
@@ -481,8 +484,8 @@
 					type: "item"
 				}
 			]
-			x: -4.33d
-			y: -2.5d
+			x: -6.0d
+			y: -3.2d
 		}
 		{
 			dependencies: ["0B9B3746C36E1C85"]
@@ -523,14 +526,17 @@
 					criterion: ""
 					id: "6C6C4C8AA2FBB602"
 					type: "advancement"
+					icon: {
+						id: "minecraft:iron_ingot"
+					}
 				}
 				{
 					id: "0BE93B06666EC105"
 					type: "checkmark"
 				}
 			]
-			x: -7.0d
-			y: 5.0d
+			x: 10.5d
+			y: 3.6d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -556,9 +562,12 @@
 					criterion: ""
 					id: "389488DBF8240D48"
 					type: "advancement"
+					icon: {
+						id: "simulated:steering_wheel"
+					}
 				}
 			]
-			x: 9.0d
+			x: 11.0d
 			y: 0.0d
 		}
 		{
@@ -586,8 +595,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.33d
-			y: -2.5d
+			x: 6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -614,8 +623,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -5.0d
+			x: -1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -638,8 +647,8 @@
 					type: "item"
 				}
 			]
-			x: 4.33d
-			y: 2.5d
+			x: 3.9d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -661,8 +670,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 5.0d
+			x: 1.3d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -685,8 +694,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -2.0d
+			x: -6.5d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -710,8 +719,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: -3.9d
+			y: 6.55d
 		}
 	]
 }

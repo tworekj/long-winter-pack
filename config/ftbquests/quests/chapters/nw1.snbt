@@ -9,12 +9,12 @@
 	id: "12AC24515FFFA2A4"
 	images: [
 		{
-			height: 23.3333d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw1.png"
 			rotation: 0.0d
-			width: 32.6667d
+			width: 37.3333d
 			x: 0.0d
-			y: -2.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -55,8 +55,8 @@
 					type: "dimension"
 				}
 			]
-			x: -9.0d
-			y: -1.0d
+			x: -12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6855B0C2B386AA6C"]
@@ -79,11 +79,11 @@
 					type: "item"
 				}
 			]
-			x: -7.0d
+			x: -9.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["0DA80992EDCD92F9" "6855B0C2B386AA6C"]
+			dependencies: ["0DA80992EDCD92F9"]
 			icon: {
 				id: "minecraft:campfire"
 			}
@@ -118,8 +118,8 @@
 					type: "advancement"
 				}
 			]
-			x: -5.0d
-			y: -1.0d
+			x: -6.0d
+			y: -0.8d
 		}
 		{
 			dependencies: ["0DA80992EDCD92F9"]
@@ -151,8 +151,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: 3.0d
+			x: -6.0d
+			y: 2.8d
 		}
 		{
 			dependencies: ["5E909DBDE17393D0" "366835A5C1B00B00"]
@@ -185,11 +185,11 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
+			x: -3.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["2035D468B12A1C15" "5E909DBDE17393D0"]
+			dependencies: ["2035D468B12A1C15"]
 			icon: {
 				id: "starcatcher:blue_herring"
 			}
@@ -224,10 +224,10 @@
 				}
 			]
 			x: 0.0d
-			y: -1.0d
+			y: -0.8d
 		}
 		{
-			dependencies: ["2035D468B12A1C15" "366835A5C1B00B00"]
+			dependencies: ["2035D468B12A1C15"]
 			icon: {
 				id: "starcatcher:frostjaw_trout"
 			}
@@ -266,7 +266,7 @@
 				}
 			]
 			x: 0.0d
-			y: 3.0d
+			y: 2.8d
 		}
 		{
 			dependencies: ["7BC32D6438F6EAF9" "08409C8D8CE21103"]
@@ -304,11 +304,11 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
+			x: 3.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["4C945D4938870FF4" "7BC32D6438F6EAF9"]
+			dependencies: ["4C945D4938870FF4"]
 			icon: {
 				id: "minecraft:red_bed"
 			}
@@ -338,11 +338,11 @@
 					type: "advancement"
 				}
 			]
-			x: 5.0d
-			y: -1.0d
+			x: 6.0d
+			y: -0.8d
 		}
 		{
-			dependencies: ["4C945D4938870FF4" "08409C8D8CE21103"]
+			dependencies: ["4C945D4938870FF4"]
 			icon: {
 				id: "cold_sweat:thermometer"
 			}
@@ -371,8 +371,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 3.0d
+			x: 6.0d
+			y: 2.8d
 		}
 		{
 			dependencies: ["301698CBA04A970F" "6875A8FC72807BCD"]
@@ -410,7 +410,7 @@
 					type: "advancement"
 				}
 			]
-			x: 7.0d
+			x: 9.0d
 			y: 1.0d
 		}
 		{
@@ -448,8 +448,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: -1.0d
+			x: 12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["4C945D4938870FF4"]
@@ -497,13 +497,13 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -7.0d
+			x: 3.0d
+			y: -2.2d
 		}
 		{
 			dependencies: ["0DA80992EDCD92F9"]
 			icon: {
-				id: "longwinter:wireless"
+				id: "longwinter:ship_shell"
 			}
 			id: "2425B4713D28B860"
 			rewards: [
@@ -529,10 +529,13 @@
 					criterion: ""
 					id: "60616309D0E8E2FC"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ship_shell"
+					}
 				}
 			]
 			x: -9.0d
-			y: 1.0d
+			y: -2.2d
 		}
 		{
 			dependencies: ["2425B4713D28B860"]
@@ -564,10 +567,13 @@
 					criterion: ""
 					id: "1EE5968D74521C22"
 					type: "advancement"
+					icon: {
+						id: "minecraft:candle"
+					}
 				}
 			]
 			x: -9.0d
-			y: 3.0d
+			y: -4.8d
 		}
 		{
 			dependencies: ["301698CBA04A970F"]
@@ -598,10 +604,13 @@
 					criterion: ""
 					id: "1118F092B40A2294"
 					type: "advancement"
+					icon: {
+						id: "longwinter:chopping_block"
+					}
 				}
 			]
-			x: 7.5d
-			y: -3.0d
+			x: 9.0d
+			y: -2.2d
 		}
 		{
 			icon: {
@@ -623,8 +632,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.0d
-			y: -3.0d
+			x: -5.2d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -652,8 +661,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -5.0d
+			x: -2.6d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -675,8 +684,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.0d
-			y: -5.0d
+			x: 0.0d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -704,8 +713,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.0d
+			x: 2.6d
+			y: 6.55d
 		}
 		{
 			icon: {
@@ -728,8 +737,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: 5.2d
+			y: 6.55d
 		}
 	]
 }

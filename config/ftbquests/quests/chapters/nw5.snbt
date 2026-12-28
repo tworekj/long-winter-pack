@@ -9,12 +9,12 @@
 	id: "5068B206BEDE1F6E"
 	images: [
 		{
-			height: 20.4167d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw5.png"
 			rotation: 0.0d
-			width: 37.9167d
-			x: 6.75d
-			y: 3.75d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -51,8 +51,8 @@
 					type: "structure"
 				}
 			]
-			x: -4.5d
-			y: 0.0d
+			x: -12.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["12CA1AB9353A8E41"]
@@ -97,10 +97,13 @@
 					criterion: ""
 					id: "549534336F103E6E"
 					type: "advancement"
+					icon: {
+						id: "minecraft:oak_boat"
+					}
 				}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1B74D5AF71509391"]
@@ -132,8 +135,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: 0.0d
+			x: -8.6d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -174,8 +177,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 3.5d
+			x: -2.2d
+			y: 4.4d
 		}
 		{
 			dependencies: ["445C0F0CB0D75D74" "1FAFA4CE6B36C8E3"]
@@ -213,8 +216,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: -5.0d
+			y: 1.0d
 		}
 		{
 			icon: {
@@ -237,10 +240,13 @@
 					criterion: ""
 					id: "67562CE1F9196285"
 					type: "advancement"
+					icon: {
+						id: "minecraft:barrel"
+					}
 				}
 			]
-			x: -1.5d
-			y: 7.5d
+			x: -12.0d
+			y: -2.4d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -311,8 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.5d
+			x: 1.0d
+			y: 4.4d
 		}
 		{
 			dependencies: ["1B74D5AF71509391"]
@@ -350,8 +356,8 @@
 					type: "item"
 				}
 			]
-			x: -4.5d
-			y: 3.5d
+			x: -12.0d
+			y: 4.2d
 		}
 		{
 			dependencies: ["31D2BCF4A5049089"]
@@ -389,14 +395,17 @@
 					criterion: ""
 					id: "1EA396364EF5E3FF"
 					type: "advancement"
+					icon: {
+						id: "minecraft:barrel"
+					}
 				}
 				{
 					id: "2323F568CFEBCDD3"
 					type: "checkmark"
 				}
 			]
-			x: 1.5d
-			y: 7.5d
+			x: -9.0d
+			y: -2.4d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -427,10 +436,13 @@
 					criterion: ""
 					id: "50AC02ADF10EDAEB"
 					type: "advancement"
+					icon: {
+						id: "longwinter:grappling_hook"
+					}
 				}
 			]
-			x: 9.0d
-			y: 3.5d
+			x: 4.8d
+			y: 2.8d
 		}
 		{
 			dependencies: ["4B26C13FAA2C61D4"]
@@ -462,10 +474,13 @@
 					criterion: ""
 					id: "49CB7E858013F394"
 					type: "advancement"
+					icon: {
+						id: "minecraft:iron_axe"
+					}
 				}
 			]
-			x: 12.0d
-			y: 3.5d
+			x: 8.6d
+			y: 2.8d
 		}
 		{
 			dependencies: ["66F0E2A8A828233E"]
@@ -497,10 +512,13 @@
 					criterion: ""
 					id: "2CED5FAE0DC6F8F3"
 					type: "advancement"
+					icon: {
+						id: "longwinter:holm_key"
+					}
 				}
 			]
-			x: 15.0d
-			y: 3.5d
+			x: 12.4d
+			y: 2.8d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -531,10 +549,13 @@
 					criterion: ""
 					id: "23214C5A5F134E13"
 					type: "advancement"
+					icon: {
+						id: "longwinter:shutter_lantern"
+					}
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 4.2d
+			y: -1.0d
 		}
 		{
 			dependencies: ["522EC5FA5FD98478"]
@@ -566,10 +587,13 @@
 					criterion: ""
 					id: "2D78EF567A51B4B9"
 					type: "advancement"
+					icon: {
+						id: "longwinter:company_crate"
+					}
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 7.2d
+			y: -1.0d
 		}
 		{
 			dependencies: ["11EFA1A329FD68E6"]
@@ -601,10 +625,13 @@
 					criterion: ""
 					id: "0523D22D65B6365D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lantern"
+					}
 				}
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 10.2d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3D1604147F97D913"]
@@ -636,10 +663,13 @@
 					criterion: ""
 					id: "75EC6283F447BB12"
 					type: "advancement"
+					icon: {
+						id: "minecraft:barrel"
+					}
 				}
 			]
-			x: 18.0d
-			y: 0.0d
+			x: 13.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["6697D5BD590F29A2"]
@@ -672,8 +702,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: -3.0d
+			x: -5.0d
+			y: -2.4d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -705,10 +735,13 @@
 					criterion: ""
 					id: "347742CBD27CFC45"
 					type: "advancement"
+					icon: {
+						id: "minecraft:lead"
+					}
 				}
 			]
-			x: 4.5d
-			y: -3.0d
+			x: 0.0d
+			y: -2.2d
 		}
 	]
 }

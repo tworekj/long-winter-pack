@@ -9,12 +9,12 @@
 	id: "45045DDD80B89C30"
 	images: [
 		{
-			height: 32.6667d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nw6.png"
 			rotation: 0.0d
-			width: 33.8333d
-			x: -0.5d
-			y: 1.5d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -57,8 +57,8 @@
 					type: "dimension"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: -10.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -99,8 +99,8 @@
 					type: "advancement"
 				}
 			]
-			x: -5.0d
-			y: 3.5d
+			x: -6.0d
+			y: 1.6d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -143,8 +143,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 2.5d
+			x: -10.6d
+			y: -3.4d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -168,11 +168,11 @@
 					type: "advancement"
 				}
 			]
-			x: 5.0d
-			y: 3.5d
+			x: -6.0d
+			y: -1.6d
 		}
 		{
-			dependencies: ["35C8FD7461B927F9" "2CF51959FE537A26"]
+			dependencies: ["35C8FD7461B927F9"]
 			icon: {
 				id: "create:brass_ingot"
 			}
@@ -202,8 +202,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.2d
-			y: -2.0d
+			x: -1.6d
+			y: -1.6d
 		}
 		{
 			dependencies: ["7CAA6D172FDD8906"]
@@ -236,8 +236,8 @@
 					type: "advancement"
 				}
 			]
-			x: 7.5d
-			y: -2.0d
+			x: 3.0d
+			y: -3.6d
 		}
 		{
 			dependencies: ["7CAA6D172FDD8906"]
@@ -269,11 +269,11 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: -6.0d
+			x: 7.4d
+			y: -0.6d
 		}
 		{
-			dependencies: ["1003A1C7F6BD827E" "2CF51959FE537A26"]
+			dependencies: ["1003A1C7F6BD827E"]
 			icon: {
 				id: "starcatcher:amethyst_hook"
 			}
@@ -293,8 +293,8 @@
 					type: "item"
 				}
 			]
-			x: -3.2d
-			y: -2.0d
+			x: -1.6d
+			y: 1.6d
 		}
 		{
 			dependencies: ["5CDC3F0E7E8B34AD"]
@@ -335,8 +335,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: -7.5d
+			x: 2.8d
+			y: 1.6d
 		}
 		{
 			dependencies: ["05366916637D5437"]
@@ -370,8 +370,8 @@
 					type: "advancement"
 				}
 			]
-			x: 9.0d
-			y: -5.5d
+			x: 7.4d
+			y: -3.6d
 		}
 		{
 			icon: {
@@ -394,10 +394,13 @@
 					criterion: ""
 					id: "3F32DD1715FCDA9D"
 					type: "advancement"
+					icon: {
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
 				}
 			]
-			x: -10.0d
-			y: -2.0d
+			x: 7.4d
+			y: 4.8d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -445,8 +448,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.0d
+			x: -13.0d
+			y: -2.4d
 		}
 		{
 			dependencies: ["4CAA4A5CF05DCB50"]
@@ -484,14 +487,17 @@
 					criterion: ""
 					id: "0A66200587C7E6D4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:warped_fungus"
+					}
 				}
 				{
 					id: "4FA9DDFB8F5B5A6D"
 					type: "checkmark"
 				}
 			]
-			x: -10.0d
-			y: 1.0d
+			x: 11.0d
+			y: 4.8d
 		}
 		{
 			dependencies: ["71B4706AC8955E92"]
@@ -514,10 +520,13 @@
 					criterion: ""
 					id: "0A63CCC782BC45EC"
 					type: "advancement"
+					icon: {
+						id: "minecraft:anvil"
+					}
 				}
 			]
-			x: 9.0d
-			y: 6.0d
+			x: -2.0d
+			y: 4.2d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -549,10 +558,13 @@
 					criterion: ""
 					id: "374293FFFF391449"
 					type: "advancement"
+					icon: {
+						id: "minecraft:glow_ink_sac"
+					}
 				}
 			]
-			x: 6.0d
-			y: 8.0d
+			x: -6.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["71B4706AC8955E92"]
@@ -584,16 +596,22 @@
 					criterion: ""
 					id: "4DE098744EB327E3"
 					type: "advancement"
+					icon: {
+						id: "longwinter:lantern_minnow"
+					}
 				}
 				{
 					advancement: "longwinter:story/bestiary_glimmer_herring"
 					criterion: ""
 					id: "432CAAAFF496827C"
 					type: "advancement"
+					icon: {
+						id: "longwinter:glimmer_herring"
+					}
 				}
 			]
-			x: 9.0d
-			y: 10.5d
+			x: -2.0d
+			y: 6.4d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
@@ -623,15 +641,18 @@
 					criterion: ""
 					id: "301AC9E354AAFC03"
 					type: "advancement"
+					icon: {
+						id: "minecraft:writable_book"
+					}
 				}
 			]
-			x: -8.0d
-			y: 7.0d
+			x: -10.6d
+			y: 3.6d
 		}
 		{
 			dependencies: ["2CF51959FE537A26"]
 			icon: {
-				id: "longwinter:wireless"
+				id: "longwinter:ship_shell"
 			}
 			id: "30E13ED2B5625F7A"
 			optional: true
@@ -658,10 +679,13 @@
 					criterion: ""
 					id: "26D53213C6837025"
 					type: "advancement"
+					icon: {
+						id: "longwinter:ship_shell"
+					}
 				}
 			]
-			x: -8.0d
-			y: 10.0d
+			x: -13.0d
+			y: 2.4d
 		}
 	]
 }

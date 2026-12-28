@@ -9,12 +9,12 @@
 	id: "61D2C0D085526022"
 	images: [
 		{
-			height: 17.5d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_submarine.png"
 			rotation: 0.0d
-			width: 39.6667d
-			x: 12.0d
-			y: 0.5d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
 			corner: false
 		}
 	]
@@ -47,8 +47,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: -12.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["753838124176071A"]
@@ -77,8 +77,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: -7.4d
+			y: -4.6d
 		}
 		{
 			dependencies: ["753838124176071A"]
@@ -103,8 +103,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: -7.4d
+			y: -0.8d
 		}
 		{
 			dependencies: ["0C74BB2BBA0C7EDF"]
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.0d
+			x: -2.8d
+			y: -5.4d
 		}
 		{
 			dependencies: ["0C74BB2BBA0C7EDF"]
@@ -159,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: -2.8d
+			y: -3.0d
 		}
 		{
 			dependencies: ["69627CB6EBA0C199" "2A4299F94116D91A" "4C12250C51FA15D7"]
@@ -188,8 +188,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 2.0d
+			y: -1.6d
 		}
 		{
 			dependencies: ["07D647E652992E1F"]
@@ -218,8 +218,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 7.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["07D647E652992E1F"]
@@ -242,10 +242,13 @@
 					criterion: ""
 					id: "78ED3BF90CC0B072"
 					type: "advancement"
+					icon: {
+						id: "longwinter:barometer"
+					}
 				}
 			]
-			x: 16.0d
-			y: 3.0d
+			x: 5.0d
+			y: 1.6d
 		}
 		{
 			dependencies: ["447A7C5C6C7438DA"]
@@ -268,10 +271,13 @@
 					criterion: ""
 					id: "683A70DD762392DD"
 					type: "advancement"
+					icon: {
+						id: "create_submarine:barometer"
+					}
 				}
 			]
-			x: 20.0d
-			y: 3.0d
+			x: 8.4d
+			y: 3.6d
 		}
 		{
 			dependencies: ["5F9F75F3DD2DFFC4"]
@@ -299,8 +305,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 24.0d
-			y: 3.0d
+			x: 12.0d
+			y: 5.2d
 		}
 	]
 }

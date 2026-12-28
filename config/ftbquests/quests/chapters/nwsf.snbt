@@ -9,11 +9,11 @@
 	id: "1B4229250A8FF88F"
 	images: [
 		{
-			height: 25.6667d
+			height: 21.0d
 			image: "longwinter:textures/quest/bg_nwsf.png"
 			rotation: 0.0d
-			width: 29.75d
-			x: 1.75d
+			width: 37.3333d
+			x: 0.0d
 			y: 0.0d
 			corner: false
 		}
@@ -36,8 +36,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: -5.2d
+			x: -10.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["312FA20940DB07DD"]
@@ -53,8 +53,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.2d
-			y: -3.0d
+			x: -4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -70,8 +70,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: -10.0d
+			y: -0.2d
 		}
 		{
 			dependencies: ["12CA1AB9353A8E41"]
@@ -87,8 +87,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.2d
-			y: 3.0d
+			x: -4.5d
+			y: -0.2d
 		}
 		{
 			dependencies: ["4B9D8C9D5CF90F81"]
@@ -104,8 +104,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: 5.2d
+			x: -10.0d
+			y: 3.6d
 		}
 		{
 			dependencies: ["609BF89217484019"]
@@ -121,8 +121,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -0.0d
-			y: 6.0d
+			x: -4.5d
+			y: 3.6d
 		}
 		{
 			dependencies: ["0A36636DC892755F"]
@@ -138,8 +138,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.0d
-			y: 5.2d
+			x: 3.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7984E7CCEDB91615"]
@@ -155,8 +155,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -5.2d
-			y: 3.0d
+			x: 9.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["0C91AE272B129526"]
@@ -172,8 +172,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -6.0d
-			y: -0.0d
+			x: 3.5d
+			y: -0.2d
 		}
 		{
 			dependencies: ["75FB17002289034D"]
@@ -189,8 +189,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -5.2d
-			y: -3.0d
+			x: 9.0d
+			y: -0.2d
 		}
 		{
 			dependencies: ["70BD9516E941D1E9"]
@@ -206,8 +206,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.0d
-			y: -5.2d
+			x: 3.5d
+			y: 3.6d
 		}
 		{
 			dependencies: ["216DB923BD20B787"]
@@ -223,8 +223,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -6.0d
+			x: 9.0d
+			y: 3.6d
 		}
 		{
 			icon: {
@@ -247,40 +247,58 @@
 					criterion: ""
 					id: "52DDCF4F06F0FC22"
 					type: "advancement"
+					icon: {
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
 				}
 				{
 					advancement: "longwinter:story/side_breathing"
 					criterion: ""
 					id: "7EB2A8D33F25A3AB"
 					type: "advancement"
+					icon: {
+						id: "minecraft:dolphin_spawn_egg"
+					}
 				}
 				{
 					advancement: "longwinter:story/side_whalesong"
 					criterion: ""
 					id: "7260561B186A8D48"
 					type: "advancement"
+					icon: {
+						id: "minecraft:goat_horn"
+					}
 				}
 				{
 					advancement: "longwinter:story/side_frostbloom"
 					criterion: ""
 					id: "7D4ED1E9E0F24F68"
 					type: "advancement"
+					icon: {
+						id: "minecraft:light_blue_carpet"
+					}
 				}
 				{
 					advancement: "longwinter:story/side_auction"
 					criterion: ""
 					id: "2C13A48AE252A06C"
 					type: "advancement"
+					icon: {
+						id: "minecraft:barrel"
+					}
 				}
 				{
 					advancement: "longwinter:story/side_ballast"
 					criterion: ""
 					id: "315F0855DA8B8998"
 					type: "advancement"
+					icon: {
+						id: "minecraft:iron_ingot"
+					}
 				}
 			]
-			x: 9.5d
-			y: 0.0d
+			x: 13.6d
+			y: 6.2d
 		}
 	]
 }
