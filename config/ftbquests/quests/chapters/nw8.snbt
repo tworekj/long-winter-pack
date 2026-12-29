@@ -273,6 +273,40 @@
 		{
 			dependencies: ["6A02744DDFBFA597"]
 			icon: {
+				id: "longwinter:harpoon"
+			}
+			id: "55A640407EC0041C"
+			rewards: [
+				{
+					id: "42ED067312CB15E5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "3EAAE27E10024FA7"
+					item: { count: 1, id: "longwinter:harpoon" }
+					type: "item"
+				}
+				{
+					advancement: "longwinter:story/harpoon_stop"
+					criterion: ""
+					id: "56BA2ECB4FB6F71C"
+					type: "advancement"
+					icon: {
+						id: "longwinter:harpoon"
+					}
+				}
+			]
+			x: -10.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["55A640407EC0041C"]
+			icon: {
 				id: "longwinter:holms_hook"
 			}
 			id: "1211DBF0F4FB1A91"
@@ -305,8 +339,8 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
-			y: -1.3d
+			x: -7.4d
+			y: -2.2d
 		}
 		{
 			dependencies: ["1211DBF0F4FB1A91" "5567A0013000166B"]

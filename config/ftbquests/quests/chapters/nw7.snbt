@@ -802,6 +802,43 @@
 		{
 			dependencies: ["43FCAF202F11E480"]
 			icon: {
+				id: "longwinter:signal_flare"
+			}
+			id: "668430FB7338F141"
+			rewards: [
+				{
+					count: 8
+					id: "3DAA532020C460E1"
+					item: {
+						count: 1
+						id: "longwinter:signal_flare"
+					}
+					type: "item"
+				}
+				{
+					id: "7F5EBF0218AC847B"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "longwinter:story/flare_ice"
+					criterion: ""
+					id: "2C3AA8EE343D33BA"
+					type: "advancement"
+					icon: {
+						id: "longwinter:signal_flare"
+					}
+				}
+			]
+			x: 3.2d
+			y: -1.0d
+		}
+		{
+			dependencies: ["668430FB7338F141"]
+			icon: {
 				id: "longwinter:ship_lamp"
 			}
 			id: "0A36636DC892755F"

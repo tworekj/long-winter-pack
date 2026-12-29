@@ -176,7 +176,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["70D877A11D9ADCDF" "2D101C0EE9DA70C3" "7EA52AA491B18871"]
+			dependencies: ["70D877A11D9ADCDF" "2D101C0EE9DA70C3" "75052F2851C2B78E"]
 			icon: {
 				id: "minecraft:heart_of_the_sea"
 			}
@@ -289,6 +289,39 @@
 				}
 			]
 			x: 3.4d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7EA52AA491B18871"]
+			icon: {
+				id: "simulated:rope_winch"
+			}
+			id: "75052F2851C2B78E"
+			rewards: [
+				{
+					id: "59DCC7E92BE3A0CB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "487B40FA38FCD54F"
+					item: { count: 1, id: "simulated:rope_winch" }
+					type: "item"
+				}
+				{
+					advancement: "longwinter:story/winch_tested"
+					criterion: ""
+					id: "5130EFA031666839"
+					type: "advancement"
+					icon: {
+						id: "simulated:rope_winch"
+					}
+				}
+			]
+			x: 7.4d
 			y: 4.0d
 		}
 		{

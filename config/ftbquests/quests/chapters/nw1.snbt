@@ -70,6 +70,32 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					count: 8
+					id: "1149D98059D85941"
+					item: {
+						count: 1
+						id: "better_campfires:firewood"
+					}
+					type: "item"
+				}
+				{
+					id: "263E529494D302BC"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2105210F4C660262"
+					item: {
+						count: 1
+						id: "minecraft:flint"
+					}
+					type: "item"
+				}
 			]
 			shape: "rsquare"
 			tasks: [

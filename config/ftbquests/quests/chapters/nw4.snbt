@@ -749,6 +749,14 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "3390259357C1266C"
+					item: {
+						count: 1
+						id: "clavis:lock_pick"
+					}
+					type: "item"
+				}
 			]
 			size: 0.8d
 			tasks: [
@@ -786,7 +794,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -1.3d
+			x: -2.6d
 			y: 6.55d
 		}
 		{
@@ -815,7 +823,7 @@
 					type: "item"
 				}
 			]
-			x: 3.9d
+			x: 2.6d
 			y: 6.55d
 		}
 		{
@@ -839,7 +847,7 @@
 					type: "item"
 				}
 			]
-			x: -9.1d
+			x: -7.8d
 			y: 6.55d
 		}
 		{
@@ -863,7 +871,7 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
+			x: 5.2d
 			y: 6.55d
 		}
 		{
@@ -887,7 +895,7 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
+			x: -5.2d
 			y: 6.55d
 		}
 		{
@@ -911,7 +919,7 @@
 					type: "item"
 				}
 			]
-			x: 9.1d
+			x: 7.8d
 			y: 6.55d
 		}
 		{
@@ -935,31 +943,7 @@
 					type: "item"
 				}
 			]
-			x: 1.3d
-			y: 6.55d
-		}
-		{
-			icon: {
-				id: "cold_sweat:thermolith"
-			}
-			id: "03D68C7CFD3239C8"
-			optional: true
-			rewards: [
-				{
-					id: "2651EB5E24324D35"
-					type: "xp"
-					xp: 25
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					id: "66E54577A8786B02"
-					item: { count: 1, id: "cold_sweat:thermolith" }
-					type: "item"
-				}
-			]
-			x: -3.9d
+			x: 0.0d
 			y: 6.55d
 		}
 	]

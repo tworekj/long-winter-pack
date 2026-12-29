@@ -490,11 +490,11 @@ hash = "0b82632f0366150010e2b4c5b77930292d9c5b9132c1227d4145d6d73189a674"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw1.snbt"
-hash = "aee115fce25f60cada2863afe1948d77bc92b6e68af6e193cb8b85b9894c124b"
+hash = "b57ab2ad6d301823313df5b355da8aefbc43ee4abd888ca98eaea245cba74881"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw10.snbt"
-hash = "379a43b1e0d3f42826d2be746be85fd997500e52603c62d069176153a7945d55"
+hash = "f7e3bfcf74ce7e0579578e98437d0cf4d206f572e69bbf2b0fd94ee6c53045a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw11.snbt"
@@ -510,11 +510,11 @@ hash = "0c7dc9b75180e91d35fc60b9ea10e27a092fb30fdf6129c15f1a8538ec72194a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw3.snbt"
-hash = "8c7731bb77d8c2af53119e2631ef04c75b50c2984b5569d319259b18034e1ff6"
+hash = "1b8209d091a4b25a454250c6c8e97dde5bb5eeaada72d26f786ca9824bd357ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw4.snbt"
-hash = "4f2bafab7b6bd4dd4503f922f7a43898720e45c2fd9a11470cac11e7a9f69917"
+hash = "5e4e03cf3a85250261022ec77c1877fcdbdacf54e04f63714f314744cbf69476"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw5.snbt"
@@ -526,15 +526,15 @@ hash = "9779fb4bd84e326132b39004eebcf1fccca8f9d080b3ed80cb6660261e409ce2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw7.snbt"
-hash = "227f86c808345e7e22d2c27f9dbbb067a22c73a10949d55c7e43e4a85860d0a0"
+hash = "58349782a5c447753e67339c69a3d53c948819d1dd176fe167bad48d4312554c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw8.snbt"
-hash = "167513d25bd2746336108ff5bd7acb11a5579f811d07e69b82e9e67b8e5f60ea"
+hash = "f3e9f2dc9c285b118e556e2bf28d570a92849e9aa855b96dc93bd25ceb822c13"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw9.snbt"
-hash = "7a619312b38da6607221a2d76a3b8c08f56870837eb2024a6f97e135ba793012"
+hash = "eedeca42556dd00f67f826f89e6bef62d4138ca7d7c32b5f34644a7e5864dad1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nws.snbt"
@@ -554,7 +554,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d2a3fddad3b98eae98a8275445a4ad1388d1ad55be5c3992f03986536e817fad"
+hash = "be39de1aaa35850a156edee0025cc91b738d895a80b7f16c2cf4175df9da2792"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -890,7 +890,7 @@ hash = "75fc5b71df6c207879fdf6c1ba2f2c63fb770295bea1055d3d505e775be33c88"
 
 [[files]]
 file = "config/particlerain.json"
-hash = "71185abdf00954928ece422bef47fa74d8f4fc42b533375c478914aa5d9758cc"
+hash = "5a2bc1a57e6371cc2199c27cf69a2113d8d8cdfa42664d89414176f0e5fbd88d"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -1222,7 +1222,7 @@ hash = "78dd742fba0785a52a14931624394784010adad37da3498198b479a47956258d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "637e61b20c64657fb5c12fe2e132e65f10a15dc54b951be7c3365636450f59f5"
+hash = "a9cd8d9ef3151ec97330670092b1561a7c212a9a973355988200432100d3338a"
 
 [[files]]
 file = "config/terralith.json"
@@ -1768,7 +1768,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "23099533c921152123eb8423fa51263b5a4c4fc5524db77c57e6b1d6c66577cd"
+hash = "29a4ed9d5fec8a46709a2bd0c25480668b29232318af907e93525c5dca58bbfa"
 metafile = true
 
 [[files]]
@@ -1777,8 +1777,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.7.0.pw.toml"
-hash = "ff18fc5d2d1416b9d2f3bbe829450a34cbad3c70d8dff6237253e58f471671dc"
+file = "mods/longwinter-2.8.0.pw.toml"
+hash = "12335419b519917817b78fbeb15f9eb736f16c013a42d51e894292b22a7c356c"
 metafile = true
 
 [[files]]

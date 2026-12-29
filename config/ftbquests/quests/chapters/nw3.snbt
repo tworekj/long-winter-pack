@@ -420,15 +420,19 @@
 			size: 0.8d
 			tasks: [
 				{
-					count: 12L
+					count: 4L
 					id: "273A1E13295F70EA"
-					item: { count: 1, id: "minecraft:white_wool" }
+					item: { count: 1, id: "create_high_seas:white_sail" }
 					type: "item"
 				}
 				{
-					count: 24L
 					id: "6F4C1DC711F6109D"
-					item: { count: 1, id: "minecraft:string" }
+					item: { count: 1, id: "create_high_seas:rudder" }
+					type: "item"
+				}
+				{
+					id: "64FAD03CD3164E45"
+					item: { count: 1, id: "create_high_seas:wind_vane" }
 					type: "item"
 				}
 			]
