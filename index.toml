@@ -554,7 +554,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "be39de1aaa35850a156edee0025cc91b738d895a80b7f16c2cf4175df9da2792"
+hash = "dfc1a062b518865a3f6c38e8d8f032115549d1f93a6b165a2b44e5d35126ca1e"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1768,7 +1768,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "42777019a8f5546a3230c42089c877252a4dca4344c2b386ceeb154d0ca3a994"
+hash = "84b386485d273f15370ebc0edcb1c71f517caf139263d2b06a55de856f5a1685"
 metafile = true
 
 [[files]]
@@ -1777,8 +1777,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.8.4.pw.toml"
-hash = "700707cc204ac9586692368a48c0a5724b49d3885313cb064c7d0ee2b948c4ad"
+file = "mods/longwinter-2.8.5.pw.toml"
+hash = "f6836cef2916183ff910f9b899d6f7442c1d6063f09ca75acd30f1cbad6a4eec"
 metafile = true
 
 [[files]]
