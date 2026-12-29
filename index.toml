@@ -1768,7 +1768,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "29a4ed9d5fec8a46709a2bd0c25480668b29232318af907e93525c5dca58bbfa"
+hash = "8b87a51f6e8981e2d8224fe45949edf68ac360fe0c988909a16eee0dec25c9b5"
 metafile = true
 
 [[files]]
@@ -1777,8 +1777,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.8.0.pw.toml"
-hash = "12335419b519917817b78fbeb15f9eb736f16c013a42d51e894292b22a7c356c"
+file = "mods/longwinter-2.8.1.pw.toml"
+hash = "55ab045f27b9662055b4f89fd1cab24a39d7c975418844264b840b627a854a76"
 metafile = true
 
 [[files]]
