@@ -47,7 +47,7 @@
     // Some Plains biomes generate very smooth, hilly terrain.
     "rolling_hills": false,
     // Rivers that reach mountain ranges continue underground, allowing smoother boat exploration.
-    "underground_rivers": false
+    "underground_rivers": true
   },
   "experimental": {
     "alternate_continents_scaling": false,

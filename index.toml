@@ -1222,7 +1222,7 @@ hash = "78dd742fba0785a52a14931624394784010adad37da3498198b479a47956258d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "a9cd8d9ef3151ec97330670092b1561a7c212a9a973355988200432100d3338a"
+hash = "e92aa439e2d29a7c0dec17448077da0ad45080013d0f1005395b8f8644500719"
 
 [[files]]
 file = "config/terralith.json"
@@ -1768,7 +1768,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "b883c4a0f1dd1e2c6dbdfbdbb22a6645c9e71121f91bd8d6f93996876e82dbab"
+hash = "4d42bcec997becfdd34ecae722a31539004598b29ad9716a2643a3d4f6f9be36"
 metafile = true
 
 [[files]]
@@ -1777,8 +1777,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.8.2.pw.toml"
-hash = "fd9d6e4e330719ffa2e5163c20f2d7721142630ed569ab1594448b5486498715"
+file = "mods/longwinter-2.8.3.pw.toml"
+hash = "88b2dcc5f93e337949ef115e6d435d0670a225aa92f521d005cd7817da92bfbb"
 metafile = true
 
 [[files]]
