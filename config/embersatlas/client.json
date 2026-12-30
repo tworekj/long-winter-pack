@@ -8,5 +8,6 @@
   "pingLocal": true,
   "portalMarkers": false,
   "bedMarkers": false,
-  "contraptionMarkers": false
+  "contraptionMarkers": false,
+  "worldMapSpine": false
 }

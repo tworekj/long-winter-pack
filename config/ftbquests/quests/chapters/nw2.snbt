@@ -407,6 +407,7 @@
 				id: "backpacked:backpack"
 			}
 			id: "2D6E8D78CF2CFBDF"
+			optional: true
 			rewards: [
 				{
 					count: 3
@@ -423,7 +424,7 @@
 					xp: 30
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "369E1B9E898CC92F"

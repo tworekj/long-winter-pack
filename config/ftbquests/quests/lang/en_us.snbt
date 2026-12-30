@@ -69,7 +69,7 @@
 	quest.06FD56A5048363E7.title: "Chop Wood"
 	quest.07D647E652992E1F.quest_desc: ["Fit a Pressure Barometer, then take the submarine on a short, shallow trial in open water. Watch the pressure and check your air.", "Dive, travel a little, surface and let the crew board again. Tick this off when everyone is safely back. The open sea gives you room to recover while learning."]
 	quest.07D647E652992E1F.title: "Down and Back"
-	quest.08409C8D8CE21103.quest_desc: ["Lakes freeze. The fish underneath don't care.", "", "Go to a snowy biome (Snowy Plains, Snowy Taiga, Ice Spikes or the frozen peaks). Break a hole in a frozen lake and fish through it.", "", "&eTip:&r put a torch or lantern right next to the hole. Bright light stops the ice from growing back.", "", "Catch a &bFrostjaw Trout&r."]
+	quest.08409C8D8CE21103.quest_desc: ["Lakes freeze. The fish underneath don't care. Find a frozen lake in Snowy Plains, Snowy Taiga, Ice Spikes or the frozen peaks; break a hole and fish for &bFrostjaw Trout&r.", "", "Keep a torch or lantern right beside the hole. Bright light stops the ice growing back."]
 	quest.08409C8D8CE21103.title: "A Hole in the Ice"
 	quest.084E95817D7B851C.quest_desc: ["Optional. In the End some fish swim in the void itself. Your Angler's Journal shows where. Catch a &bVoidfin&r."]
 	quest.084E95817D7B851C.title: "The Edge of the World"
@@ -160,7 +160,7 @@
 	quest.1E044C61BEB35A93.title: "Message in a Bottle"
 	quest.1FAFA4CE6B36C8E3.quest_desc: ["Far out over the deep ocean there is a village built on the water. Find it.", "", "&bOld Mo&r sits on the &bCompany Pier&r at its south edge, next to the Company's closed office. Right-click him to talk, and more than once. Sneak and right-click him for his &bstall&r: ten things a day for your emeralds, now and then a rare one.", "", "&6Captain Varga, in the margin: &r&7&o\"He'll tell you about the King of the Frost. Nonsense. But Holm hooked it once, and he says it had bite marks on it.\"&r"]
 	quest.1FAFA4CE6B36C8E3.title: "The Town on the Water"
-	quest.2035D468B12A1C15.quest_desc: ["The land gives little. The sea still gives plenty.", "", "Lay three &bsticks&r diagonally to make a &bRod Blank&r. Hold it and &bShift + right click&r to fit a reel, line and float. Right click to cast.", "", "Click when the &bfloat dips&r. Reel until the line turns &cred&r, then let go briefly. Reel again before it goes slack. If the fish darts sideways, sweep your mouse the other way.", "", "For faster bites, fit a hook and cast with &bworms&r in your off hand. Try bone meal on grass for more.", "", "&7&oCrew Manual: Section 4. Fish are food, and later money. Learn them.&r"]
+	quest.2035D468B12A1C15.quest_desc: ["&7&oCrew Manual: Section 4. Fishing. Food first, money later.&r", "Lay three &bsticks&r diagonally for a &bRod Blank&r; hold it and &bShift + right click&r to fit the reel, line and float. Right click to cast.", "", "When the &bfloat dips&r, click. Reel until the line turns &cred&r, ease off briefly, then reel again before it goes slack. If the fish darts sideways, sweep your mouse the other way.", "", "For quicker bites, add a hook and keep &bworms&r in your off hand. Bone meal on grass will turn up more."]
 	quest.2035D468B12A1C15.quest_subtitle: "Hands-On Fishing"
 	quest.2035D468B12A1C15.title: "Fish or Starve"
 	quest.216DB923BD20B787.quest_desc: ["The fish are back, and there are boats on the water. Go and sit with &bOld Mo&r for a while."]
@@ -232,7 +232,7 @@
 	quest.2FB02916F6742D54.title: "Red Rock, White Snow"
 	quest.2FC3BA3B8BE7E82D.quest_desc: ["Read Varga's page. The soaked sketches you fished up can be read now.", "", "A new chapter is open: &b9. Star Charts&r."]
 	quest.2FC3BA3B8BE7E82D.title: "Four Places"
-	quest.301698CBA04A970F.quest_desc: ["Nights are long, and the coldest part of the day. Build a shelter and sleep in a bed to skip the night.", "", "Smoke rises from lit furnaces, stoves and fires. Watch the ceiling. If the haze reaches your face, step outside. Prolonged exposure slows you down and eventually hurts.", "", "Open a trapdoor directly above the fire or leave a clear shaft to the sky. High windows clear lingering haze. A low door facing the wind lets in a stronger draft.", "", "Fit a &bSmokestack&r on top or against the side of a furnace. Run the pipe through the roof or wall and leave its far end open outside. An indoor end sends the smoke into that room. A blocked pipe backs up at the fire."]
+	quest.301698CBA04A970F.quest_desc: ["Make camp before night: it is long and cold. Build a shelter and sleep in a bed to skip it.", "", "Keep the air clear. Furnaces, stoves and fires give off smoke; if it reaches your face, go outside before it slows and hurts you. Open a trapdoor or shaft directly above the fire. High windows clear lingering haze; a low wind-facing door lets in a draft.", "", "Fit a &bSmokestack&r on top or the side of a furnace and run it outside through the roof or wall. An indoor end sends smoke into that room; a blocked pipe backs it up at the fire."]
 	quest.301698CBA04A970F.title: "Make Camp"
 	quest.3027DBF954776232.quest_desc: ["Fish the debris out with a &bFishing Net&r. Sometimes you pull up a &bSoaked Bag&r. Open it and see what the sea kept.", "", "&6Captain Varga, in the margin: &r&7&o\"Half my cargo is out there. Keep what you find. Call it back pay.\"&r"]
 	quest.3027DBF954776232.title: "Salvage Net"
@@ -301,7 +301,7 @@
 	quest.3B88D0D09684B5E9.title: "A Purse for the Crew"
 	quest.3BDD24F5B6B31C2A.quest_desc: ["Optional. 100 fish caught, 50 different kinds, 2 legendary and 5 golden ones. Then the &bGold Trophy&r can bite."]
 	quest.3BDD24F5B6B31C2A.title: "Gold Trophy"
-	quest.3C3425233C492AA3.quest_desc: ["&bCreate&r builds machines from spinning parts. It starts with &bAndesite Alloy&r (andesite + iron or zinc nuggets). Iron comes in fewer, larger deposits. Follow each vein before moving on.", "", "&eHow to learn Create:&r hover over any Create item and hold &bW&r. That plays a &bPonder&r scene showing exactly how it works. Do this for every new part.", "", "&7&oCrew Manual: Section 9. Before you build a ship, learn to build a cog.&r"]
+	quest.3C3425233C492AA3.quest_desc: ["&7&oCrew Manual: Section 9. Before building a ship, learn to build a cog.&r", "&bCreate&r runs on spinning parts. Make &bAndesite Alloy&r from andesite plus iron or zinc nuggets. Iron is in fewer, larger deposits, so follow a vein before moving on.", "", "Hover any unfamiliar Create part and hold &bW&r to &bPonder&r it. The scene shows what connects where and how the part works."]
 	quest.3C3425233C492AA3.quest_subtitle: "Create"
 	quest.3C3425233C492AA3.title: "Andesite Alloy"
 	quest.3CBA9A3EF6D851D4.quest_desc: ["There are people on the islands. Talk to them."]
@@ -369,7 +369,7 @@
 	quest.4BA3FE98D94E8869.title: "A Warm Room"
 	quest.4C12250C51FA15D7.quest_desc: ["Build a small airlock with inner and outer doors. Connect one Decompression Chamber to the airlock and another to the sea using pipes and a Mechanical Pump.", "Flood the airlock before opening the outer door underwater; close it and pump the water back out before opening the inner door. Watch the chamber's Ponder."]
 	quest.4C12250C51FA15D7.title: "The Way Back In"
-	quest.4C945D4938870FF4.quest_desc: ["Cook fish on a campfire. In this pack hot food warms you a little when you eat it. Stews, soups and hot drinks warm you a lot. You'll need that later on a cold deck.", "", "&7&oCrew Manual: Section 5. Eat hot. Eat often.&r"]
+	quest.4C945D4938870FF4.quest_desc: ["&7&oCrew Manual: Section 5. Eat hot. Eat often.&r", "Cook your catch on a campfire. A hot fish warms the body a little; a stew, soup or hot drink warms it much more. Keep something hot for a cold deck."]
 	quest.4C945D4938870FF4.title: "Hot Meal"
 	quest.4C9F0CC2A0A50DDD.quest_desc: ["The Fulmar's crew never saw their wages. One of them was Old Mo's grandfather.", "", "Take the &bFulmar's Pay Chest&r to &bOld Mo&r on the Company Pier. Hold it in your hand and right-click him. Optional."]
 	quest.4C9F0CC2A0A50DDD.title: "Back Pay"
@@ -511,7 +511,7 @@
 	quest.6855B0C2B386AA6C.title: "Run Aground"
 	quest.686E4CE826DDE8A0.quest_desc: ["A rod is only as good as its tackle. Make an &bIron Hook&r (four iron nuggets in a hook shape) and a &bCork Float&r (a log and string), then fit them with Shift + right click. A hook lets fish take bait, and bait goes in your off hand.", "", "Fishing together? Toss &bbread&r or &bwheat seeds&r into the water. For three minutes, everyone fishing within six blocks of that spot gets faster bites."]
 	quest.686E4CE826DDE8A0.title: "Better Tackle"
-	quest.6875A8FC72807BCD.quest_desc: ["In this pack you can't see how cold it is without a &bThermometer&r (gold + redstone). Make one and keep it on you.", "", "It shows the temperature around you. The gauge above your hotbar is your body. If it slides toward blue, find heat. If it turns red, move away from the heat.", "", "High ground gets colder. Deep caves get hot enough to overheat you. Check your body gauge before heading deeper, even if you were freezing at the entrance.", "", "&6Captain Varga, in the margin: &r&7&o\"I've buried three deckhands who thought they could feel the cold just fine.\"&r"]
+	quest.6875A8FC72807BCD.quest_desc: ["&7&oCrew Manual: Section 6. Trust the gauge, not your hands.&r", "Make a &bThermometer&r (gold + redstone) and carry it to see the temperature. Sneak-right-click it for a breakdown of the cold or warmth around you.", "", "The gauge above your hotbar is your body. Blue means find heat; red means move away from it. High ground is colder, but deep caves can overheat you even if you were freezing at the entrance."]
 	quest.6875A8FC72807BCD.title: "Read the Cold"
 	quest.68B35B4B4C279CDA.quest_desc: ["An &bAndesite Propeller&r from Create Aeronautics pushes the ship when it spins. Mount it at the stern. Power it with a &bHand Crank&r for now. Hit it with a wrench to reverse thrust."]
 	quest.68B35B4B4C279CDA.title: "Thrust"
@@ -603,7 +603,7 @@
 	quest.7BB201A7DC638254.title: "Ship's Aquarium"
 	quest.7BC3184893B5C36C.quest_desc: ["Decide who does what. With two of you, the helm throws the harpoons.", "", "&6Winch:&r haul, and let it run when Varga shouts.", "&6Helm:&r keep the brazier beside it and the ship upright.", "&6Harpoons:&r stop it when it rushes or thrashes.", "", "&6Varga&r comes aboard too. Sneak and right-click the top of a deck block with an empty hand to give him a place away from the edge. If he goes in the water, you start again."]
 	quest.7BC3184893B5C36C.title: "Stations"
-	quest.7BC32D6438F6EAF9.quest_desc: ["The sea and the rivers never freeze on this coast. Cast from the beach during the day and catch a &bBlue Herring&r.", "", "Cast past the shallows into &bdeep water&r for faster bites. Aim just beyond a school so the splash doesn't scatter it. Open the map with &bM&r and middle-click in the world to ping a spot for the crew.", "", "Open the Angler's Journal afterwards. Every fish you catch gets a page saying where and when it bites."]
+	quest.7BC32D6438F6EAF9.quest_desc: ["The coast's sea and rivers stay open. Cast past the shallows into &bdeep water&r by day for a &bBlue Herring&r. Aim just beyond a school so the splash doesn't scatter it.", "", "Open the map with &bM&r; middle-click a spot in the world to ping it for the crew. Check the Angler's Journal after a catch for where and when that fish bites."]
 	quest.7BC32D6438F6EAF9.title: "From the Shore"
 	quest.7C2C6D560EBE12D2.quest_desc: ["Put a Wind Vane and an Anemometer somewhere exposed on deck or near the pier. The vane shows the direction of the wind, and the anemometer its speed.", "Check them before setting sail or when a storm rolls in."]
 	quest.7C2C6D560EBE12D2.quest_subtitle: "Living Wind"
