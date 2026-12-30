@@ -1105,6 +1105,10 @@ file = "config/spatial-gui/profiles.json5"
 hash = "d09d9ce3a5fb4dce9c88052783cae229567ed1656e8d98eb03b38053be2d9c5b"
 
 [[files]]
+file = "config/ssrd-common.toml"
+hash = "b0141984d6c5584e17577eddf2df4d6105014b5e12ed4ca220371a551ed1ea2b"
+
+[[files]]
 file = "config/starcatcher-client.toml"
 hash = "fd61bfbb58945bf8f33e1cd36e1fad3846f21c9015857dd6fad14c01862b3e92"
 
@@ -1226,7 +1230,7 @@ hash = "78dd742fba0785a52a14931624394784010adad37da3498198b479a47956258d"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "e92aa439e2d29a7c0dec17448077da0ad45080013d0f1005395b8f8644500719"
+hash = "3eb9322d117e32fc16d6eeae53f8c7f286d37637dde3cf9ce0af2ecb2c7ffc7b"
 
 [[files]]
 file = "config/terralith.json"
@@ -1772,7 +1776,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "ed4efb2d1eb3410434d300210de4b57239b426ba948d4704d103de565353aed7"
+hash = "c79f4412022e3122f30828ff5e299e06e9b648655dd0f15f7f216fb0667de072"
 metafile = true
 
 [[files]]
@@ -1781,8 +1785,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.8.6.pw.toml"
-hash = "5ac5fecc7053a1441e2667c630aeeebb55026bf4880e2f82d2f37ee79965e09c"
+file = "mods/longwinter-2.8.7.pw.toml"
+hash = "4a63dc1f58c638460ae93daefb541235e3838c35284baafe8ec3d2c68bca6ecb"
 metafile = true
 
 [[files]]
@@ -1968,6 +1972,11 @@ metafile = true
 [[files]]
 file = "mods/spatial-gui.pw.toml"
 hash = "c26681e13e5efd6f9e25fdc46f9b459310c6ba141145697f35c3239d7e1856f7"
+metafile = true
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "7a2a68859996927e90e80cf8ea1a86a431f2b279b4cab13a72fd71e667a80e44"
 metafile = true
 
 [[files]]
