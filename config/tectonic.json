@@ -31,9 +31,9 @@
     // Horizontally scales continents. Lower values = larger continents and oceans between them.
     "continents_scale": 0.26,
     // Horizontally scales erosion, primarily impacting mountains. Lower values = thicker mountain ranges and terrain between them.
-    "erosion_scale": 0.48,
+    "erosion_scale": 0.57,
     // The threshold where plateau terrain becomes flatter terrain. Positive numbers favor flat terrain and negative numbers favor plateau terrain.
-    "flat_terrain_skew": -0.5,
+    "flat_terrain_skew": 0.08,
     // Some jungles generate massive pillars that can extend upwards of a hundred blocks tall.
     "jungle_pillars": true,
     // Skews terrain towards or away from oceans. Lower values = more oceans. Above -0.45, deep oceans will not spawn! Above -0.2, oceans will not spawn!
@@ -45,7 +45,7 @@
     // Underground rivers will rarely generate with hanging lanterns.
     "river_lanterns": true,
     // Some Plains biomes generate very smooth, hilly terrain.
-    "rolling_hills": false,
+    "rolling_hills": true,
     // Rivers that reach mountain ranges continue underground, allowing smoother boat exploration.
     "underground_rivers": true
   },
@@ -62,7 +62,7 @@
   },
   "global_terrain": {
     // Increases the effects of Vertical Scale on mountainous terrain. This will increase the scale of mountains and plateaus faster than lowlands.
-    "elevation_boost": 0.46,
+    "elevation_boost": 0.25,
     // Rare, deep underground tunnels of lava sometimes generate at the bottom of the world.
     "lava_tunnels": true,
     "max_y": 448,
@@ -70,7 +70,7 @@
     // Greatly smoothens out the terrain like Tectonic v2, removing staircasing artifacts at the cost of strange/broken generation in deep oceans and windswept biomes.
     "ultrasmooth": false,
     // Vertically stretches terrain above sea level. Doubling this value will double the surface's height at a given point from sea level.
-    "vertical_scale": 1.95
+    "vertical_scale": 1.65
   },
   "islands": {
     "enabled": true,
