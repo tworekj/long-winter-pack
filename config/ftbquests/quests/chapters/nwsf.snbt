@@ -10,7 +10,7 @@
 	images: [
 		{
 			height: 21.0d
-			image: "longwinter:textures/quest/bg_nwsf.png"
+			image: "longwinter:textures/quest/bg_crew_table.png"
 			rotation: 0.0d
 			width: 37.3333d
 			x: 0.0d

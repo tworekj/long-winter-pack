@@ -10,7 +10,7 @@
 	images: [
 		{
 			height: 27.3d
-			image: "longwinter:textures/quest/bg_nw2.png"
+			image: "longwinter:textures/quest/bg_tackle_bench.png"
 			rotation: 0.0d
 			width: 48.5333d
 			x: 0.0d

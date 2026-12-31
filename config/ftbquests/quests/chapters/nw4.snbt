@@ -10,7 +10,7 @@
 	images: [
 		{
 			height: 31.5d
-			image: "longwinter:textures/quest/bg_nw5.png"
+			image: "longwinter:textures/quest/bg_homestead.png"
 			rotation: 0.0d
 			width: 56.0d
 			x: 0.0d
