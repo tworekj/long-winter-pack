@@ -554,7 +554,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f6da347b6bc42ae6f3d54d4b3776ccf475796c0ef4f52d98c549fc40d8d78800"
+hash = "c377ff33000ae6b359540aa15753ae36624d72a76164a0ed9842c531bf421cf7"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -814,7 +814,7 @@ hash = "8ec3e5b4bfb1da1b60d00a8c28f901b5da7dc7cdfc0af64d9d95e799fea0da58"
 
 [[files]]
 file = "config/longwinter-common.toml"
-hash = "aae70fe19d187a30bfa0aef3a855d3203721e7012ecfb7be30601985d61be7c4"
+hash = "5f440b670f71237a353554bb0b71d11d77ef30fd5d0535c4d85943a2125eebfe"
 
 [[files]]
 file = "config/longwinter-food.toml"
@@ -894,7 +894,7 @@ hash = "75fc5b71df6c207879fdf6c1ba2f2c63fb770295bea1055d3d505e775be33c88"
 
 [[files]]
 file = "config/particlerain.json"
-hash = "1bebebaade73fb07914c5741e36a7b9a2a3fbb4839c91972c5ff43ea8a854791"
+hash = "8fd4179a2701f27989782a11e2fafe65980fef0a87bdda3677502d6f243174f0"
 
 [[files]]
 file = "config/particular-common.toml"
@@ -1776,7 +1776,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "aeae80cd3b6f7f7768a0c743c3e1254a545a0d821bcd12b0b65cde9f9fe22fea"
+hash = "2a79927be5a1b0eb09207b220e25de9e406d47bc4213171b6362d5e022e07e19"
 metafile = true
 
 [[files]]
@@ -1785,8 +1785,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.8.9.pw.toml"
-hash = "f856cd676427302fba8ec30bb8b6212dd7f302f890e9f96630030b4e1ed30eab"
+file = "mods/longwinter-2.8.12.pw.toml"
+hash = "dce438f112a9ef5f7f29404e54317925ca5e3af977a6e87bd94c8dff895d6655"
 metafile = true
 
 [[files]]

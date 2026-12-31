@@ -95,7 +95,7 @@
 	quest.0CF126F159EFEE27.title: "The Last Page"
 	quest.0D1E8CEB73287FEE.quest_desc: ["You found the hot springs, where Varga's notes end. On the way home something under the ice came after the ship, and somebody with red flares brought you out."]
 	quest.0D1E8CEB73287FEE.title: "Far Waters"
-	quest.0DA80992EDCD92F9.quest_desc: ["Planks and rope lie all along the bank. Take the barrel off the wreck's deck, and have a look in her cabin while it is still above water.", "", "&7&oCrew Manual: Section 2. Wood. Spruce grows fine in the cold. Get some and make a crafting table. Everything else starts here.&r", "", "JEI tip: Hover over an item and press R for its recipe or U to see what you can make with it."]
+	quest.0DA80992EDCD92F9.quest_desc: ["Planks and rope lie along the bank. Search the barrel on the wreck's deck and its cabin while they are above water. Chop nearby spruce and make a &bCrafting Table&r; you will need it for a fire, tools and a rod.", "", "JEI tip: Hover over an item and press R for its recipe or U to see what you can make with it."]
 	quest.0DA80992EDCD92F9.title: "Salvage"
 	quest.0DDBD24BF7D0F6DC.quest_desc: ["Hold &bOrder 41&r in your hand and right-click the Company's new notice on the pier.", "", "&7No order? It lies in the captain's cabin of the Fulmar.&r"]
 	quest.0DDBD24BF7D0F6DC.title: "Paid in Full"
@@ -160,7 +160,7 @@
 	quest.1E044C61BEB35A93.title: "Message in a Bottle"
 	quest.1FAFA4CE6B36C8E3.quest_desc: ["Far out over the deep ocean there is a village built on the water. Find it.", "", "&bOld Mo&r sits on the &bCompany Pier&r at its south edge, next to the Company's closed office. Right-click him to talk, and more than once. Sneak and right-click him for his &bstall&r: ten things a day for your emeralds, now and then a rare one.", "", "&6Captain Varga, in the margin: &r&7&o\"He'll tell you about the King of the Frost. Nonsense. But Holm hooked it once, and he says it had bite marks on it.\"&r"]
 	quest.1FAFA4CE6B36C8E3.title: "The Town on the Water"
-	quest.2035D468B12A1C15.quest_desc: ["&7&oCrew Manual: Section 4. Fishing. Food first, money later.&r", "Lay three &bsticks&r diagonally for a &bRod Blank&r; hold it and &bShift + right click&r to fit the reel, line and float. Right click to cast.", "", "When the &bfloat dips&r, click. Reel until the line turns &cred&r, ease off briefly, then reel again before it goes slack. If the fish darts sideways, sweep your mouse the other way.", "", "For quicker bites, add a hook and keep &bworms&r in your off hand. Bone meal on grass will turn up more."]
+	quest.2035D468B12A1C15.quest_desc: ["The Kittiwake's supplies will only last a little while: fish first, money later. Lay three &bsticks&r diagonally for a &bRod Blank&r; hold it and Shift + right-click to fit the reel, line and float. Right-click to cast.", "", "When the float dips, click. Reel until the line turns &cred&r, ease off briefly, then reel again before it goes slack. If the fish darts sideways, sweep your mouse the other way.", "", "For quicker bites, add a hook and keep &bworms&r in your off hand. Bone meal on grass will turn up more. The Angler's Journal records where and when each fish bites."]
 	quest.2035D468B12A1C15.quest_subtitle: "Hands-On Fishing"
 	quest.2035D468B12A1C15.title: "Fish or Starve"
 	quest.216DB923BD20B787.quest_desc: ["The fish are back, and there are boats on the water. Go and sit with &bOld Mo&r for a while."]
@@ -414,7 +414,7 @@
 	quest.54F1DA5F47608C35.title: "Ten Pages"
 	quest.5567A0013000166B.quest_desc: ["The King never looks at Legendary Bait. It eats &bLilac Minnows&r.", "", "Fish in a frozen ocean, near the surface, and catch one. It's rare. Keep it."]
 	quest.5567A0013000166B.title: "Lilac Minnow"
-	quest.55A640407EC0041C.quest_desc: ["Holm's water has sharks in it. Craft three &bHarpoons&r (sticks, flint, iron).", "", "Throw one at something that is coming for you: it stops where it is for a moment. Pick the harpoon up again."]
+	quest.55A640407EC0041C.quest_desc: ["Holm's water has sharks in it. Craft three &bHarpoons&r (sticks, flint, iron). Hold use to draw one back, release to throw at an approaching creature. A hit stops it briefly; pick it up again."]
 	quest.55A640407EC0041C.title: "Stop It Dead"
 	quest.569B910D7644E152.quest_desc: ["Spare fish go into the &bSelling Bin&r and come out as emeralds. Rare fish pay more, and golden fish pay ten times as much.", "", "You can't craft one. The Northwind Company kept one in its closed office on the &bCompany Pier&r, at the edge of the town on the water. Look inside.", "", "Sell a spare fish and collect the first emerald before ticking this off. Leave the bin at the pier if you want to keep trading there."]
 	quest.569B910D7644E152.quest_subtitle: "Selling Bin"
@@ -460,7 +460,7 @@
 	quest.5E1D1F661CF327A5.quest_desc: ["Craft a Glow Float and fit it to your rod. Cast at dusk and see how far out you can still spot a bite."]
 	quest.5E1D1F661CF327A5.quest_subtitle: "Hands-On Fishing"
 	quest.5E1D1F661CF327A5.title: "A Pinprick of Light"
-	quest.5E909DBDE17393D0.quest_desc: ["This pack runs &bCold Sweat&r. Your body has a temperature, and the world pulls it toward its own. Out here the world is below freezing: colder at night, a bit warmer at noon. Stay out too long and you freeze to death.", "", "Build a campfire and stay beside it until you are warm. It won't light by itself: hold a &bflint in each hand&r and strike them over it (right-click, a few times), then throw wood on. &bFirewood&r burns longest. You have both from the salvage.", "", "&7&oCrew Manual: Section 3. A lit fire is the line between you and the snow. Never let it go out at night.&r"]
+	quest.5E909DBDE17393D0.quest_desc: ["Your fingers are numb and the river wind cuts through your clothes. A &bCampfire&r is the line between you and the snow. Hold a &bflint in each hand&r and strike them over it (right-click several times), then feed it &bFirewood&r from the salvage.", "", "Stay close until you warm up. &bCold Sweat&r pulls your body toward the surrounding temperature: noon is a little warmer than night. An enclosed room gradually holds heat, but vent smoke above the fire."]
 	quest.5E909DBDE17393D0.quest_subtitle: "Cold Sweat"
 	quest.5E909DBDE17393D0.title: "Huddle Close"
 	quest.5EAE70D47D3172BC.quest_desc: ["Hit three emeralds on the One-Armed Winch."]
@@ -506,10 +506,10 @@
 	quest.66F0E2A8A828233E.title: "Held Again"
 	quest.67368397AF5CBFF4.quest_desc: ["The &bTide Candle&r burns a steady gold. The &bMoon Perch&r only comes up in shallower water (not the deep ocean).", "", "Land both on glowing nights."]
 	quest.67368397AF5CBFF4.title: "Warm Lights and Shy Ones"
-	quest.6855B0C2B386AA6C.quest_desc: ["The storm put the &bKittiwake&r on a rock in the river. Captain Varga is gone, and so is his dinghy.", "", "You saved the clothes you're wearing and his &bCrew Manual&r, with notes all over it.", "", "&7&oCrew Manual: Section 1. So you have been shipwrecked. Don't panic. Panic burns calories, and you have none to spare.&r", "", "&6Captain Varga, in the margin: &r&7&o\"If you're reading this, she's sunk and I'm not there to shout at you. Do what the book says. Then build a new one.\"&r"]
+	quest.6855B0C2B386AA6C.quest_desc: ["The storm put the &bKittiwake&r on a rock in the river. Captain Varga is gone. You woke here with your crew, the wreck still above the water.", "", "Search the wreck for supplies and take shelter before night. Varga's notes have practical advice for surviving the coast."]
 	quest.6855B0C2B386AA6C.quest_subtitle: "Read this first."
 	quest.6855B0C2B386AA6C.title: "Run Aground"
-	quest.686E4CE826DDE8A0.quest_desc: ["A rod is only as good as its tackle. Make an &bIron Hook&r (four iron nuggets in a hook shape) and a &bCork Float&r (a log and string), then fit them with Shift + right click. A hook lets fish take bait, and bait goes in your off hand.", "", "Fishing together? Toss &bbread&r or &bwheat seeds&r into the water. For three minutes, everyone fishing within six blocks of that spot gets faster bites."]
+	quest.686E4CE826DDE8A0.quest_desc: ["The river gave you dinner, but larger fish will break weak tackle. Make an &bIron Hook&r (four iron nuggets in a hook shape) and a &bCork Float&r (a log and string); fit them with Shift + right-click. A hook lets you use bait from your off hand.", "", "Toss bread or wheat seeds into the fishing spot: for three minutes the crew within six blocks gets faster bites. Cast beyond a visible school rather than scattering it."]
 	quest.686E4CE826DDE8A0.title: "Better Tackle"
 	quest.6875A8FC72807BCD.quest_desc: ["&7&oCrew Manual: Section 6. Trust the gauge, not your hands.&r", "Make a &bThermometer&r (gold + redstone) and carry it to see the temperature. Sneak-right-click it for a breakdown of the cold or warmth around you.", "", "The gauge above your hotbar is your body. Blue means find heat; red means move away from it. High ground is colder, but deep caves can overheat you even if you were freezing at the entrance."]
 	quest.6875A8FC72807BCD.title: "Read the Cold"
@@ -564,11 +564,11 @@
 	quest.72427C18438BFA2F.quest_desc: ["Every crew argues over what to hang on the bow for luck. A &bsoul lantern&r burns blue and gives no heat, but it never goes out in the wind. A watchful sort of charm.", "", "&7You only need one charm. The others are other crews' opinions.&r"]
 	quest.72427C18438BFA2F.quest_subtitle: "Pick a charm for the ship (any one)"
 	quest.72427C18438BFA2F.title: "A Light at the Bow"
-	quest.75052F2851C2B78E.quest_desc: ["Craft the Create Simulated &bRope Winch&r, mount it on deck and give it at least 64 rpm.", "", "Right-click it with an empty hand and hold the line for &b30 seconds&r of hauling. When it says &cLET IT RUN&r, right-click to let the line run. When it says &6HAUL&r, right-click again. A line that never gives will part."]
+	quest.75052F2851C2B78E.quest_desc: ["Craft the Create Simulated &bRope Winch&r, mount it on deck and give it at least 64 rpm.", "", "Hold use (right-click) on the winch with an empty hand for &b30 seconds&r of hauling. Release when the line strains or the shout says &cLET IT RUN&r; wait, then hold again when it says &6HAUL&r."]
 	quest.75052F2851C2B78E.title: "Hold the Line"
 	quest.753838124176071A.quest_desc: ["Build a separate sealed hull for your crew. Keep the sailing ship as your surface home.", "Make Pressure Goggles and inspect the hull before diving. The weakest exposed block limits the depth it can bear. Watch the Deep Seas Ponders and check this off when the hull is ready."]
 	quest.753838124176071A.title: "A Boat That Can Dive"
-	quest.7578CD9AFB7BB3D2.quest_desc: ["Your &bblank&r, &bline&r and &breel&r all have to hold the fish. If an &bIron Reel&r still leaves you snapping lines, upgrade the weakest part next.", "", "Try a &bspoon&r for predators such as pike. Cast without bait and &bkeep reeling&r to draw a strike. Try a snowy lake or the open sea if the river is quiet."]
+	quest.7578CD9AFB7BB3D2.quest_desc: ["More than one part of your rod has to hold the fish: blank, line and reel. Make an &bIron Reel&r; if the line still snaps, upgrade the weakest part next.", "", "A &bspoon&r imitates prey, so it only attracts predators such as pike. Cast without bait and &bkeep reeling&r to draw a strike. Try a snowy lake or the open sea if your river is quiet."]
 	quest.7578CD9AFB7BB3D2.quest_subtitle: "Hands-On Fishing"
 	quest.7578CD9AFB7BB3D2.title: "A Stronger Reel"
 	quest.75D90F394F67EF1A.quest_desc: ["Lush caves are warm and green, deep under the frozen ground. Make &bLush Bait&r (moss + bone meal) and catch a &bLush Pike&r in a lush cave pool."]

@@ -1,3 +1,6 @@
+#Time zone for seasonal events (IANA zone ID).
+seasonalTimeZone = "Europe/Warsaw"
+
 #Cold from the weather, added to Cold Sweat's world temperature while you are under open sky.
 #A roof of any kind stops it, also a roof on a ship. Values are in degrees Fahrenheit.
 [storm]
@@ -69,3 +72,245 @@
 	# Default: 6.0
 	# Range: 2.0 ~ 16.0
 	shelterRange = 6.0
+
+#A fire in a closed room slowly warms the whole room, and the room slowly cools when the fire dies.
+#Bigger rooms, thin walls, open doors and wind all lose more heat. What walls are made of: block tags longwinter:room_insulation/*.
+#Power and loss are only meaningful against each other: twice the power heats twice the wall.
+[roomWarmth]
+	enabled = true
+	#The most a room can gain over the air outside it (°F), however many fires.
+	# Default: 60.0
+	# Range: 0.0 ~ 200.0
+	maxGainF = 60.0
+	#Room heat never pushes you past this (°F). Hearths and standing by the fire still can.
+	# Default: 68.0
+	# Range: 0.0 ~ 200.0
+	comfortF = 68.0
+	#Campfire burning firewood.
+	# Default: 12000.0
+	# Range: 0.0 ~ 1000000.0
+	campfirePower = 12000.0
+	#Share of that power when the campfire burns anything but firewood.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	otherFuelShare = 0.6
+	#Open fire block.
+	# Default: 5000.0
+	# Range: 0.0 ~ 1000000.0
+	firePower = 5000.0
+	#Lit furnace, smoker, stove or blaze burner.
+	# Default: 4500.0
+	# Range: 0.0 ~ 1000000.0
+	furnacePower = 4500.0
+	#Heat lost by one open block face, compared with one face of normal wall.
+	# Default: 25.0
+	# Range: 0.0 ~ 1000.0
+	openingLoss = 25.0
+	#Extra wall loss in full wind (0.25 = a quarter more).
+	# Default: 0.25
+	# Range: 0.0 ~ 10.0
+	windOnWalls = 0.25
+	#Extra loss through openings in full wind.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	windOnOpenings = 1.0
+	#How slowly rooms warm up: seconds per block of air per face of normal wall.
+	# Default: 180.0
+	# Range: 1.0 ~ 10000.0
+	warmUpSeconds = 180.0
+	#Rooms cool this many times slower than they warm up.
+	# Default: 2.0
+	# Range: 0.1 ~ 20.0
+	coolingFactor = 2.0
+	#Maximum stored room cooling below ambient, in °F.
+	# Default: 25.0
+	# Range: 0.0 ~ 100.0
+	maxChillF = 25.0
+	#Warmth from one nearby player, °F at close contact (zero disables).
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	nearbyPlayerWarmthF = 2.0
+	#Maximum combined nearby-player warmth, °F.
+	# Default: 5.0
+	# Range: 0.0 ~ 20.0
+	nearbyPlayerWarmthCapF = 5.0
+
+	#Heat lost through one face of wall, by insulation tag.
+	[roomWarmth.walls]
+		# Default: 0.5
+		# Range: 0.0 ~ 100.0
+		good = 0.5
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		normal = 1.0
+		# Default: 1.5
+		# Range: 0.0 ~ 100.0
+		poor = 1.5
+		# Default: 2.5
+		# Range: 0.0 ~ 100.0
+		bad = 2.5
+
+	#Combustion and stored room power. Local block temperatures remain governed by Cold Sweat's block temperature settings.
+	[roomWarmth.sources]
+
+		[roomWarmth.sources.campfire]
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.75
+
+		[roomWarmth.sources.poorCampfire]
+			# Default: 1.0
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 1.0
+
+		[roomWarmth.sources.openFire]
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.75
+
+		[roomWarmth.sources.furnace]
+			# Default: 0.45
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.45
+
+		[roomWarmth.sources.blastFurnace]
+			# Default: 6500.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 6500.0
+			# Default: 0.35
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.35
+
+		[roomWarmth.sources.smoker]
+			# Default: 3500.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 3500.0
+			# Default: 0.75
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.75
+
+		[roomWarmth.sources.stove]
+			# Default: 6000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 6000.0
+			# Default: 0.5
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.5
+
+		[roomWarmth.sources.blazeSmouldering]
+			# Default: 2000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 2000.0
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.05
+
+		[roomWarmth.sources.blazeFading]
+			# Default: 3500.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 3500.0
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.05
+
+		[roomWarmth.sources.blazeKindled]
+			# Default: 6500.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 6500.0
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.05
+
+		[roomWarmth.sources.blazeSeething]
+			# Default: 9000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 9000.0
+			# Default: 0.05
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.05
+
+		[roomWarmth.sources.hearth]
+			# Default: 10000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 10000.0
+			# Default: 0.35
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.35
+
+		[roomWarmth.sources.boiler]
+			# Default: 5500.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 5500.0
+			# Default: 0.25
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.25
+
+		[roomWarmth.sources.icebox]
+			# Default: 5000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 5000.0
+			# Default: 0.0
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.0
+
+		[roomWarmth.sources.hearthCooling]
+			# Default: 9000.0
+			# Range: 0.0 ~ 1000000.0
+			roomPower = 9000.0
+			# Default: 0.0
+			# Range: 0.0 ~ 10.0
+			smokePerSecond = 0.0
+
+#Being cold burns food.
+[coldHunger]
+	#Exhaustion per second when it feels like 0 °F (4 exhaustion = 1 point of food). 0 turns it off.
+	# Default: 0.0222
+	# Range: 0.0 ~ 10.0
+	exhaustionPerSecond = 0.0222
+	#It starts when it feels colder than this (°F).
+	# Default: 50.0
+	# Range: -100.0 ~ 200.0
+	belowF = 50.0
+	#Warm clothes keep this share of their warmth when you have 3 drumsticks or fewer.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	hungryClothes = 0.75
+
+#Campfire burn time per firewood is in data/jemscampfires/fuel_overrides/fuel_overrides.json.
+[firewood]
+	#Burn time in a furnace, in ticks (a log is 300).
+	# Default: 600
+	# Range: 1 ~ 100000
+	furnaceBurnTicks = 600
+	#Firewood from one log on the chopping block.
+	# Default: 4
+	# Range: 1 ~ 16
+	perLog = 4
+
+#The ship's shell: story calls to the crew.
+[wireless]
+	#Calls come in. Off: the shell stays silent, and the story goes on without it.
+	enabled = true
+	#At least this many real minutes between two calls (a few that answer something you just did come at once).
+	# Default: 6.0
+	# Range: 0.0 ~ 240.0
+	gapMinutes = 6.0
+
+[shell]
+	#How long a line of the shell stays up after it is typed, as a factor. 2.0 is twice as long.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	readingTime = 1.0
+
+#Create: Engine Engineer, a late campaign reward.
+[engines]
+	#Engine parts and fuels can't be made or placed until the crew gets that far. false opens them from the start.
+	locked = true
+
+#Late in the story, some nights at sea: keep quiet for 45 seconds. It never damages ships or takes items.
+[hunt]
+	#Off: these nights stay ordinary, and the story goes on without them.
+	enabled = true
+	#Extra: talking in Simple Voice Chat counts as noise too during those 45 seconds (whispering hardly does). The story never needs it.
+	#Only the loudness is measured; nothing is recorded or kept. Off: only running, jumping, building and sailing count.
+	listenToVoiceChat = false
