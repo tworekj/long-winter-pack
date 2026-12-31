@@ -1,74 +1,42 @@
 {
-	chapter.00D6D2328CC2BB2A.chapter_subtitle: ["Your ship can be anything."]
-	chapter.00D6D2328CC2BB2A.title: "G. The Shipyard"
 	chapter.097D70BBED309360.chapter_subtitle: ["To see what's south."]
 	chapter.097D70BBED309360.title: "Epilogue: The Warm Road"
-	chapter.0A72A61240A987ED.chapter_subtitle: ["Every water has something the others don't."]
-	chapter.0A72A61240A987ED.title: "B. Fishing Grounds"
 	chapter.0CCE3E82860331B2.chapter_subtitle: ["Sail home while the ice goes out."]
 	chapter.0CCE3E82860331B2.title: "Epilogue: Open Water"
 	chapter.1042EA39EA2025DB.chapter_subtitle: ["Broth, light, air, rope and fire. Not ready yet."]
 	chapter.1042EA39EA2025DB.title: "7. Bring Him Home"
-	chapter.10F78D469300DDDD.chapter_subtitle: ["Better together, fine alone."]
-	chapter.10F78D469300DDDD.title: "L. The Crew"
 	chapter.12AC24515FFFA2A4.chapter_subtitle: ["Cold first. Everything else later."]
 	chapter.12AC24515FFFA2A4.title: "1. First Fire"
 	chapter.1B4229250A8FF88F.chapter_subtitle: ["What happened, chapter by chapter."]
-	chapter.1B4229250A8FF88F.title: "P. The Album"
-	chapter.251FEB2E654211AB.chapter_subtitle: ["The better the room, the longer its warmth stays with you."]
-	chapter.251FEB2E654211AB.title: "F. A Cozy Home"
-	chapter.276B74A0F1319550.chapter_subtitle: ["For whoever isn't ready to stop."]
-	chapter.276B74A0F1319550.title: "O. After the Winter"
+	chapter.1B4229250A8FF88F.title: "The Album"
 	chapter.2D753FD647162F5A.chapter_subtitle: ["Bring everything."]
 	chapter.2D753FD647162F5A.title: "10. Fish for It"
-	chapter.2EB64E14243030D5.chapter_subtitle: ["Land feeds the ship."]
-	chapter.2EB64E14243030D5.title: "J. Ashore"
 	chapter.313463DA8FF4B1E4.chapter_subtitle: ["A log on the fire, and don't put out the light."]
 	chapter.313463DA8FF4B1E4.title: "8. What It Fears"
 	chapter.34F306E45B8F121F.chapter_subtitle: ["Any design counts, as long as she floats."]
 	chapter.34F306E45B8F121F.title: "3. A Boat of Our Own"
 	chapter.382CB2AB0C747C8D.chapter_subtitle: ["The fish here are picky."]
 	chapter.382CB2AB0C747C8D.title: "2. Learn the Water"
-	chapter.3A5F6098B04919E1.chapter_subtitle: ["Know when to go in."]
-	chapter.3A5F6098B04919E1.title: "E. The Cold"
-	chapter.42668D222B71B5F3.chapter_subtitle: ["Catch better fish on purpose."]
-	chapter.42668D222B71B5F3.title: "A. Rod and Line"
-	chapter.42A93ED4FC354521.chapter_subtitle: ["Eat well, go further."]
-	chapter.42A93ED4FC354521.title: "D. The Galley"
-	chapter.443C3907DF7CED31.chapter_subtitle: ["Things that happen if you're out there."]
-	chapter.443C3907DF7CED31.title: "N. Strange Water"
 	chapter.45045DDD80B89C30.chapter_subtitle: ["Fire that burns on ice. Not ready yet."]
 	chapter.45045DDD80B89C30.title: "6. The Living Light"
 	chapter.5068B206BEDE1F6E.chapter_subtitle: ["Things a freezing man needs. Not ready yet."]
 	chapter.5068B206BEDE1F6E.title: "5. Far Waters"
-	chapter.551682BDEA3AC1A7.chapter_subtitle: ["Who sent you out here?"]
-	chapter.551682BDEA3AC1A7.title: "M. The Company"
-	chapter.55537CEC09561468.chapter_subtitle: ["A town that grows because you fish."]
-	chapter.55537CEC09561468.title: "K. Old Mo's Pier"
-	chapter.5DCCA24E2194AB1E.chapter_subtitle: ["There is a world under the ice."]
-	chapter.5DCCA24E2194AB1E.title: "I. Below"
-	chapter.5EA66DD46DE47FDD.chapter_subtitle: ["Tonight the sea is worth staying up for."]
-	chapter.5EA66DD46DE47FDD.title: "C. Living Light"
-	chapter.5F597DAA93EE0659.chapter_subtitle: ["Come home every time."]
-	chapter.5F597DAA93EE0659.title: "H. Sea and Sky"
 	chapter.691DCB27ED327892.chapter_subtitle: ["A hook, a bait, a line and a fire."]
 	chapter.691DCB27ED327892.title: "9. The Right Tackle"
 	chapter.78BCBEAA0DE07A17.chapter_subtitle: ["There is smoke on the coast. Only the beginning is ready."]
 	chapter.78BCBEAA0DE07A17.title: "4. A Place to Return"
-	chapter_group.02940EDFD6BBBFCC.title: "Skills and Side Stories"
 	file.0000000000000001.title: "Northwind"
 	quest.005AD67B92AEDA0E.quest_desc: ["Fish gather where there is food, and a fed spot bites faster for everybody.", "", "Throw bread or seeds (wheat, beetroot, melon, pumpkin or torchflower) into the water with Q. Within 6 blocks of it bites come about 40% faster, for 3 minutes.", "", "Cast into the fed spot while the fish are busy.", "", "Click the checkmark when you have done it."]
 	quest.005AD67B92AEDA0E.title: "Feed the Water"
 	quest.013C9834EB7FDB11.quest_desc: ["Engines can be built now. Ponder a &bcrankshaft&r in the recipe viewer to learn how."]
 	quest.013C9834EB7FDB11.title: "Engines"
-	quest.014934B7B9F00168.quest_desc: ["One table, one fire, everyone eats at once. It is the oldest rule of the sea and it works.", "", "Eat a hot meal on deck with your crew, or alone if you're alone. Click the checkmark when you have."]
+	quest.014934B7B9F00168.quest_desc: ["One fire, and everyone eats at once. It is the oldest rule of the sea and it works.", "", "Eat a &bhot meal&r while you sit by a lit fire. What a fish dish does for you then lasts half as long again."]
 	quest.014934B7B9F00168.title: "Supper by the Fire"
 	quest.01E35FB447BA01DA.quest_desc: ["A fish you let go still teaches you: it pays angler experience, and eating it pays none.", "", "Sneak and right-click the water with the fish in your hand. It swims off and you get 'Let go' with the experience. The same fish pays nothing the second time.", "", "Angler levels in the journal open bigger fish and, later, giants.", "", "Click the checkmark when you have done it."]
 	quest.01E35FB447BA01DA.title: "Let It Go"
 	quest.01F061D6213F07F5.quest_desc: ["Two minutes in a blizzard with nothing over your head. Brave or stupid? The sea doesn't care which."]
 	quest.01F061D6213F07F5.title: "Eye of the Storm"
-	quest.02C0CC8CB5C52402.quest_desc: ["Snow comes and goes all the time here, with short clear breaks between. About every third snowfall turns into a blizzard.", "", "A &bBarometer&r (copper, a glass pane, redstone) tells you what comes next: how long the clear break lasts, and if a blizzard is on its way. Right-click it before you set out, and be back in shelter before the weather is.", "", "&6Captain Varga, in the margin: &r&7&o\"Old Hale at the Dark Light built the first one of these. Read it every morning.\"&r"]
-	quest.02C0CC8CB5C52402.quest_subtitle: "Long Winter"
+	quest.02C0CC8CB5C52402.quest_desc: ["Snow comes and goes here, with short clear breaks between. About every third snowfall turns into a blizzard, and a blizzard is where ships go missing.", "", "A &bBarometer&r (copper, a glass pane, redstone) knows what comes next. &bRight-click&r it: it says how long the clear break lasts, and if a blizzard is on its way.", "", "The first time you read it, snow is only a few minutes off. Be &bunder a roof when it begins&r: a cabin on your ship is as good as a house. If it catches you outside, wait for the next one.", "", "Make it a habit: read it before you set out, and be back in shelter before the weather is."]
 	quest.02C0CC8CB5C52402.title: "Read the Sky"
 	quest.03651433B3180C13.quest_desc: ["Anyone who has stood out in a blizzard knows a light in the dark is worth more than gold.", "", "Make four &bLanterns&r."]
 	quest.03651433B3180C13.title: "A Light in the Window"
@@ -79,7 +47,7 @@
 	quest.047DD5DA1825EBD6.quest_desc: ["Look for &bYerba Mate&r, a dark green, bushy plant about a block high, in snowy taiga, meadows and swamps. Brew its leaves with sugar and a glass bottle in a &bTea Kettle&r. &bLavender&r (purple spikes, snowy plains and meadows) makes tea too: cut it with shears for the blossoms.", "{image:herbalbrews:textures/block/wild_yerba_mate_plant.png width:48 height:48 align:1}", "", "Hot drinks (tea, coffee, apple cider) warm you for two whole minutes, longer than stew. Tea cools after ten minutes. Use the cold drink on a lit campfire, stove or kettle to warm it again.", "", "&6Captain Varga, in the margin: &r&7&o\"Tea in the morning, tea at night. Coffee if the night is long.\"&r", "", "Stew warms the belly, tea warms the hands. Brew two cups of &bYerba Mate&r in a Tea Kettle."]
 	quest.047DD5DA1825EBD6.quest_subtitle: "Herbal Brews"
 	quest.047DD5DA1825EBD6.title: "Something Hot to Drink"
-	quest.04E6A4F1653045E6.quest_desc: ["There is no enchanting table to craft. Land an enchanted fish with a Hands-On Fishing rod on a glow night. Its tooltip tells you the enchantment and level.", "Put a compatible tool or piece of armour in the left anvil slot and the fish on the right, then take the result. Mo remembers the families your crew discovers."]
+	quest.04E6A4F1653045E6.quest_desc: ["There is no enchanting table to craft. Land an enchanted fish with a Hands-On Fishing rod on a glow night. Its tooltip tells you the enchantment and level.", "", "&bDry&r it on a Hanging Frame in a warm room. Then put a compatible tool or piece of armour in the left anvil slot and the dried fish on the right, and take the result.", "", "A fresh one can still go on Mo's table."]
 	quest.04E6A4F1653045E6.title: "An Enchanted Catch"
 	quest.05366916637D5437.quest_desc: ["A &bPropeller Bearing&r (brass casing) turns any shape with at least two sails into a propeller. More sails, more thrust. Your ship just got a lot faster."]
 	quest.05366916637D5437.title: "Bigger Propellers"
@@ -131,7 +99,7 @@
 	quest.0DDDB6328CEACB17.quest_desc: ["Craft a Spruce Backpack Shelf. Hang a spare pack by the gangway with food and tackle for a quick trip ashore."]
 	quest.0DDDB6328CEACB17.quest_subtitle: "Backpacked"
 	quest.0DDDB6328CEACB17.title: "Bags by the Door"
-	quest.0E002F153446063E.quest_desc: ["Old Mo and one of you.", "", "Click the checkmark once you have the picture."]
+	quest.0E002F153446063E.quest_desc: ["Old Mo and one of you.", "", "Look through the camera: the corner of the viewfinder says what is still missing."]
 	quest.0E002F153446063E.title: "Picture: At the Pier"
 	quest.0EE91DCE8CC37080.quest_desc: ["No need to search, and you can't miss it: once you have been to the Nether, sail into a frozen ocean. A &bbell&r starts under the ice, with a &bcold green light&r that way.", "", "Bring a diving suit and a dive lamp.", "", "There is a ledger on the lectern in the hall."]
 	quest.0EE91DCE8CC37080.title: "The Drowned Harbour"
@@ -170,6 +138,8 @@
 	quest.16F62C340B47086D.title: "The Hard Ones"
 	quest.17B5DAFB32DF5F8F.quest_desc: ["Not every ship that left came home. Some of them are still down there, with their crews' names on the bell.", "", "Dive to a &bShipwreck&r on the seabed and set a soul lantern on her deck. Light for someone who is not coming back.", "", "Click the checkmark when you have.", "", "Soul fire burns blue, and nothing puts it out but water. Soul sand and soil are in the Nether.", "", "Make the &bSoul Lantern&r before you go down."]
 	quest.17B5DAFB32DF5F8F.title: "A Light for the Lost"
+	quest.19740DD441DA3754.quest_desc: ["A home smells of food. Have something &bcooking&r on a campfire, a stove or in a pot, or fish hanging on a &bframe&r, in your warm room.", "", "Then sit down by the fire in there."]
+	quest.19740DD441DA3754.title: "Something on the Stove"
 	quest.1A50EF4BAD14891A.quest_desc: ["Old Mo doesn't say thank you. He pays in the only coin he has: he reads the tide.", "", "Cook a Starcatcher fish, hold it and right-click him. Luck for ten minutes and the forecast. Click the checkmark when it has worked."]
 	quest.1A50EF4BAD14891A.title: "He Remembers"
 	quest.1A5E08D6AB386572.quest_desc: ["Not everything comes out of the sea. Sweet berries grow wild in the snowy taiga, and rabbits are slower than fish.", "", "Fill the pantry: &b16 sweet berries&r and &b4 raw rabbit&r. Take your time; this one is for a quiet afternoon.", "", "&6Captain Varga, in the margin: &r&7&o\"A crew that only eats fish starts to look at each other funny.\"&r", "", "Hot food is the only kind of kindness that works out here.", "", "Cook two &bRabbit Stews&r. Rabbits live on the snowy plains."]
@@ -180,7 +150,7 @@
 	quest.1B74D5AF71509391.title: "Fish Are for Selling"
 	quest.1B788C209144B842.quest_desc: ["Set up a fishing tournament with your friend. Loser cooks dinner."]
 	quest.1B788C209144B842.title: "Tournament"
-	quest.1B9112765ABE7B50.quest_desc: ["Every fish has its own water, hour and bait. Knowing them beats waiting.", "", "Your first rod came with an &bAngler's Journal&r. Hold it and right-click. Choose one fish that lives near you, and look up where it swims, when it bites and what it eats.", "", "Lost it? A book and a string make a new one."]
+	quest.1B9112765ABE7B50.quest_desc: ["Every fish keeps its own water, its own hour and its own bait. Learn them, and you stop waiting and start fishing.", "", "Your first rod came with an &bAngler's Journal&r. Hold it and right-click. Choose one fish that lives near you, and look up where it swims, when it bites and what it eats.", "", "Lost it? A book and a string make a new one."]
 	quest.1B9112765ABE7B50.title: "Read the Water"
 	quest.1C32198490831B41.quest_desc: ["Hooks, floats and baits fill a pack quickly. A &bTackle Box&r keeps them together."]
 	quest.1C32198490831B41.title: "A Box for All of It"
@@ -196,7 +166,7 @@
 	quest.1FAFA4CE6B36C8E3.title: "Smoke on the Coast"
 	quest.2105AF513F76B310.quest_desc: ["The plain diving suit is a beginning. Add weight, so you walk instead of float, and find an upgrade that makes it stronger."]
 	quest.2105AF513F76B310.title: "A Better Suit"
-	quest.2176C98B86134F13.quest_desc: ["A fish is a meal, bait or money. Do &bone&r of the three.", "", "Put a fish on a &bCutting Board&r and cut it with a knife. A flint on a stick is knife enough. You get a fillet and the bones.", "&bA meal:&r a fillet and two potatoes in a &bCooking Pot&r over a fire make &bFish and Chips&r, which keep you warm for a while. Eat them, or any other fish dish.", "&bBait:&r grind the &bfish bones&r into bone meal. Use it on tilled soil and worms come up.", "&bMoney:&r a &bSelling Bin&r pays emeralds, more for rare fish and ten times as much for golden ones. You can't craft one. There is one at the pier by the town on the water, further along in your story.", "", "Fish is the food that keeps coming here. Crops need a greenhouse, and animals only breed where it's warm."]
+	quest.2176C98B86134F13.quest_desc: ["A fish is a meal, bait or money. Do &bone&r of the three.", "", "Put a fish on a &bCutting Board&r and cut it with a knife. A flint on a stick is knife enough. You get a fillet and the bones.", "&bA meal:&r a fillet and two potatoes in a &bCooking Pot&r over a fire make &bFish and Chips&r, which keep you warm for a while. Eat them, or any other fish dish.", "&bBait:&r grind the &bfish bones&r into bone meal. Use it on tilled soil and worms come up.", "&bMoney:&r a &bSelling Bin&r pays emeralds, more for rare fish and ten times as much for golden ones. You can't craft one. The first one stands on a pier, further along in your story.", "", "Fish is the food that keeps coming here. Crops need a greenhouse, and animals only breed where it's warm."]
 	quest.2176C98B86134F13.title: "Make Something of It"
 	quest.21ACC8DA751A04C9.quest_desc: ["A spoon is a lure for hunters: it skips the quiet fish and calls the predators.", "", "Craft an Iron Spoon (an iron ingot above an iron nugget; copper and golden spoons the same way) and fit it as your lure. It casts a third further and bites only while you reel.", "", "When a fish hits the spoon, let go of right click, then click again to hook it. Only predator fish take it."]
 	quest.21ACC8DA751A04C9.title: "Spoons"
@@ -207,6 +177,8 @@
 	quest.21C382AEBA187DBE.title: "Push"
 	quest.2209EFB1E158B8F0.quest_desc: ["A good day fills more slots than you have. Put the catch in a &bFish Bag&r and set it down."]
 	quest.2209EFB1E158B8F0.title: "A Bag of Fish"
+	quest.224E80CB4D4AC7B4.quest_desc: ["Hands get to know a fish before eyes do.", "", "Most fish only tug and shake. But some fight in a way of their own: one kind &bruns&r, one kind &bdives&r, one kind &bjumps&r. Each wants something else from you, and the wrong thing loses it.", "", "Land one of each. The journal writes down how a fish fights once you have landed it.", "", "They have to weigh something: small fry is up before it can show you."]
+	quest.224E80CB4D4AC7B4.title: "Know Him by the Pull"
 	quest.226DFC27B0A6B13C.quest_desc: ["Make a Create Toolbox in any colour. Stock it with shafts and cogwheels, then link a hotbar slot to a compartment.", "Use a few parts nearby and watch the slot refill. Tick this off after your first repair."]
 	quest.226DFC27B0A6B13C.quest_subtitle: "Create"
 	quest.226DFC27B0A6B13C.title: "Dockside Repairs"
@@ -239,7 +211,7 @@
 	quest.29953DC9BBF8215E.title: "Under the Ice"
 	quest.2A4299F94116D91A.quest_desc: ["Supply an Electrolyzer with water and power, and connect it to an Oxygen Diffuser. The diffuser needs a redstone signal; its oxygen use grows with the boat.", "A shaft in the Electrolyzer's module slot lets it use rotational power. Ponder both blocks before sealing the cabin."]
 	quest.2A4299F94116D91A.title: "Air for the Crew"
-	quest.2A5B9AE80262080A.quest_desc: ["Any shape is a ship if water can't get in.", "", "Build a closed hull on the water or at the edge of it, floor and rim without a gap. &bSuper Glue&r marks which blocks belong to her, so select the whole hull with it. The first machine parts are in the Shipyard pages.", "Then the &bPhysics Assembler&r turns glued blocks into a real ship with weight. Hold right-click on it and pull the lever. Any assembler can take her apart again.", "", "Some blocks are much heavier than others: check the assembler's Ponder before you build with stone or metal.", "", "Click the checkmark once your hull floats."]
+	quest.2A5B9AE80262080A.quest_desc: ["Nine days on half a ship, he said. Nobody else is coming for him.", "", "Any shape is a ship if water can't get in. Small is fine: five blocks long and three wide carries a crew of three, and she can grow later.", "", "&61.&r Build the hull in shallow water or right at the edge of it: a floor, and a rim one or two blocks high without a gap. Wood is light, stone and metal are heavy.", "&62.&r Put a &bPhysics Assembler&r on her. It takes a lever, two Andesite Alloy and an Andesite Casing. Andesite Alloy, beside Something Afloat in chapter 2, shows how to get the first machine parts.", "&63.&r &bSuper Glue&r says which blocks belong to her. Right-click one corner of the hull, then the opposite one, so that the box round all of her is glued, the assembler too.", "&64.&r Hold right-click on the assembler and pull its lever. Now she is a ship with weight. The same lever takes her apart again, as often as you like, and nothing gets lost.", "", "Climb aboard and stay there for a moment. If she keeps you out of the water, she floats.", "", "She sinks? Look for a hole in the rim, take off something heavy, or make her wider."]
 	quest.2A5B9AE80262080A.title: "Stick Together"
 	quest.2A97761742042812.quest_desc: ["The sun is up, and it's staying up. Sail home."]
 	quest.2A97761742042812.title: "The Thaw"
@@ -247,6 +219,8 @@
 	quest.2A97A5FDAF84A3F9.title: "Picture: The Southern Shore"
 	quest.2AD3E52E27839004.quest_desc: ["Use andesite alloy on stripped logs to make &bAndesite Casing&r. Most early machines need it."]
 	quest.2AD3E52E27839004.title: "Andesite Casing"
+	quest.2ADFE227C1A356B4.quest_desc: ["Smoke dries fish twice as fast.", "", "Hang fish in a warm room and let the smoke collect: close the chimney, or give the fire none. It has to be thick enough to make you cough, so don't stay in there with it.", "", "A small shed of its own is the best place."]
+	quest.2ADFE227C1A356B4.title: "The Smokehouse"
 	quest.2B06CE24A70A07FD.quest_desc: ["The lamp of the Dark Light belongs out here now. Break it at the lighthouse and carry it unlit: it only burns on solid ground, and goes out aboard a ship. You can always bring it back later.", "", "Place it on the floe near his fire and light it with flint and steel. The ice counts as land. While it burns, no monsters spawn within 64 blocks and the storm cold stays off. There are beds in the tent: sleep in one once and you respawn here."]
 	quest.2B06CE24A70A07FD.title: "Hale's Light"
 	quest.2B437DB15F9F150C.quest_desc: ["On a night out on the pack ice, now and then, something huge sings from a hole in the ice.", "", "Take the horn it leaves you. Listen to the tune, then play it back by looking up or down to pick each note. Each round is a note longer. Finish the song and the ice opens a path.", "", "&7Chance-based: it turns up while you are doing what the text says, so just carry on with your day. A one-time job.&r"]
@@ -268,16 +242,20 @@
 	quest.2D6E8D78CF2CFBDF.quest_desc: ["Leather, string and an iron ingot make a &bBackpack&r. Wear it on your back, then press &eB&r (the default key) to open it. More room for bait, tackle and catch. It starts with nine slots; you buy more with experience inside it."]
 	quest.2D6E8D78CF2CFBDF.quest_subtitle: "Backpacked"
 	quest.2D6E8D78CF2CFBDF.title: "Sea Bag"
+	quest.2DD6459CC3DB7577.quest_desc: ["A fresh enchanted fish is only good for eating, or for a bet. Its strength has to be dried in first.", "", "Hang it on a &bHanging Frame&r in a warm room until it is dry. Then take it to an &banvil&r: gear on the left, dried fish on the right."]
+	quest.2DD6459CC3DB7577.title: "Dry It for Strength"
 	quest.2FB02916F6742D54.quest_desc: ["The &bSnowy Badlands&r still hide warm-water lakes under the snow. Find one and catch an &bAgave Bream&r."]
 	quest.2FB02916F6742D54.title: "Red Rock, White Snow"
 	quest.2FC3BA3B8BE7E82D.quest_desc: ["Somebody who has been cold for a long time needs two things: something warm in him, and somebody who can get to him.", "", "&bSomething warm:&r a fish from water that never froze.", "&bGetting to him:&r learn to stay under water, and to come up in time.", "", "Click the checkmark when you know where you are going."]
 	quest.2FC3BA3B8BE7E82D.title: "Mo's List"
-	quest.301698CBA04A970F.quest_desc: ["In the open a fire only warms whoever stands beside it. Walls keep the heat.", "", "Build a small room with a door, four or five blocks wide, and light a fire inside. Leave &bone hole in the roof&r straight above the fire: that is your chimney. Shut the door, keep the fire fed and wait until the whole room is warm.", "", "&bWalls:&r logs, wool, snow blocks and dirt hold heat best. Planks are fine. Stone is poor, glass, metal and ice are the worst.", "&bHeat:&r campfires, furnaces and stoves warm the room while they burn, and all of them smoke.", "&bSmoke:&r if you cough or the picture turns grey, go outside and open the roof. Smoke hurts.", "", "Put a bed in there as well. Nights are long, and colder than the days."]
+	quest.301698CBA04A970F.quest_desc: ["In the open a fire warms whoever stands beside it, and the sky gets the rest. Walls keep it.", "", "Build a small room with a door, four or five blocks wide, and light a fire inside. Leave &bone hole in the roof&r straight above the fire: that is your chimney. Shut the door, keep the fire fed and wait until the whole room is warm.", "", "&bWalls:&r logs, wool, snow blocks, dirt, hay, moss and dried kelp blocks hold heat best. Planks will do. Stone is poor. Glass, metal and ice are the worst. Two blocks thick loses less.", "&bHeat:&r campfires, furnaces and stoves warm the room while they burn. All of them smoke. Ice nearby takes heat away.", "&bSmoke:&r if you cough or the picture turns grey, get out and open the roof. Smoke hurts.", "", "Put a bed in there as well. The nights are long, and colder than the days."]
 	quest.301698CBA04A970F.title: "Four Walls"
 	quest.30E13ED2B5625F7A.quest_desc: ["Take the shell to the other side of the portal.", "", "Stay a minute or more, then come home and pick up when it calls."]
 	quest.30E13ED2B5625F7A.title: "Where Did You Go"
-	quest.310242AD6C4C38CF.quest_desc: ["Take her out for real, with the &bshell&r aboard, and steer for the &6small light&r low on the water. Right-click the shell if you lose it.", "", "Make a turn on the way, bring her to a stop, and check that everybody can reach the helm and climb back on deck.", "", "&7No shell? Three hundred blocks under way count too.&r"]
+	quest.310242AD6C4C38CF.quest_desc: ["Take her out for real.", "", "&bA mark to steer for:&r have the &bshell&r aboard and answer it when it rings. Then a &6small light&r shows low on the water, a few hundred blocks out. Right-click the shell if you lose it: it says which way and how far.", "&bA fish over the rail:&r let her lie still somewhere, cast from the deck and land one. Any fish.", "", "Bring food, something warm and wood for a fire. Stay close to the coast if the sea gets up.", "", "&7No shell? Three hundred blocks away from where you started count too.&r"]
 	quest.310242AD6C4C38CF.title: "Sea Trial"
+	quest.311AC46571C41B89.quest_desc: ["Nights are long. Put a &bbookshelf&r, or anything else with books in it, in your warm room.", "", "Then sit down by the fire in there."]
+	quest.311AC46571C41B89.title: "Books"
 	quest.318884E97D5A4EF8.quest_desc: ["Hens don't like snow any more than you do. Give them a &bChicken Coop&r."]
 	quest.318884E97D5A4EF8.title: "A Roof for the Hens"
 	quest.332D94C6C39DF318.quest_desc: ["Wind costs nothing. Build a windmill on a bearing. Here its output follows the weather, so it works hardest when you'd rather be indoors."]
@@ -291,7 +269,7 @@
 	quest.3443D7AA6A1DEB6D.title: "Enough for Everybody"
 	quest.34AF86F96E2A0083.quest_desc: ["The captain's harpoon is a trident with &bLoyalty&r: thrown, it comes back to your hand, so it won't be lost over the side of a moving ship."]
 	quest.34AF86F96E2A0083.title: "The Walk South"
-	quest.34BEE3CFFE80A89E.quest_desc: ["Hold right-click on a &bSteering Wheel&r and move the mouse to turn it. It outputs rotation, so connect it to whatever turns the ship, like a rudder made of &bSymmetric Sails&r (they act as steering surfaces)."]
+	quest.34BEE3CFFE80A89E.quest_desc: ["A ship that only goes straight ahead finds every rock.", "", "A &bSteering Wheel&r is a large cogwheel, an andesite casing and a shaft. Hold right-click on it and move the mouse to turn it.", "", "It turns a shaft, and the shaft has to turn something in the water. The simplest rudder is one or two &bSymmetric Sails&r standing upright behind the stern, on a bearing that the wheel turns. Ponder the Steering Wheel: hold &bW&r while you point at it.", "", "She turns the wrong way? Put a gearbox or one more cogwheel between the two."]
 	quest.34BEE3CFFE80A89E.title: "At the Helm"
 	quest.359ECA27ABF35080.quest_desc: ["There is an old lighthouse on this coast that nobody lives in.", "", "Its sketch turns up on your rod in shallow seas and along coasts. Right-click the sketch and it becomes a map. Make a berth for the ship and a sheltered room ashore.", "", "Click the checkmark when your crew has a place to come home to."]
 	quest.359ECA27ABF35080.title: "A Harbour of Your Own"
@@ -382,8 +360,10 @@
 	quest.445C0F0CB0D75D74.title: "Copper, Iron, Gold"
 	quest.447A7C5C6C7438DA.quest_desc: ["Wear or carry your Pressure Goggles, then sneak and use the Long Winter Barometer to start surveying.", "Sail along an open ocean coast. Your survey looks for a flooded cave with an open basin beside it. Once it finds one, you get a chart with the position and depth. Sneak-use the barometer again for a replacement chart.", "", "Dive at the chart mark in your assembled submarine. Stay in the open basin where you can rise straight back to the surface.", "Hold near the charted depth and look for the glow in the cave mouth. The basin is the viewing area. There is no need to take the hull under the rock.", "", "Surface and cast a Hands-On Fishing rod into the glowing patch from your deck or a small boat. Bring back a Lantern Minnow.", "Ordinary glow fish bite here even on a clear day. Enchanted fish still need a glow tide. Keep the chart and come back whenever you like."]
 	quest.447A7C5C6C7438DA.title: "Lantern Reef"
-	quest.44C0DD1DCED2002D.quest_desc: ["A rest by the fire warms you through, not only your face.", "", "Sit on a chair, bench or stool (anything you ride that is not an animal or a boat) within 4 blocks of a lit fire and stay seated for 30 seconds.", "", "You get Warmed Through: the cold bites about 8 degrees F less for 4 minutes, and staying seated keeps it topped up.", "", "Click the checkmark when you have done it."]
+	quest.44C0DD1DCED2002D.quest_desc: ["A rest by the fire warms you through, not only your face.", "", "Sit on a chair, bench or stool (anything you ride that is not an animal or a boat) within 4 blocks of a lit fire and stay seated for 30 seconds.", "", "You are &bWarmed Through&r for 4 minutes: the cold bites about 8 degrees F less, and your body cools down much more slowly. Do it before you go out, not after.", "", "Company, a hot meal together and a good room make it last longer, up to 12 minutes. Staying seated keeps it topped up."]
 	quest.44C0DD1DCED2002D.title: "Warmed Through"
+	quest.44D35C83EEBFC383.quest_desc: ["The better a room is, the longer its warmth stays with you. Ten things count, each of them once, and all in the same warm room as your fire. It works on a ship too.", "", "This one is a &bbed&r. Then sit down by the fire: ten small pictures show what the room has and what is missing.", "", "Three things add a minute to Warmed Through, five add two, seven add three and nine add four."]
+	quest.44D35C83EEBFC383.title: "A Bed"
 	quest.45B75236919E3D90.quest_desc: ["A campfire wants looking after. Make a &bFire Poker&r and keep it beside the hearth."]
 	quest.45B75236919E3D90.title: "Stir the Embers"
 	quest.45BD807F092F346C.quest_desc: ["Make a Hay Nest for the henhouse. Put it where the chickens can reach it and check for eggs before breakfast."]
@@ -391,7 +371,7 @@
 	quest.45BD807F092F346C.title: "Fresh Eggs"
 	quest.46A8B9205603A745.quest_desc: ["Keep the shell near you at night once your ship has a name, and pick up when it calls.", "", "&6Captain Varga, in the margin: &r&7&o\"On my ship nobody tells a stranger where the bunks are.\"&r"]
 	quest.46A8B9205603A745.title: "Up Late"
-	quest.46CA419AF7C950B0.quest_desc: ["The next part of the story isn't ready yet. It comes with an update, and this world keeps going.", "", "Everything under Skills and Side Stories stays open. Build, fish and explore as long as you like: nothing out there runs away."]
+	quest.46CA419AF7C950B0.quest_desc: ["The next part of the story isn't ready yet. It comes with an update, and this world keeps going.", "", "&bWhile you wait:&r the quests around this one lead further out and further down: the Nether, the caves, the water under the ice. The side quests of the chapters before stay open too.", "", "Build, fish and explore as long as you like: nothing out there runs away."]
 	quest.46CA419AF7C950B0.title: "The Story Pauses Here"
 	quest.47A04EA4953826B2.quest_desc: ["A &bStorm Detector&r gives a redstone signal from the weather: 15 in a blizzard, 10 when a blizzard is less than three minutes away, 5 while it snows, 0 when it's clear.", "", "Put one on deck and wire it to a bell or a lamp, so the crew below knows when to come inside. With a comparator or Create's redstone links you can also start machines with it.", "", "&6Captain Varga, in the margin: &r&7&o\"Hale's design too. He wrote down every storm for thirty years, and the Company never paid him for it.\"&r"]
 	quest.47A04EA4953826B2.quest_subtitle: "Long Winter"
@@ -414,22 +394,23 @@
 	quest.4B473613D67FB615.title: "Night Watch"
 	quest.4B9D8C9D5CF90F81.quest_desc: ["Some fish are longer than your boat, and weak tackle won't hold them. The weakest part of the rod decides.", "", "Now and then a &bgiant&r bites, once your angler level in the journal says so. The longest ones stay only on a Diamond or Neptunium Rod Blank with a strong line.", "", "Click the checkmark when you have landed one."]
 	quest.4B9D8C9D5CF90F81.title: "Too Big for One"
-	quest.4BA3FE98D94E8869.quest_desc: ["A small room is quick to warm, a hall takes more than one fire, and an open door lets it all out again.", "", "&bGives heat:&r campfires (best on Firewood), furnaces, smokers, blast furnaces, stoves, blaze burners, boilers and the Hearth. Lava, magma and open fire only warm you up close.", "&bMakes smoke:&r all of these that burn something. A campfire or a smoker makes the most, a blaze burner hardly any. Lava and magma make none.", "&bTakes heat:&r ice of any kind nearby, and an Icebox.", "", "&bHolds it in:&r logs, wool, snow blocks, dirt, hay, moss and dried kelp blocks. Planks are normal, stone is poor, glass, metal and ice are the worst. A wall two blocks thick loses less.", "", "Sneak + right-click with a &bThermometer&r to see what is warming or cooling you right now."]
+	quest.4BA3FE98D94E8869.quest_desc: ["A small room is quick to warm. A hall takes more than one fire, and an open door lets it all out again.", "", "Warm a &bsecond room&r, bigger than the first: a hall, a workshop, or a cabin on your ship. What walls are good for is in Four Walls.", "", "&bGives heat:&r campfires (best on Firewood), furnaces, smokers, blast furnaces, stoves, blaze burners, boilers and the Hearth. Lava, magma and open fire only warm you up close.", "&bMakes smoke:&r all of these that burn something. A campfire or a smoker makes the most, a blaze burner hardly any. Lava and magma make none.", "", "Sneak + right-click with a &bThermometer&r to see what is warming or cooling you right now.", "", "Click the checkmark when the bigger room stays warm."]
 	quest.4BA3FE98D94E8869.title: "Walls Matter"
 	quest.4C12250C51FA15D7.quest_desc: ["Build a small airlock with inner and outer doors. Connect one Decompression Chamber to the airlock and another to the sea using pipes and a Mechanical Pump.", "Flood the airlock before opening the outer door underwater; close it and pump the water back out before opening the inner door. Watch the chamber's Ponder."]
 	quest.4C12250C51FA15D7.title: "The Way Back In"
 	quest.4C39B43278FE9023.quest_desc: ["The rolls that help you dive need rice, and rice grows with its feet wet. Plant it in shallow water, somewhere warm enough for crops."]
 	quest.4C39B43278FE9023.title: "Rice Under Water"
-	quest.4C945D4938870FF4.quest_desc: ["Cold empties your stomach, so eat before you go out.", "", "Right-click a lit campfire with your fish and wait until it pops off, then eat it. A cooked fish warms you a little. A stew, a soup or a hot drink warms you much more, and for longer."]
+	quest.4C945D4938870FF4.quest_desc: ["The cold eats first. Never go out on an empty stomach.", "", "Right-click a lit campfire with your fish, wait until it pops off, and eat it. A cooked fish warms you a little. A stew, a soup or a hot drink warms you much more, and for longer."]
 	quest.4C945D4938870FF4.title: "Hot Meal"
 	quest.4C9F0CC2A0A50DDD.quest_desc: ["The Fulmar's crew never saw their wages. One of them was Old Mo's grandfather.", "", "Take the &bFulmar's Pay Chest&r to &bOld Mo&r on the Company Pier. Hold it in your hand and right-click him."]
 	quest.4C9F0CC2A0A50DDD.title: "Back Pay"
 	quest.4CAA4A5CF05DCB50.quest_desc: ["A fuel merchant on a shore of the Nether's lava sea needs a herd of striders brought across.", "", "Go to the Nether's lava sea and look for him on the shore. He lends you a strider to ride; three more follow exactly where you go. Watch for vents and fireballs, and fetch any strider that gets thrown aside. Every strider that lands earns sulfur.", "", "&7Chance-based: it turns up while you are doing what the text says, so just carry on with your day. A one-time job.&r"]
 	quest.4CAA4A5CF05DCB50.title: "Strider Drover"
+	quest.4CBE91F8ED18C8F5.quest_desc: ["A fire is not enough to read by. Put a &blamp, a lantern or a lit candle&r in your warm room.", "", "Then sit down by the fire in there."]
+	quest.4CBE91F8ED18C8F5.title: "Light"
 	quest.4CEA15226688614B.quest_desc: ["Pieces of the Kittiwake are drifting along the coast as &bFloating Debris&r. Look at some through a &bSpyglass&r (copper + amethyst from geodes).", "", "Fish the debris out with a &bFishing Net&r. Sometimes you pull up a &bSoaked Bag&r. Open it and see what the sea kept.", "", "&6Captain Varga, in the margin: &r&7&o\"Half my cargo is out there. Keep what you find. Call it back pay.\"&r"]
 	quest.4CEA15226688614B.title: "Salvage Net"
-	quest.4D53C492AB0CE88B.quest_desc: ["A &bFish Trap&r catches fish on its own. Bamboo is rare in this cold, so in this pack you can also make it from &bsticks&r and string.", "", "Put it in water and bait it with &bMelon Seeds&r. Food comes in while you build."]
-	quest.4D53C492AB0CE88B.quest_subtitle: "Lili's Lucky Lures"
+	quest.4D53C492AB0CE88B.quest_desc: ["A &bFish Trap&r works while you sleep. Bamboo is rare in this cold, so in this pack &bsticks&r and string make one too.", "", "Put it in water and right-click it with bait: seeds, bread, sweet berries or worms. In the morning there are &bone or two small fish&r in it. Lift them out with an empty hand and bait it again.", "", "One bait lasts one night. Traps closer than five blocks to each other take each other's fish.", "", "Small fish make a poor meal, but there is nothing better on a hook."]
 	quest.4D53C492AB0CE88B.title: "Set It Overnight"
 	quest.4D94F50BA5742880.quest_desc: ["A hook, a bait, a line and a fire. The King of the Frost, and a mountain that didn't want to let you go.", "Where the lines meet, the day went out."]
 	quest.4D94F50BA5742880.title: "The Right Tackle"
@@ -446,6 +427,8 @@
 	quest.4F890400D44B42D5.title: "Take Her Up"
 	quest.4FAF554744D047E5.quest_desc: ["By day, sail out on &bopen sea&r. A shoal shows up by itself under a &bcloud of gulls&r, and the message says which way.", "• Cast &bany rod&r into the shoal while it feeds. Fish bite fast there, and each one you land counts.", "• After about half a minute it &ebolts&r. Keep your boat or ship with it.", "• When a &cshark&r comes for it, hit the shark before it gets there.", "", "Bigger crews need more fish. Bring a ship with a &bRope Winch&r.", "", "When the shoal has had enough of you, the old sunfish comes up. It doesn't want a fight.", "• It's &cshy&r: come at it fast (a boat at full speed, sprinting) and it dives and swims off.", "• While it &arests at the surface&r, drop a &bfish&r in the water beside it (Q). It takes one at a time.", "• &b5 fish&r and it comes right up to you. Then right-click it."]
 	quest.4FAF554744D047E5.title: "The Silver Run"
+	quest.4FB6218F413C4604.quest_desc: ["A fish has more to give than its fillet.", "", "Put a whole fish on a &bCutting Board&r and use a knife on it. The first cut takes the guts out, of every fish on the board at once. The second cut is the fillet. Hold right-click to go on cutting.", "", "Throw the &bguts&r into the water with Q: they work like bread or seeds, and bites come faster around them."]
+	quest.4FB6218F413C4604.title: "Gut It"
 	quest.512B77B8EAEB1532.quest_desc: ["Plain worms ask everybody. A special bait asks one kind. Look a fish up in the journal, see which bait it likes, and make a &bTargeted Bait&r. Others work on weather or on one kind of cave."]
 	quest.512B77B8EAEB1532.title: "Made for One Fish"
 	quest.5156B8E3D2F22C30.quest_desc: ["A dive lamp shows where you are. A &bGlowstick&r shows where you have been."]
@@ -458,7 +441,7 @@
 	quest.52A8FC0023B7A315.title: "Big Boat, Small Jobs"
 	quest.5319E093B1598DE3.quest_desc: ["With every game in, talk to Mo. Old Mo's Lucky Catch opens with fireworks over the pier.", "", "Liar's Dice against Mo in the hall comes with it."]
 	quest.5319E093B1598DE3.title: "Grand Opening"
-	quest.5330302BCE6599CA.quest_desc: ["Company keeps the warmth longer.", "", "Sit by the same lit fire as a crewmate for 30 seconds. Every crewmate who is sitting there adds 2 minutes to Warmed Through, up to 10 minutes in all.", "", "Click the checkmark when you have done it."]
+	quest.5330302BCE6599CA.quest_desc: ["Company keeps the warmth longer.", "", "Sit by the same lit fire as a crewmate for 30 seconds. That adds 2 minutes to Warmed Through. If you both ate a hot meal in the last two minutes, it adds 2 more."]
 	quest.5330302BCE6599CA.title: "Sit With Somebody"
 	quest.53BD7E1344D3DFB6.quest_desc: ["Bring the boats all the way to &bThe Far Grounds&r, past every marker. The last leg pays &a24 emeralds&r extra."]
 	quest.53BD7E1344D3DFB6.title: "The Far Grounds"
@@ -466,6 +449,8 @@
 	quest.54D9D2E021B82306.title: "A Return Cargo"
 	quest.54F1DA5F47608C35.quest_desc: ["The rock has water in it, and the water has fish that never see the sky.", "", "&bDripfin&r lives in the pools of dripstone caves and bites on &bDripstone Bait&r. &bAquamarine Pike&r swims in any water down in the deepslate."]
 	quest.54F1DA5F47608C35.title: "Dripstone and Deep Stone"
+	quest.559814188CB6D3D2.quest_desc: ["Somewhere to put wet things. A &bchest, barrel, cabinet or drawer&r in your warm room.", "", "Then sit down by the fire in there."]
+	quest.559814188CB6D3D2.title: "Somewhere for Everything"
 	quest.55A640407EC0041C.quest_desc: ["Something that rushes you can be stopped. Craft three &bHarpoons&r (sticks, flint, iron). Hold use to draw one back, release to throw at an approaching creature. A hit stops it briefly; pick it up again."]
 	quest.55A640407EC0041C.title: "Stand Your Ground"
 	quest.5737FF6309582FCE.quest_desc: ["Look out from the town for the &6warm haze&r with the gulls over it, and steer for it. The water carries your boat."]
@@ -501,7 +486,7 @@
 	quest.5E1D1F661CF327A5.quest_desc: ["Craft a Glow Float and fit it to your rod. Cast at dusk and see how far out you can still spot a bite."]
 	quest.5E1D1F661CF327A5.quest_subtitle: "Hands-On Fishing"
 	quest.5E1D1F661CF327A5.title: "A Pinprick of Light"
-	quest.5E909DBDE17393D0.quest_desc: ["Your fingers are numb. A fire is the line between you and the snow.", "", "Chop some wood and make a &bCrafting Table&r. One charcoal above a row of three &bFirewood&r makes a &bCampfire&r. Firewood laid out on the ground is as good.", "It is not lit yet. Hold a &bflint in each hand&r and right-click it until it catches. That takes a few strikes.", "Then feed it at once, it starts with only ten seconds of fuel. Right-click it with Firewood, or throw anything wooden in. One piece of Firewood burns for a minute and a half, a log for 20 seconds.", "", "Stay within four blocks until you are warm. White breath, shaking hands and frost at the edge of the screen all mean the same thing: go back to the fire."]
+	quest.5E909DBDE17393D0.quest_desc: ["Your fingers have stopped hurting. That is the bad sign.", "", "&61.&r Chop some wood and make a &bCrafting Table&r. Lay a piece of &bFirewood&r on the ground and right-click it with three more. That is a &bCampfire&r, and the only way to make one.", "&62.&r It is not lit yet. Hold a &bflint in each hand&r and right-click it until it catches. That takes a few strikes.", "&63.&r Feed it at once: it starts with only ten seconds of fuel. Right-click it with Firewood, or throw anything wooden in. A piece of Firewood burns for a minute and a half, a log for 20 seconds.", "", "Stay within four blocks until you are warm. White breath, shaking hands, frost at the edge of the screen: all three say go back to the fire."]
 	quest.5E909DBDE17393D0.title: "Strike a Light"
 	quest.5EAB0E49AAE1A04F.quest_desc: ["Hot springs and thermal caves never freeze, and the river fish of warmer countries live in them.", "", "Catch a &bCichlid&r. Sewn into your clothes at the Sewing Table it is a &bheat lining&r, which is what you want where it's too hot instead of too cold."]
 	quest.5EAB0E49AAE1A04F.title: "The Warm Pools"
@@ -509,7 +494,7 @@
 	quest.5EAE70D47D3172BC.title: "Three Emeralds"
 	quest.5F27619D97E8EA5C.quest_desc: ["A &bCopper Backtank&r holds pressed air for a diving helmet. Fill it by turning its shaft before you go."]
 	quest.5F27619D97E8EA5C.title: "Air on Your Back"
-	quest.5FAE372DA19BB898.quest_desc: ["The fish you chose, in your hands or in a frame.", "", "Click the checkmark once you have the picture."]
+	quest.5FAE372DA19BB898.quest_desc: ["The fish you chose, in your hands or in a frame.", "", "Look through the camera: the corner of the viewfinder says what is still missing."]
 	quest.5FAE372DA19BB898.title: "Picture: The Catch"
 	quest.60608B4D303F5B7B.quest_desc: ["There is a metal in the deep caves that iron can't scratch, and it is rarer than diamond. Bring some &bWolfram&r up.", "", "&6Captain Varga, in the margin: &r&7&o\"Heavy boots are a poor idea on deck and a very good one on the sea floor.\"&r"]
 	quest.60608B4D303F5B7B.title: "Heavy Metal"
@@ -534,9 +519,9 @@
 	quest.644319FD160CBE9D.quest_desc: ["Try the Entity Launcher from Gadgets & Gizmos. Its grappling attachment can help you move around ships and steep terrain.", "Practice somewhere safe and check JEI for its attachments."]
 	quest.644319FD160CBE9D.quest_subtitle: "Create: Gadgets & Gizmos"
 	quest.644319FD160CBE9D.title: "A Line Across the Gap"
-	quest.647C6AF98A59905B.quest_desc: ["Your ship, all of her, on the water.", "", "Click the checkmark once you have the picture."]
+	quest.647C6AF98A59905B.quest_desc: ["Your ship, all of her, on the water. Take it from the shore or from another boat, and step back until she fits.", "", "Look through the camera: the corner of the viewfinder says what is still missing."]
 	quest.647C6AF98A59905B.title: "Picture: Our Ship"
-	quest.64F9C1F7BFE22694.quest_desc: ["A lit campfire and one of you beside it. The first page of the album.", "", "Load a &bCamera&r with film and take the photograph. Develop the film and keep a print. The recipes are in JEI."]
+	quest.64F9C1F7BFE22694.quest_desc: ["A lit campfire and one of you beside it. The first page of the album.", "", "A &bcamera&r and a roll of &bfilm&r were in the wreck too: they are in the rewards of the quest before this one.", "Shift + right-click with the camera in your hand opens it, and the film goes in there. Then right-click to look through it, and right-click again to take the picture.", "The corner of the viewfinder says what is still missing. Alone? Turn the camera round for a picture of yourself, or put it on a stand.", "", "The story goes on the moment the shutter clicks. Developing the film is up to you: the recipes are in JEI, and Pictures on the Wall, right beside this quest, has a use for the prints."]
 	quest.64F9C1F7BFE22694.title: "Picture: By the Fire"
 	quest.65EEFF5D62D3BE67.quest_desc: ["Look for wild Cave Carrots on your next trip underground. Bring one home and craft a Copper Pot.", "Check the pot's uses in JEI for a meal to take back down the mine."]
 	quest.65EEFF5D62D3BE67.quest_subtitle: "Miner's Delight"
@@ -552,14 +537,18 @@
 	quest.66F0E2A8A828233E.title: "Held Again"
 	quest.67368397AF5CBFF4.quest_desc: ["The &bTide Candle&r burns a steady gold. The &bMoon Perch&r only comes up in shallower water (not the deep ocean).", "", "Land both on glowing nights."]
 	quest.67368397AF5CBFF4.title: "Warm Lights and Shy Ones"
-	quest.6855B0C2B386AA6C.quest_desc: ["The storm put the &bKittiwake&r on the rocks. Captain Varga is gone. You woke on the bank, and the wreck is still above the water.", "", "Take what you can use: the barrel on her deck, and everything in the cabin. There is a big white &bshell&r in there. Bring it, and read the log.", "", "Collect the rewards of this quest too. They are what you saved, and your first fire needs them."]
+	quest.6855B0C2B386AA6C.quest_desc: ["The &bKittiwake&r is on the rocks, and Captain Varga is not aboard. You are on the shore. She is still above the water, for now.", "", "Strip her before the cold does: the barrel on her deck, and everything in the cabin. Take the big white &bshell&r, and read the captain's log.", "", "Collect the rewards of this quest too. They are what you dragged ashore, and your first fire needs them."]
 	quest.6855B0C2B386AA6C.title: "Run Aground"
 	quest.686E4CE826DDE8A0.quest_desc: ["The river gave you dinner, but larger fish will break weak tackle. Make an &bIron Hook&r (four iron nuggets in a hook shape) and a &bCork Float&r (a log and string); fit them with Shift + right-click. A hook lets you use bait from your off hand.", "", "Toss bread or wheat seeds into the fishing spot: for three minutes the crew within six blocks gets faster bites. Cast beyond a visible school rather than scattering it.", "", "More than one part of your rod has to hold the fish: blank, line and reel. Make an &bIron Reel&r; if the line still snaps, upgrade the weakest part next.", "", "A &bspoon&r imitates prey, so it only attracts predators such as pike. Cast without bait and &bkeep reeling&r to draw a strike. Try a snowy lake or the open sea if your river is quiet."]
 	quest.686E4CE826DDE8A0.title: "Better Tackle"
 	quest.6875A8FC72807BCD.quest_desc: ["&7&oCrew Manual: Section 6. Trust the gauge, not your hands.&r", "Make a &bThermometer&r (gold + redstone) and carry it to see the temperature. Sneak-right-click it for a breakdown of the cold or warmth around you.", "", "The gauge above your hotbar is your body. Blue means find heat; red means move away from it. High ground is colder, but deep caves can overheat you even if you were freezing at the entrance."]
 	quest.6875A8FC72807BCD.title: "Read the Cold"
-	quest.68B35B4B4C279CDA.quest_desc: ["A sail, a propeller or an engine: there is no right one.", "", "&bSail:&r needs no fuel, only wind and a rudder.", "&bPropeller:&r an &bAndesite Propeller&r pushes the ship when it spins. Mount it at the stern and turn it with a &bHand Crank&r for now. Hit it with a wrench to reverse thrust.", "&bEngine:&r a &bPortable Engine&r burns fuel and does the turning for you. It needs an &bEngine Assembly&r: ponder \"sequenced assembly\" for how.", "", "Click the checkmark once she moves under her own power."]
+	quest.68AD8ADFD0BE557A.quest_desc: ["Hunters don't care for worms.", "", "Hold a &bsmall fish&r in your off hand and cast: minnows, herring and most of what comes out of a fish trap. It goes on the hook like any bait.", "Only hunters come for it, and they are heavier than the ones that hit a spoon. Bring a rod that can hold them.", "", "Land one that way. The journal says for every fish whether it hunts."]
+	quest.68AD8ADFD0BE557A.title: "Small Fish, Big Fish"
+	quest.68B35B4B4C279CDA.quest_desc: ["A sail, a propeller or an engine: there is no right one. Take her apart, build it in, glue it, and put her together again.", "", "&bPropeller:&r the quickest way. An &bAndesite Propeller&r (a Create propeller, a wooden slab and a shaft) goes at the stern, under water, with a shaft to a &bHand Crank&r on deck. Hold right-click on the crank. If she goes backwards, hit the propeller with a wrench.", "&bSail:&r needs no fuel, only wind and a rudder.", "&bEngine:&r a &bPortable Engine&r burns fuel and does the turning for you. It needs an &bEngine Assembly&r: ponder \"sequenced assembly\" for how. It can wait.", "", "Go forty blocks with somebody aboard."]
 	quest.68B35B4B4C279CDA.title: "Make Her Move"
+	quest.695EBB8DF004468B.quest_desc: ["You can see from outside which house is warm.", "", "Deep snow on the roof of a warm room thins out until one layer is left. Keep the fire going after a heavy snowfall and look up."]
+	quest.695EBB8DF004468B.title: "Warm Roof"
 	quest.69622B7CA247F780.quest_desc: ["A deck moves. Put a handle where people climb and where they stand in bad weather, and hold on to it."]
 	quest.69622B7CA247F780.title: "Something to Hold"
 	quest.69627CB6EBA0C199.quest_desc: ["Fit four Submarine Propellers in a two-by-two square, facing the same way, and connect your propulsion and steering. The four pieces merge into a larger propeller.", "Keep your first trial in open water where the boat can surface."]
@@ -576,16 +565,20 @@
 	quest.6BF008B630ED3D4D.title: "Let It Dry"
 	quest.6CE7EB2C9DBE297C.quest_desc: ["You learned what bites here, and why.", "Holm cut a crate loose for you. It came in against the wind."]
 	quest.6CE7EB2C9DBE297C.title: "Learn the Water"
-	quest.6D1BB1014AAB1B37.quest_desc: ["The big white &bshell&r in the Kittiwake's cabin. Every Company ship carries one. What is said into one is heard in the others.", "", "Take it with you and sit by a &blit fire at night&r, with the shell set down close by or in your pack. When it calls, &bright-click&r it, or press the &bswap-hands key&r if it is in your pack. It keeps calling until someone picks up.", "When it asks something, everybody picks an answer and most votes win. Saying nothing is an answer too. Right-click a quiet shell to read what was said.", "", "&6Captain Varga, in the margin: &r&7&o\"If you can hear them, they can hear you.\"&r"]
+	quest.6D1BB1014AAB1B37.quest_desc: ["Every Company ship carries a &bshell&r like the one from the Kittiwake's cabin. Speak into one, and the others hear it. Nobody ever said how.", "", "Sit by a &blit fire at night&r, with the shell set down close by or in your pack. When it calls, &bright-click&r it, or press the &bswap-hands key&r if it is in your pack. It keeps calling until someone picks up.", "When it asks something, everybody picks an answer and most votes win. Saying nothing is an answer too. Right-click a quiet shell to read what was said.", "", "&6Captain Varga, in the margin: &r&7&o\"If you can hear them, they can hear you.\"&r"]
 	quest.6D1BB1014AAB1B37.title: "Any Ship"
 	quest.6DAA1CAF6884CCD0.quest_desc: ["A &bBoat Engine&r is the quick way to motor a small boat. Mount it at the stern, give it fuel and right-click it to take the tiller. One person at a time; sneak to let go."]
 	quest.6DAA1CAF6884CCD0.title: "A Hand on the Tiller"
 	quest.6EE577A202B3D155.quest_desc: ["Make a pair of &bCitrine Spectacles&r from what you found below. They help in dark places.", "", "&7Night vision food does the same job for a short while.&r"]
 	quest.6EE577A202B3D155.title: "Yellow Glasses"
+	quest.6EE9C06C3C0B2EE0.quest_desc: ["Bare boards are cold. Put a &bcarpet&r or a rug in your warm room.", "", "Then sit down by the fire in there."]
+	quest.6EE9C06C3C0B2EE0.title: "Something on the Floor"
 	quest.6F09913AD813FF03.quest_desc: ["In a frozen sea, huge spikes of ice stand out of the water in a ring, and a ship is frozen in the middle. Steer slowly between them. They will tear your hull open.", "", "Bring a shield: frozen archers (strays) walk her deck. The captain's cabin holds the &bFulmar's log&r, the chart piece and the crew's &bpay chest&r. Ship parts and supplies are in the hold."]
 	quest.6F09913AD813FF03.title: "The Shatter Field"
 	quest.6F7AAD9752E2A7ED.quest_desc: ["Varga was alive. Together you fished for the thing that fishes for ships.", "The voices it had kept went home, and the sun came back."]
 	quest.6F7AAD9752E2A7ED.title: "Fish for It"
+	quest.6F9059D9AFF4A995.quest_desc: ["A room you can breathe in. Keep the &bsmoke&r out of your warm room with an open shaft above the fire, or a Smokestack.", "", "Then sit down by the fire in there."]
+	quest.6F9059D9AFF4A995.title: "Clean Warm Air"
 	quest.6FE0868A029103C5.quest_desc: ["The burning light, and one of you.", "", "Click the checkmark once you have the picture."]
 	quest.6FE0868A029103C5.title: "Picture: Lit Again"
 	quest.7037808F7D771B2F.quest_desc: ["Cut a Starcatcher fish on a &bCutting Board&r with a knife. You get a fillet of the same rarity as the fish.", "", "Cook fillets in the Cooking Pot. Better fish make better dishes, and in this pack every dish from an uncommon fish or better gives an effect. Hold a dish to see it.", "&7Nigiri: luck. Hosomaki: night vision. Temaki: diving. Uramaki: mining speed. Fish and chips: warmth. Fish salad: speed and healing. Omelette: toughness.&r", "", "Common fish taste of nothing. Sell them instead."]
@@ -598,7 +591,7 @@
 	quest.70CD1C577E46B84E.quest_desc: ["&bCrop Climates&r makes crops care about temperature and humidity. In this cold, most of them barely grow outside.", "", "Use a &bSoil Tester&r on a crop to see how it's doing. Then build a glass room and hang a &bHygrometer&r inside to make it a greenhouse. A greenhouse on deck means vegetables at sea.", "", "RightClickHarvest tip: Right-click a ripe crop to harvest and replant it in one go."]
 	quest.70CD1C577E46B84E.quest_subtitle: "Crop Climates"
 	quest.70CD1C577E46B84E.title: "Greenhouse"
-	quest.70D877A11D9ADCDF.quest_desc: ["Every place Varga marked holds a piece of his chart: the Petrel, the Dark Light, the Steam Vent and the Shatter Field.", "", "&bStill missing one?&r The fourth piece lies in the &bShatter Field&r. Fish in cold or frozen seas until its sketch bites, and right-click the sketch to get a map. The piece is in the captain's cabin of the ship frozen in the middle. More in \"The Shatter Field\", under M. The Company.", "The Dark Light's piece is at the lighthouse. Its sketch turns up in shallow seas and along coasts.", "", "Lay the four pieces side by side and craft the &bStar Chart&r. Right-click it at &bnight&r under a &bclear sky&r: it tells you which way to sail and how far. Follow it north until it says the lines meet."]
+	quest.70D877A11D9ADCDF.quest_desc: ["Every place Varga marked holds a piece of his chart: the Petrel, the Dark Light, the Steam Vent and the Shatter Field.", "", "&bStill missing one?&r The fourth piece lies in the &bShatter Field&r. Fish in cold or frozen seas until its sketch bites, and right-click the sketch to get a map. The piece is in the captain's cabin of the ship frozen in the middle. More in \"The Shatter Field\", beside A Bait.", "The Dark Light's piece is at the lighthouse. Its sketch turns up in shallow seas and along coasts.", "", "Lay the four pieces side by side and craft the &bStar Chart&r. Right-click it at &bnight&r under a &bclear sky&r: it tells you which way to sail and how far. Follow it north until it says the lines meet."]
 	quest.70D877A11D9ADCDF.title: "Where the Lines Meet"
 	quest.7110A6E12FCB6ED8.quest_desc: ["Make a pair of Bell Buoys. Mark the sides of a safe passage through the shallows so you can find it again in fog."]
 	quest.7110A6E12FCB6ED8.quest_subtitle: "Hybrid Aquatic"
@@ -613,13 +606,17 @@
 	quest.72427C18438BFA2F.title: "A Light at the Bow"
 	quest.725401CD5E75A128.quest_desc: ["Mo will want to see the day you found him. Everyone on deck, above the place where the Petrel lies. Take it &bbefore&r anybody dives.", "", "Click the checkmark once you have the picture."]
 	quest.725401CD5E75A128.title: "A Picture for Mo"
+	quest.72FD90A40437CEE7.quest_desc: ["Dried fish fills you up, is eaten in a moment and takes less work than a stew on the road.", "", "Hang a raw fish on a &bHanging Frame&r. In a warm room it is dry after about a night, in a cold shed it takes four times as long.", "", "You don't have to wait beside it. The frame goes on while you are away, at full speed for as long as the fuel in the fire would last. So fill the fire before you leave.", "", "A fish you take down early keeps how far it got."]
+	quest.72FD90A40437CEE7.title: "Hang It Up"
 	quest.747A4EA746000BF6.quest_desc: ["A &bBackpack Dock&r gives the pack a place at home, and others a place to put things into it."]
 	quest.747A4EA746000BF6.title: "Put It Down"
 	quest.75052F2851C2B78E.quest_desc: ["Craft the Create Simulated &bRope Winch&r, mount it on deck and give it at least 64 rpm.", "", "Hold use (right-click) on the winch with an empty hand for &b30 seconds&r of hauling. Release when the line strains or the shout says &cLET IT RUN&r; wait, then hold again when it says &6HAUL&r."]
 	quest.75052F2851C2B78E.title: "A Line"
-	quest.753838124176071A.quest_desc: ["Build a separate sealed hull for your crew. Keep the sailing ship as your surface home.", "Make Pressure Goggles and inspect the hull before diving. The weakest exposed block limits the depth it can bear. Watch the Deep Seas Ponders and check this off when the hull is ready."]
+	quest.753838124176071A.quest_desc: ["Build a separate sealed hull for your crew. Keep the sailing ship as your surface home.", "Start with &bIron Pressurized Glass&r for the windows, and look the hull over with your Pressure Goggles before diving. The weakest exposed block limits the depth it can bear. Watch the Deep Seas Ponders and check this off when the hull is ready."]
 	quest.753838124176071A.title: "A Boat That Can Dive"
-	quest.7558C54422430588.quest_desc: ["Without bait you wait three times as long.", "", "Fit a &bhook&r to your rod (Shift + right-click). Then hold bait in your &boff hand&r and cast: one piece goes on the hook by itself. Worms are good. Bread, sweet berries, spider eyes and rotten flesh work too.", "Land a fish that way. Try for the one you chose, but any fish counts.", "", "&6Captain Varga, in the margin: &r&7&o\"Chum first, then the hook.\"&r", "Throw bread or seeds into the water with Q. For three minutes everybody's bites come faster within six blocks of it."]
+	quest.7545E495B0670DE2.quest_desc: ["Put a &btable&r in your warm room. Any table counts, the one you craft on as well.", "", "Then sit down by the fire in there."]
+	quest.7545E495B0670DE2.title: "A Table"
+	quest.7558C54422430588.quest_desc: ["A bare hook waits three times as long.", "", "Fit a &bhook&r to your rod (Shift + right-click). Then hold bait in your &boff hand&r and cast: one piece goes on the hook by itself. Worms are good. Bread, sweet berries, spider eyes and rotten flesh work too.", "Land a fish that way. Try for the one you chose, but any fish counts.", "", "&6Captain Varga, in the margin: &r&7&o\"Chum first, then the hook.\"&r", "Throw bread or seeds into the water with Q. For three minutes everybody's bites come faster within six blocks of it."]
 	quest.7558C54422430588.title: "The Right Bait"
 	quest.75D90F394F67EF1A.quest_desc: ["Lush caves are warm and green, deep under the frozen ground. Make &bLush Bait&r (moss + bone meal) and catch a &bLush Pike&r in a lush cave pool."]
 	quest.75D90F394F67EF1A.title: "Under the Green Roof"
@@ -647,13 +644,13 @@
 	quest.796B82A824925E67.title: "Picture: The Glow"
 	quest.79A7752A9239F50D.quest_desc: ["Sail until the sea goes white. Fish between the ice floes in a frozen ocean and catch a &bGlimmergill&r.", "", "&6Captain Varga, in the margin: &r&7&o\"Go in with every lamp you have. Lamps are for you, not for whoever is asking.\"&r"]
 	quest.79A7752A9239F50D.title: "The Frozen Sea"
-	quest.7B83F89EE6FACD65.quest_desc: ["Put a &bNameplate&r on your ship and give her a name.", "", "&6Captain Varga, in the margin: &r&7&o\"Take my hat. Holm gave it to me with my first ship. A captain needs a hat.\"&r"]
+	quest.7B83F89EE6FACD65.quest_desc: ["Put a &bNameplate&r on your ship and give her a name. It takes paper, a stick and Andesite Alloy.", "", "&6Captain Varga, in the margin: &r&7&o\"If you're reading this, the Kittiwake is gone. Whatever you build next is yours, so name her yourselves. And take my hat. A captain needs a hat.\"&r", "", "From now on this ship is your home. Fish from her deck, cook in her galley, sleep in her cabin. When she has a name, take the &bshell&r aboard and wait for it to ring."]
 	quest.7B83F89EE6FACD65.title: "Name Her"
 	quest.7BB201A7DC638254.quest_desc: ["Keep your best catches alive on board."]
 	quest.7BB201A7DC638254.title: "Ship's Aquarium"
 	quest.7BC3184893B5C36C.quest_desc: ["Eat together, and make it something hot. Then decide who does what. With two of you, the helm throws the harpoons.", "", "&6Winch:&r haul, and let it run when Varga shouts.", "&6Helm:&r keep the brazier beside it and the ship upright.", "&6Harpoons:&r stop it when it rushes or thrashes.", "&6Varga&r comes aboard too. Sneak and right-click the top of a deck block with an empty hand to give him a place away from the edge.", "", "If he goes in the water, you start again."]
 	quest.7BC3184893B5C36C.title: "The Last Supper"
-	quest.7BC32D6438F6EAF9.quest_desc: ["The bread won't last. The water has more.", "", "Three &bsticks&r laid diagonally make a &bRod Blank&r. Two planks, a stick and a string make a &bWooden Reel&r, a log and a string make &bCork Floats&r, and a string is your line. Hold the blank and Shift + right-click to fit them.", "Hold right-click and let go to cast. Aim far out, over &bdeep water&r. Near the bank you wait much longer.", "When the float goes under, right-click. Hold right-click to reel, let go when the line turns &cred&r, and reel again before it goes slack. If the fish runs sideways, sweep your mouse the other way.", "", "Any fish counts. Rivers and the sea both have some, by day and by night."]
+	quest.7BC32D6438F6EAF9.quest_desc: ["The bread won't last. The water will.", "", "&bThe rod:&r three &bsticks&r laid diagonally make a &bRod Blank&r. Two planks, a stick and a string make a &bWooden Reel&r, a log and a string make &bCork Floats&r, and a string is your line. Hold the blank and Shift + right-click to fit them. Don't leave out the &bfloat&r: without one the hook only sinks, and nothing ever bites.", "&bThe cast:&r hold right-click and let go. Aim far out, over &bdeep water&r. Near the bank you wait much longer.", "&bThe fight:&r when the float goes under, right-click. Hold right-click to reel, let go when the line turns &cred&r, and reel again before it goes slack. If the fish runs sideways, sweep your mouse the other way.", "", "&6Captain Varga, in the margin: &r&7&o\"Haul when it tires. When it runs, let it run.\"&r", "", "Any fish counts. River or sea, day or night, something is down there."]
 	quest.7BC32D6438F6EAF9.title: "Fish or Starve"
 	quest.7C2C6D560EBE12D2.quest_desc: ["Put a Wind Vane and an Anemometer somewhere exposed on deck or near the pier. The vane shows the direction of the wind, and the anemometer its speed.", "Check them before setting sail or when a storm rolls in."]
 	quest.7C2C6D560EBE12D2.quest_subtitle: "Living Wind"
@@ -665,7 +662,7 @@
 	quest.7C8B18E237DC7263.title: "Out of the Wind"
 	quest.7CAA6D172FDD8906.quest_desc: ["Mix copper and zinc in a Mechanical Mixer over a heated Blaze Burner to make &bBrass&r."]
 	quest.7CAA6D172FDD8906.title: "Brass"
-	quest.7CF37DA0D3353C19.quest_desc: ["Land enchanted fish from three different families on glow nights, or bring Mo three families to inspect. Your crew’s discoveries count.", "", "At the table, two of the same fish make one of the next size up, or neither."]
+	quest.7CF37DA0D3353C19.quest_desc: ["Land enchanted fish from three different families on glow nights, or bring Mo three families to inspect. Your crew’s discoveries count.", "", "Fresh fish only, not dried. At the table, two of the same fish make one of the next size up, or neither."]
 	quest.7CF37DA0D3353C19.title: "Double or Nothing"
 	quest.7D5106E8E49553CF.quest_desc: ["Some dishes are a diving kit you can eat.", "", "In a Farmer's Delight cooking pot, cook a Temaki from an uncommon fillet, 2 kelp and 2 rice: it gives Water Breathing for 45 seconds. A Hosomaki from an uncommon fillet, 1 kelp and 2 rice gives Night Vision for 60 seconds.", "", "Better fish make longer effects. Eat the Temaki before you go under and the Hosomaki before you go dark."]
 	quest.7D5106E8E49553CF.title: "Before You Dive"
@@ -673,25 +670,33 @@
 	quest.7ED734CE2C84038A.title: "A Hook"
 	quest.7F6C5C8D9226FE64.quest_desc: ["Sail into the storm and find the way into the ice. It is on the &bsouth&r side, at the water."]
 	quest.7F6C5C8D9226FE64.title: "The Last of the Winter"
+	task.01BCF0B7836E7ADF.title: "Hang It Up"
 	task.026377D7D4F0C8DF.title: "One Storm Left"
 	task.035E470FBA00333C.title: "Running Lights"
+	task.04986C2084B9C600.title: "Light"
 	task.05F0B21799519939.title: "Mo's Bluff"
 	task.07EB1BF2AD3CBBA1.title: "Fish or Starve"
 	task.0A63CCC782BC45EC.title: "An Enchanted Catch"
 	task.0A9EDF2AEB104952.title: "The Second Verse"
+	task.0AC09B29F03B3BDB.title: "Clean Warm Air"
 	task.0D709E0C366FDE2F.title: "Ternholm"
 	task.10797D0C25A49BA4.title: "The Last of the Winter"
 	task.1118F092B40A2294.title: "Chop Wood"
+	task.1308B8BCA00232B7.title: "Know Him by the Pull"
 	task.17077D6737D88635.title: "The Last Page"
 	task.1760430D70FF456A.title: "Something Warm in Him"
 	task.189CE1D08BA13ADD.title: "The Silver Run"
 	task.1A9D4360180E7547.title: "Read the Water"
+	task.1BAD7DC5C3888F39.title: "Warm Roof"
 	task.1D63EF59CD9AD2BF.title: "Voyages North"
 	task.1EE5968D74521C22.title: "Any Ship"
 	task.23214C5A5F134E13.title: "Running Lights"
+	task.23D889CBCC8430CC.title: "Something on the Stove"
+	task.23D8EDE11F0B9419.title: "Picture: At the Pier"
 	task.2440D853C5E2F768.title: "Anybody Awake"
 	task.24F701E7A6B5C241.title: "Hale's Watch"
 	task.26D53213C6837025.title: "Where Did You Go"
+	task.26DAC07B78B48ECB.title: "Set It Overnight"
 	task.27173CF2ECB0F841.title: "It's Listening"
 	task.27732F3D407ED94D.title: "Lost Overboard"
 	task.27BC05D11D79D050.title: "Glow Pike"
@@ -704,10 +709,13 @@
 	task.303C4F7C395B32C4.title: "The Far Grounds"
 	task.315F0855DA8B8998.title: "Ballast"
 	task.3174A064CD0C8A88.title: "Four Fires"
+	task.328C651679E22EF7.title: "Books"
 	task.340B4AD314D79AE7.title: "I Can See You"
 	task.341546CAED223071.title: "I Can See You"
 	task.347742CBD27CFC45.title: "He Owes Me for Rope"
+	task.34DC253251C105C8.title: "Picture: Our Ship"
 	task.35B0AEF605BAFBE0.title: "The Floe"
+	task.3633A042F3BDA9C7.title: "Somewhere for Everything"
 	task.371F1D1F0C89756D.title: "The Walk South"
 	task.374293FFFF391449.title: "A Glowing Night"
 	task.389488DBF8240D48.title: "Sea Trial"
@@ -715,16 +723,21 @@
 	task.38E7C02E82FC206E.title: "Four Walls"
 	task.393331074B1FA545.title: "Back at the Pier"
 	task.3C3ADEAD63EC41C1.title: "The Right Bait"
+	task.3CD4457B7DAD841C.title: "Picture: The Catch"
+	task.3D3FE9D6BC4029C8.title: "Dry It for Strength"
 	task.3E073F7E84B15C09.title: "Something Afloat"
 	task.3E17C2199512E8D2.title: "One of Them Is Lying"
 	task.3F32DD1715FCDA9D.title: "Strider Drover"
 	task.3FA49C4A025DD37A.title: "The Silver Run"
+	task.40C4419BC536EF77.title: "Read the Sky"
 	task.4284AB5A86FF3F1E.title: "Glass Bream"
 	task.432CAAAFF496827C.title: "Glimmer Herring"
 	task.436AEED78061E543.title: "Varga's Pages"
 	task.436EF55A94B3D42D.title: "Breathing Holes"
+	task.440DACEF8A5D4D52.title: "Read the Sky"
 	task.44CC8EC75590875C.title: "Strike a Light"
-	task.45AD44013B373002.title: "Walls Matter"
+	task.46FF0D756780D66C.title: "Stick Together"
+	task.4799814FF5671F1A.title: "Sea Trial"
 	task.47D719A505B1F347.title: "Small Boats"
 	task.48E9CDFE30723E6E.title: "The One-Armed Winch"
 	task.49CB7E858013F394.title: "Held Again"
@@ -733,13 +746,16 @@
 	task.4DE098744EB327E3.title: "Lantern Minnow"
 	task.4E7E00A90649FC45.title: "Ballast"
 	task.4F28FAB1D7858C20.title: "The Story Pauses Here"
+	task.5078D8D2607CE002.title: "Something on the Floor"
 	task.50AC02ADF10EDAEB.title: "Runners on the Ice"
 	task.5130EFA031666839.title: "A Line"
 	task.525C629FD1BC02C1.title: "A Return Cargo"
+	task.528CDC0D719AAAA2.title: "A Table"
 	task.52DDCF4F06F0FC22.title: "Strider Drover"
 	task.52DF45B6D357FE9E.title: "Runners from the Nether"
 	task.52E3B135B1CE0F0E.title: "Tide Candle"
 	task.549534336F103E6E.title: "Smoke on the Coast"
+	task.551FE762BA2E8FBF.title: "Make Her Move"
 	task.5665211F254CDC33.title: "The Record"
 	task.56B218D2E5877B96.title: "Grand Opening"
 	task.56BA2ECB4FB6F71C.title: "Stand Your Ground"
@@ -752,27 +768,35 @@
 	task.5CE9186BFD4CC87D.title: "The Drowned Harbour"
 	task.5D36FC61D34B47BF.title: "Southern Bluefin"
 	task.5E994B6627F3AE62.title: "Running Lights"
+	task.5FDAF3273954BE50.title: "Picture: By the Fire"
 	task.5FF6EB63206DD45C.title: "Below the Deck"
 	task.5FF83054EFD384E8.title: "Varga's Pages"
 	task.657D53699538479B.title: "Where the Lines Meet"
+	task.6582428FF78D2EFD.title: "Warmed Through"
 	task.65A89582BAFDE7D4.title: "Mo's Big Idea"
+	task.65FF65F0F0A2998C.title: "Sit With Somebody"
 	task.6809FB9F7CCA84AA.title: "Eye of the Storm"
 	task.690352AFCBD24440.title: "Back at the Pier"
 	task.69D315552918612C.title: "The Second Verse"
 	task.6A8CB7EC05DFE340.title: "Whiteout Rescue"
 	task.6AEFE66E90A63563.title: "Order 41"
+	task.6C5F12C70849752A.title: "A Bed"
 	task.6C9B1E7A2CAFE555.title: "The Warm Road"
 	task.6ED896095673C352.title: "Make Something of It"
 	task.705BC72FC9970D0F.title: "The Thaw"
+	task.71D0B3AD370F2F62.title: "The Smokehouse"
 	task.7260561B186A8D48.title: "Whale Song"
 	task.73C4ABD138E6CE5F.title: "Under the Ice"
 	task.7499799DB34AA614.title: "The Dark Light"
+	task.750B73E4979ED290.title: "Gut It"
 	task.7582AA6E95B60A34.title: "Fish for It"
 	task.7675BA52E5A8ADEC.title: "Up Late"
 	task.773702AF966C688A.title: "Double or Nothing"
 	task.788E82E2130E9D0E.title: "Whale Song"
 	task.78ACCF577796ABAF.title: "Moon Perch"
 	task.78ED3BF90CC0B072.title: "Lantern Reef"
+	task.78F731ED45F71F3D.title: "Small Fish, Big Fish"
+	task.7B1847F83071A3B2.title: "Supper by the Fire"
 	task.7DFED13AC3EB8576.title: "Paid in Full"
 	task.7E3587AA872A9026.title: "Lantern Reef"
 	task.7E6FFBC6A950C98E.title: "Glow Set"

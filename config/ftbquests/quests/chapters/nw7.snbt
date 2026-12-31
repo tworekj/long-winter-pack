@@ -18,16 +18,18 @@
 			corner: false
 		}
 	]
+	autofocus_id: "12CA1AB9353A8E41"
 	order_index: 6
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["71B4706AC8955E92"]
+			dependencies: ["71B4706AC8955E92" "796B82A824925E67"]
 			icon: {
 				id: "minecraft:lantern"
 			}
 			id: "12CA1AB9353A8E41"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "19E132ACE7AE635E"
@@ -56,8 +58,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -12.42d
+			y: -0.7d
 		}
 		{
 			dependencies: ["12CA1AB9353A8E41"]
@@ -65,6 +67,7 @@
 				id: "starcatcher:glimmergill"
 			}
 			id: "79A7752A9239F50D"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "56613E0E2324E18F"
@@ -83,6 +86,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "21AACCBDD782F4A1"
@@ -90,8 +94,54 @@
 					type: "item"
 				}
 			]
-			x: -5.85d
-			y: 0.9d
+			x: -7.45d
+			y: 0.7d
+		}
+		{
+			dependencies: ["79A7752A9239F50D"]
+			icon: {
+				id: "starcatcher:frostjaw_trout"
+			}
+			id: "5DBE5692A2585CF9"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "40ACFEF66771C4DD"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "53DEBD9AAD1B5979"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1C8E6808136CB00B"
+					item: { count: 1, id: "starcatcher:glimmergill" }
+					type: "item"
+				}
+				{
+					id: "11441269E7CFFF0D"
+					item: { count: 1, id: "starcatcher:frostjaw_trout" }
+					type: "item"
+				}
+				{
+					id: "754FF20D9AC92DA8"
+					item: { count: 1, id: "starcatcher:blue_herring" }
+					type: "item"
+				}
+			]
+			x: -7.45d
+			y: -4.5d
 		}
 		{
 			dependencies: ["79A7752A9239F50D"]
@@ -99,6 +149,7 @@
 				id: "longwinter:ship_lamp"
 			}
 			id: "0A36636DC892755F"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					count: 2
@@ -146,8 +197,8 @@
 					}
 				}
 			]
-			x: 0.0d
-			y: -0.9d
+			x: -2.48d
+			y: -0.7d
 		}
 		{
 			dependencies: ["0A36636DC892755F"]
@@ -155,6 +206,7 @@
 				id: "exposure:camera"
 			}
 			id: "725401CD5E75A128"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "38ACF68605F3D661"
@@ -163,21 +215,23 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "6269AED5F2DD0AD1"
 					type: "checkmark"
 				}
 			]
-			x: 1.4d
-			y: -4.8d
+			x: 2.48d
+			y: 0.7d
 		}
 		{
-			dependencies: ["0A36636DC892755F"]
+			dependencies: ["0A36636DC892755F" "725401CD5E75A128"]
 			icon: {
 				id: "longwinter:holms_hook"
 			}
 			id: "1211DBF0F4FB1A91"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "453353817F643946"
@@ -212,8 +266,8 @@
 					type: "item"
 				}
 			]
-			x: 5.85d
-			y: 0.9d
+			x: 7.45d
+			y: -0.7d
 		}
 		{
 			dependencies: ["1211DBF0F4FB1A91"]
@@ -221,6 +275,7 @@
 				id: "minecraft:writable_book"
 			}
 			id: "768DD73A92542EF9"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "6DDD859EB329340F"
@@ -239,6 +294,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/radio_awake"
@@ -250,8 +306,8 @@
 					}
 				}
 			]
-			x: 11.7d
-			y: -0.9d
+			x: 12.42d
+			y: 0.7d
 		}
 	]
 }

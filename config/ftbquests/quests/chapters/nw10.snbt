@@ -18,17 +18,18 @@
 			corner: false
 		}
 	]
+	autofocus_id: "413B64F3730F0DCB"
 	order_index: 9
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["70D877A11D9ADCDF"]
+			dependencies: ["70D877A11D9ADCDF" "3A1C362CFDD4B474"]
 			icon: {
 				id: "minecraft:packed_ice"
 			}
 			id: "413B64F3730F0DCB"
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "63B4C3DCA4DD68D2"
@@ -54,8 +55,8 @@
 					}
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -11.92d
+			y: -0.7d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -77,6 +78,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/camp_lit"
@@ -88,8 +90,8 @@
 					}
 				}
 			]
-			x: -5.85d
-			y: 0.9d
+			x: -5.96d
+			y: 0.7d
 		}
 		{
 			dependencies: ["2B06CE24A70A07FD"]
@@ -106,14 +108,15 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "4D98BDF410D52EDF"
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -0.9d
+			x: -0.0d
+			y: -0.7d
 		}
 		{
 			dependencies: ["7BC3184893B5C36C"]
@@ -147,8 +150,35 @@
 					}
 				}
 			]
-			x: 5.85d
-			y: 0.9d
+			x: 5.96d
+			y: 0.7d
+		}
+		{
+			dependencies: ["75FB17002289034D"]
+			icon: {
+				id: "create_engines:crankshaft"
+			}
+			id: "013C9834EB7FDB11"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "2A7CAAD9D0EDE971"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "0835CBB34CA280A3"
+					item: { count: 1, id: "create_engines:crankshaft" }
+					type: "item"
+				}
+			]
+			x: 5.96d
+			y: -4.5d
 		}
 		{
 			dependencies: ["75FB17002289034D"]
@@ -165,14 +195,15 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "4BF1BAA4157E59D2"
 					type: "checkmark"
 				}
 			]
-			x: 11.7d
-			y: -0.9d
+			x: 11.92d
+			y: -0.7d
 		}
 	]
 }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "nwsf"
-	group: "02940EDFD6BBBFCC"
+	group: ""
 	icon: {
 		id: "exposure:album"
 	}
@@ -18,7 +18,8 @@
 			corner: false
 		}
 	]
-	order_index: 27
+	autofocus_id: "09CFB688060E6261"
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -79,7 +80,7 @@
 			y: -0.2d
 		}
 		{
-			dependencies: ["46A8B9205603A745"]
+			dependencies: ["0E002F153446063E"]
 			icon: {
 				id: "minecraft:paper"
 			}

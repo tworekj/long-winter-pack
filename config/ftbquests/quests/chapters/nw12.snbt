@@ -18,17 +18,18 @@
 			corner: false
 		}
 	]
+	autofocus_id: "5737FF6309582FCE"
 	order_index: 11
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["3EBB03465EA8F673"]
+			dependencies: ["3EBB03465EA8F673" "5CC63FF92D7893C1"]
 			icon: {
 				id: "minecraft:nautilus_shell"
 			}
 			id: "5737FF6309582FCE"
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "05861CE99F5D74C7"
@@ -49,8 +50,8 @@
 					}
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -11.92d
+			y: -0.7d
 		}
 		{
 			dependencies: ["5737FF6309582FCE"]
@@ -81,6 +82,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/ternholm_found"
@@ -101,8 +103,8 @@
 					}
 				}
 			]
-			x: -5.85d
-			y: 0.9d
+			x: -5.96d
+			y: 0.7d
 		}
 		{
 			dependencies: ["3CBA9A3EF6D851D4"]
@@ -119,6 +121,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/bestiary_southern_bluefin"
@@ -130,8 +133,8 @@
 					}
 				}
 			]
-			x: -4.45d
-			y: -3.0d
+			x: -5.96d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3CBA9A3EF6D851D4"]
@@ -170,6 +173,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/ternholm_trade"
@@ -190,8 +194,8 @@
 					}
 				}
 			]
-			x: 0.0d
-			y: -0.9d
+			x: -0.0d
+			y: -0.7d
 		}
 		{
 			dependencies: ["48B26BA2C8E0F242"]
@@ -212,6 +216,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/return_charter"
@@ -223,8 +228,8 @@
 					}
 				}
 			]
-			x: 1.4d
-			y: 3.0d
+			x: -0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["48B26BA2C8E0F242"]
@@ -250,6 +255,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/radio_stranger"
@@ -261,8 +267,8 @@
 					}
 				}
 			]
-			x: 5.85d
-			y: 0.9d
+			x: 5.96d
+			y: 0.7d
 		}
 		{
 			dependencies: ["15EDDF0CFA6E587C"]
@@ -279,14 +285,15 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "2208F316BB7DD86D"
 					type: "checkmark"
 				}
 			]
-			x: 11.7d
-			y: -0.9d
+			x: 11.92d
+			y: -0.7d
 		}
 	]
 }

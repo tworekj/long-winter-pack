@@ -9,25 +9,27 @@
 	id: "34F306E45B8F121F"
 	images: [
 		{
-			height: 21.0d
+			height: 27.3d
 			image: "longwinter:textures/quest/bg_nw3.png"
 			rotation: 0.0d
-			width: 37.3333d
+			width: 48.5333d
 			x: 0.0d
 			y: 0.0d
 			corner: false
 		}
 	]
+	autofocus_id: "2A5B9AE80262080A"
 	order_index: 2
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["59A05A94667EE44C"]
+			dependencies: ["59A05A94667EE44C" "5FAE372DA19BB898"]
 			icon: {
 				id: "create:super_glue"
 			}
 			id: "2A5B9AE80262080A"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "080C819289D76CFB"
@@ -59,6 +61,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "create:super_glue"
@@ -73,12 +76,351 @@
 					type: "advancement"
 				}
 				{
-					id: "2B10097E6675F67E"
+					advancement: "longwinter:story/hull_afloat"
+					criterion: ""
+					id: "46FF0D756780D66C"
+					type: "advancement"
+					icon: {
+						id: "create:super_glue"
+					}
+				}
+			]
+			x: -14.93d
+			y: -0.7d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "0B9B3746C36E1C85"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "094AEAD8A81B9269"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_ballast"
+					criterion: ""
+					id: "4E7E00A90649FC45"
+					type: "advancement"
+					icon: {
+						id: "minecraft:iron_ingot"
+					}
+				}
+			]
+			x: -16.83d
+			y: -4.2d
+		}
+		{
+			dependencies: ["0B9B3746C36E1C85"]
+			icon: {
+				id: "create_submarine:pressure_goggles"
+			}
+			id: "61593C4A09E3CC13"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "28878AE7CDF21693"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "29BCAF4984571B6B"
 					type: "checkmark"
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -16.83d
+			y: -6.3d
+		}
+		{
+			dependencies: ["61593C4A09E3CC13"]
+			icon: {
+				id: "create:brown_toolbox"
+			}
+			id: "226DFC27B0A6B13C"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "409B9750F2EC63CD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "100DC25307805222"
+					type: "checkmark"
+				}
+			]
+			x: -17.78d
+			y: -8.4d
+		}
+		{
+			dependencies: ["61593C4A09E3CC13" "778418D75C978323"]
+			icon: {
+				id: "simulated:rope_coupling"
+			}
+			id: "60A1CAA988AC0F86"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "16EF2D630834799B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7458F4B0F5025970"
+					type: "checkmark"
+				}
+			]
+			x: -15.88d
+			y: -8.4d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "simulated:rope_connector"
+			}
+			id: "778418D75C978323"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "0EBA47DFAF68D525"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "simulated:learning_the_ropes"
+					criterion: ""
+					id: "08C626979755D71C"
+					type: "advancement"
+				}
+			]
+			x: -13.98d
+			y: -4.42d
+		}
+		{
+			dependencies: ["778418D75C978323"]
+			icon: {
+				id: "simulated:docking_connector"
+			}
+			id: "0676E6AF54B306A0"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "447DB9FDDF915844"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "simulated:a_calculated_connection"
+					criterion: ""
+					id: "099528AE5F514267"
+					type: "advancement"
+				}
+			]
+			x: -13.98d
+			y: -6.53d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "simulated:iron_handle"
+			}
+			id: "69622B7CA247F780"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "5918BD5BB9B907A8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "simulated:get_a_grip"
+					criterion: ""
+					id: "4EF71D912D01CD94"
+					type: "advancement"
+				}
+			]
+			x: -12.08d
+			y: -3.83d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "6340AD94DE762863"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "00E8BD490B213A4D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "57DB3D4FFA3C83B6"
+					item: {
+						count: 1
+						id: "minecraft:white_bed"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1FEB370CF02CE340"
+					item: { count: 1, id: "farmersdelight:stove" }
+					type: "item"
+				}
+				{
+					id: "3FC74202D97013B4"
+					type: "checkmark"
+				}
+			]
+			x: -17.78d
+			y: 3.82d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "simulated:steering_wheel"
+			}
+			id: "52A8FC0023B7A315"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "1C22BAA000EEF0F7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "108204E5CDC61507"
+					type: "checkmark"
+				}
+			]
+			x: -15.88d
+			y: 4.42d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "starcatcher:aquarium"
+			}
+			id: "7BB201A7DC638254"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3BE2E91A45030F3D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 16
+					id: "317EEDA23991D930"
+					item: {
+						count: 1
+						id: "starcatcher:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "55499C490EDEA398"
+					item: {
+						count: 1
+						id: "minecraft:coast_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "197EE6E30ECB225E"
+					item: { count: 1, id: "starcatcher:aquarium" }
+					type: "item"
+				}
+			]
+			x: -13.98d
+			y: 4.42d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "immersive_melodies:flute"
+			}
+			id: "3922DD636A3121A1"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "2B7C6990305BBCAE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "06D7A53EF33A2BB2"
+					item: { count: 1, id: "immersive_melodies:flute" }
+					type: "item"
+				}
+				{
+					id: "0C223C9C2B729920"
+					type: "checkmark"
+				}
+			]
+			x: -12.08d
+			y: 3.83d
 		}
 		{
 			dependencies: ["2A5B9AE80262080A"]
@@ -86,6 +428,7 @@
 				id: "aeronautics:andesite_propeller"
 			}
 			id: "68B35B4B4C279CDA"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "3A43DCB1BCF3F9D1"
@@ -108,14 +451,157 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
-					id: "083914222C8FBF61"
-					type: "checkmark"
+					advancement: "longwinter:story/under_way"
+					criterion: ""
+					id: "551FE762BA2E8FBF"
+					type: "advancement"
+					icon: {
+						id: "aeronautics:andesite_propeller"
+					}
 				}
 			]
-			x: -7.8d
-			y: 0.9d
+			x: -8.14d
+			y: 0.7d
+		}
+		{
+			dependencies: ["68B35B4B4C279CDA"]
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "417D7A3948CE44C6"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "49B5CA143E4DAC53"
+					item: {
+						count: 1
+						id: "minecraft:blue_banner"
+					}
+					type: "item"
+				}
+				{
+					id: "097045B03F0C21CF"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "616169724103E1E3"
+					item: {
+						count: 1
+						id: "minecraft:wayfinder_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 4L
+					id: "273A1E13295F70EA"
+					item: { count: 1, id: "create_high_seas:white_sail" }
+					type: "item"
+				}
+				{
+					id: "6F4C1DC711F6109D"
+					item: { count: 1, id: "create_high_seas:rudder" }
+					type: "item"
+				}
+				{
+					id: "64FAD03CD3164E45"
+					item: { count: 1, id: "create_high_seas:wind_vane" }
+					type: "item"
+				}
+			]
+			x: -9.09d
+			y: -4.2d
+		}
+		{
+			dependencies: ["417D7A3948CE44C6"]
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "332D94C6C39DF318"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "65B52E427F86173E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "create:windmill"
+					criterion: ""
+					id: "123A19FCFE22BDBD"
+					type: "advancement"
+				}
+			]
+			x: -9.09d
+			y: -6.3d
+		}
+		{
+			dependencies: ["68B35B4B4C279CDA"]
+			icon: {
+				id: "create_high_seas:oar_of_boat"
+			}
+			id: "06A329CAE01853E4"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "5AD2D84D17EB3B41"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "2864F864F3F18065"
+					item: { count: 1, id: "create_high_seas:oar_of_boat" }
+					type: "item"
+				}
+			]
+			x: -7.19d
+			y: -4.2d
+		}
+		{
+			dependencies: ["68B35B4B4C279CDA"]
+			icon: {
+				id: "create_high_seas:boat_engine"
+			}
+			id: "6DAA1CAF6884CCD0"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "0A2285B93802E805"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "14812E814CEAA001"
+					item: { count: 1, id: "create_high_seas:boat_engine" }
+					type: "item"
+				}
+			]
+			x: -8.14d
+			y: 4.5d
 		}
 		{
 			dependencies: ["68B35B4B4C279CDA"]
@@ -123,6 +609,7 @@
 				id: "simulated:steering_wheel"
 			}
 			id: "34BEE3CFFE80A89E"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "06292EA643D41E42"
@@ -145,6 +632,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "simulated:unpowered_steering"
@@ -153,8 +641,40 @@
 					type: "advancement"
 				}
 			]
-			x: -3.9d
-			y: -0.9d
+			x: -3.59d
+			y: -0.7d
+		}
+		{
+			dependencies: ["34BEE3CFFE80A89E"]
+			icon: {
+				id: "create_high_seas:anchor"
+			}
+			id: "496EA5632E3651F1"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "40925B0C7BD95206"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "135071F7401DEE26"
+					item: { count: 1, id: "create_high_seas:anchor" }
+					type: "item"
+				}
+				{
+					id: "67FF3FDC1327869C"
+					item: { count: 1, id: "create_submarine:steel_cable" }
+					type: "item"
+				}
+			]
+			x: -3.59d
+			y: -4.5d
 		}
 		{
 			dependencies: ["34BEE3CFFE80A89E"]
@@ -162,6 +682,7 @@
 				id: "simulated:white_nameplate"
 			}
 			id: "7B83F89EE6FACD65"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "566202B4DFF4178A"
@@ -195,8 +716,142 @@
 					type: "advancement"
 				}
 			]
-			x: -0.0d
-			y: 0.9d
+			x: 0.95d
+			y: 0.7d
+		}
+		{
+			dependencies: ["7B83F89EE6FACD65"]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "72427C18438BFA2F"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "301ED2402311D0CC"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+				{
+					id: "45CB652C5D6FE5C3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7075B0DCC18CDBC5"
+					item: { count: 1, id: "minecraft:soul_lantern" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.2d
+		}
+		{
+			dependencies: ["7B83F89EE6FACD65"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "340A6B97FD66EDE6"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2F7A7F9C6DF42333"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3384318A89E2A3C8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "3D8690461340E250"
+					item: { count: 1, id: "minecraft:bell" }
+					type: "item"
+				}
+			]
+			x: 1.9d
+			y: -4.2d
+		}
+		{
+			dependencies: ["7B83F89EE6FACD65"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "21B16919EA63B932"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "617F82D51FE75B58"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin_pie"
+					}
+					type: "item"
+				}
+				{
+					id: "58CA3E3A0AB87921"
+					type: "xp"
+					xp: 20
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "47D57CCF3E054A2C"
+					item: { count: 1, id: "minecraft:carved_pumpkin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.2d
+		}
+		{
+			dependencies: ["7B83F89EE6FACD65"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "6B55ED627FDF151E"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "4D938FC259A2B269"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5C72571D94421969"
+					type: "checkmark"
+				}
+			]
+			x: 1.9d
+			y: 4.2d
 		}
 		{
 			dependencies: ["7B83F89EE6FACD65"]
@@ -204,6 +859,7 @@
 				id: "simulated:steering_wheel"
 			}
 			id: "310242AD6C4C38CF"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					count: 16
@@ -216,6 +872,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/sea_trial"
@@ -226,9 +883,312 @@
 						id: "simulated:steering_wheel"
 					}
 				}
+				{
+					advancement: "longwinter:story/deck_fish"
+					criterion: ""
+					id: "4799814FF5671F1A"
+					type: "advancement"
+					icon: {
+						id: "simulated:steering_wheel"
+					}
+				}
 			]
-			x: 3.9d
-			y: -0.9d
+			x: 6.79d
+			y: -0.7d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "livingwind:wind_vane"
+			}
+			id: "7C2C6D560EBE12D2"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3AC39094480AC2A4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4BE02622B7255264"
+					item: { count: 1, id: "livingwind:wind_vane" }
+					type: "item"
+				}
+				{
+					id: "7D9DF9BFCC9F2BE7"
+					item: { count: 1, id: "livingwind:anemometer" }
+					type: "item"
+				}
+			]
+			x: 4.89d
+			y: -3.97d
+		}
+		{
+			dependencies: ["7C2C6D560EBE12D2"]
+			icon: {
+				id: "minecraft:spruce_boat"
+			}
+			id: "4997C0C33BF5813D"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "3A03AA12D0B1A304"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "456206FF3AA1D3FC"
+					type: "checkmark"
+				}
+			]
+			x: 4.89d
+			y: -6.07d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "25F4FF4C4B330CB2"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3C5B0AF41B172A5A"
+					item: {
+						count: 1
+						id: "longwinter:sketch_light"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5DF30DFF0F4D6BA9"
+					type: "checkmark"
+				}
+			]
+			x: 6.79d
+			y: -4.5d
+		}
+		{
+			dependencies: ["25F4FF4C4B330CB2"]
+			icon: {
+				id: "hybrid_aquatic:bell_buoy"
+			}
+			id: "7110A6E12FCB6ED8"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "7D8E15BFFE734124"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "43571C02200133CD"
+					item: { count: 1, id: "hybrid_aquatic:bell_buoy" }
+					type: "item"
+				}
+			]
+			x: 6.79d
+			y: -6.6d
+		}
+		{
+			dependencies: ["7110A6E12FCB6ED8"]
+			icon: {
+				id: "create_high_seas:buoy"
+			}
+			id: "4E6182D52AB9DCB3"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "00D090DF9211FB93"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "41DD044767F08A72"
+					item: { count: 1, id: "create_high_seas:buoy" }
+					type: "item"
+				}
+			]
+			x: 6.79d
+			y: -8.7d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "longwinter:grappling_hook"
+			}
+			id: "1E81FFE146757079"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "7D876421CFA62456"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "303C885E7D1DD9E0"
+					item: { count: 1, id: "longwinter:grappling_hook" }
+					type: "item"
+				}
+			]
+			x: 8.69d
+			y: -3.97d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "hybrid_aquatic:clownfish"
+			}
+			id: "785B889B4D9F8AB8"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "6BEBF6AB85EFC812"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 4
+					id: "48ED06D1ABCE61C3"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+				{
+					id: "34DFDE30D3BED41E"
+					item: {
+						count: 1
+						id: "minecraft:ward_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					biome: "hybrid_aquatic:deep_coral_reef"
+					id: "1F0FF54DED0D25F5"
+					type: "biome"
+				}
+				{
+					id: "0A11CC2690E11C81"
+					item: { count: 1, id: "hybrid_aquatic:clownfish" }
+					type: "item"
+				}
+			]
+			x: 4.89d
+			y: 3.97d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "starcatcher:agave_bream"
+			}
+			id: "2FB02916F6742D54"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "7CB45600B492FCED"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "76318814F44698DB"
+					item: {
+						count: 1
+						id: "minecraft:prize_pottery_sherd"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "6A32E70B7E428353"
+					item: { count: 1, id: "starcatcher:agave_bream" }
+					type: "item"
+				}
+			]
+			x: 6.79d
+			y: 4.5d
+		}
+		{
+			dependencies: ["310242AD6C4C38CF"]
+			icon: {
+				id: "starcatcher:aurora"
+			}
+			id: "622F402030BA2DE9"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "4DE475F3E215471E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "46B7655D3AA7EDDF"
+					item: {
+						count: 1
+						id: "minecraft:sunflower"
+					}
+					type: "item"
+				}
+				{
+					id: "0F975292897D536B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4B1EDF08981E23B6"
+					item: { count: 1, id: "starcatcher:aurora" }
+					type: "item"
+				}
+			]
+			x: 8.69d
+			y: 3.97d
 		}
 		{
 			dependencies: ["310242AD6C4C38CF"]
@@ -236,6 +1196,7 @@
 				id: "longwinter:barometer"
 			}
 			id: "02C0CC8CB5C52402"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					count: 6
@@ -268,15 +1229,250 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "312D94FA5003DBAA"
 					item: { count: 1, id: "longwinter:barometer" }
 					type: "item"
 				}
+				{
+					advancement: "longwinter:story/sky_read"
+					criterion: ""
+					id: "40C4419BC536EF77"
+					type: "advancement"
+					icon: {
+						id: "longwinter:barometer"
+					}
+				}
+				{
+					advancement: "longwinter:story/snow_shelter"
+					criterion: ""
+					id: "440DACEF8A5D4D52"
+					type: "advancement"
+					icon: {
+						id: "longwinter:barometer"
+					}
+				}
 			]
-			x: 7.8d
-			y: 0.9d
+			x: 12.64d
+			y: 0.7d
+		}
+		{
+			dependencies: ["02C0CC8CB5C52402"]
+			icon: {
+				id: "longwinter:storm_detector"
+			}
+			id: "47A04EA4953826B2"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "19B8FB1F0F675A82"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+				{
+					id: "6829C5FA889A095D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "01C295FF64456455"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7F17C300A76D8387"
+					item: { count: 1, id: "longwinter:storm_detector" }
+					type: "item"
+				}
+			]
+			x: 12.64d
+			y: -4.5d
+		}
+		{
+			dependencies: ["47A04EA4953826B2"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "01F061D6213F07F5"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "42B9A748074BCD01"
+					item: {
+						count: 1
+						id: "starcatcher_delight:weather_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "4D5C6EB62ED92C96"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/eye_of_the_storm"
+					criterion: ""
+					id: "6809FB9F7CCA84AA"
+					type: "advancement"
+					icon: {
+						id: "minecraft:lightning_rod"
+					}
+				}
+			]
+			x: 11.69d
+			y: -6.6d
+		}
+		{
+			dependencies: ["47A04EA4953826B2"]
+			icon: {
+				id: "starcatcher_delight:weather_soup"
+			}
+			id: "2693FECA12F7B5E9"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "54150E09610CCF09"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/storm_caller"
+					criterion: ""
+					id: "5B4B550E58D712B6"
+					type: "advancement"
+					icon: {
+						id: "starcatcher_delight:weather_soup"
+					}
+				}
+			]
+			x: 13.59d
+			y: -6.6d
+		}
+		{
+			dependencies: ["02C0CC8CB5C52402"]
+			icon: {
+				id: "longwinter:barometer"
+			}
+			id: "3873B636BA07DA23"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "173A1CA033DFACDC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "10FB7D0996B7A16C"
+					type: "checkmark"
+				}
+			]
+			x: 11.69d
+			y: 4.2d
+		}
+		{
+			dependencies: ["02C0CC8CB5C52402"]
+			icon: {
+				id: "starcatcher:rainfin"
+			}
+			id: "5DCA526C5C435C09"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3F7354276C346A4E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "08BE8BCDAF74FA79"
+					item: {
+						count: 1
+						id: "minecraft:lightning_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "0763BF66C22C8AA8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "1C0291EE457A4EA6"
+					item: { count: 1, id: "starcatcher:rainfin" }
+					type: "item"
+				}
+			]
+			x: 13.59d
+			y: 4.2d
+		}
+		{
+			dependencies: ["5DCA526C5C435C09"]
+			icon: {
+				id: "starcatcher_delight:weather_soup"
+			}
+			id: "3CF87A0C4D5EDF02"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "0B75BDE0704BC3F9"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "49593078828F7C04"
+					item: { count: 1, id: "starcatcher:lightning_bass" }
+					type: "item"
+				}
+				{
+					id: "24A8B6939F6E63CC"
+					item: { count: 1, id: "starcatcher:thunder_bass" }
+					type: "item"
+				}
+				{
+					id: "51F29481AED39090"
+					item: { count: 1, id: "starcatcher_delight:weather_soup" }
+					type: "item"
+				}
+			]
+			x: 13.59d
+			y: 6.3d
 		}
 		{
 			dependencies: ["02C0CC8CB5C52402"]
@@ -284,6 +1480,7 @@
 				id: "exposure:camera"
 			}
 			id: "647C6AF98A59905B"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "0C4449DDD9E106EE"
@@ -292,14 +1489,20 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
-					id: "7C7F712A2304DF06"
-					type: "checkmark"
+					advancement: "longwinter:story/photo_3"
+					criterion: ""
+					id: "34DC253251C105C8"
+					type: "advancement"
+					icon: {
+						id: "exposure:camera"
+					}
 				}
 			]
-			x: 11.7d
-			y: -0.9d
+			x: 17.18d
+			y: -0.7d
 		}
 	]
 }

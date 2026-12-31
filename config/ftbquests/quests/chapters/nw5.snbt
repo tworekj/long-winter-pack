@@ -18,16 +18,18 @@
 			corner: false
 		}
 	]
+	autofocus_id: "2FC3BA3B8BE7E82D"
 	order_index: 4
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["46A8B9205603A745"]
+			dependencies: ["46A8B9205603A745" "0E002F153446063E"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "2FC3BA3B8BE7E82D"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "355B1BC5AE34BC33"
@@ -36,14 +38,15 @@
 				}
 			]
 			shape: "diamond"
+			size: 1.25d
 			tasks: [
 				{
 					id: "6B76DAF3885A7577"
 					type: "checkmark"
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -11.17d
+			y: -0.7d
 		}
 		{
 			dependencies: ["2FC3BA3B8BE7E82D"]
@@ -51,6 +54,7 @@
 				id: "hybrid_aquatic:golden_dorado"
 			}
 			id: "43FCAF202F11E480"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "4064635D5D6927AE"
@@ -81,8 +85,8 @@
 					}
 				}
 			]
-			x: -3.9d
-			y: 0.9d
+			x: -3.72d
+			y: 0.7d
 		}
 		{
 			dependencies: ["2FC3BA3B8BE7E82D"]
@@ -130,8 +134,8 @@
 					type: "item"
 				}
 			]
-			x: -10.3d
-			y: -4.8d
+			x: -11.17d
+			y: -4.5d
 		}
 		{
 			dependencies: ["43FCAF202F11E480"]
@@ -139,6 +143,7 @@
 				id: "hybrid_aquatic:diving_helmet"
 			}
 			id: "762BEC36690D818D"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "7898E0014CE006FD"
@@ -157,6 +162,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "hybrid_aquatic:diving_suit"
@@ -165,8 +171,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.9d
-			y: -0.9d
+			x: 3.72d
+			y: -0.7d
 		}
 		{
 			dependencies: ["762BEC36690D818D"]
@@ -174,6 +180,7 @@
 				id: "exposure:camera"
 			}
 			id: "14F0F7BF74423DEE"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "0C2A515CF9864983"
@@ -182,14 +189,15 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "6723FBEDF0BBDEBC"
 					type: "checkmark"
 				}
 			]
-			x: 11.7d
-			y: 0.9d
+			x: 11.17d
+			y: 0.7d
 		}
 	]
 }

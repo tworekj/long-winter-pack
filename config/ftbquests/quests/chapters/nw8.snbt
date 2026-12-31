@@ -18,12 +18,13 @@
 			corner: false
 		}
 	]
+	autofocus_id: "55A640407EC0041C"
 	order_index: 7
 	quest_links: [ ]
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["768DD73A92542EF9"]
+			dependencies: ["768DD73A92542EF9" "725401CD5E75A128"]
 			icon: {
 				id: "longwinter:harpoon"
 			}
@@ -37,6 +38,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					count: 3L
@@ -54,8 +56,8 @@
 					}
 				}
 			]
-			x: -11.7d
-			y: -0.9d
+			x: -9.93d
+			y: -0.7d
 		}
 		{
 			dependencies: ["55A640407EC0041C"]
@@ -91,6 +93,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/hunted"
@@ -102,8 +105,8 @@
 					}
 				}
 			]
-			x: 0.0d
-			y: 0.9d
+			x: -0.0d
+			y: 0.7d
 		}
 		{
 			dependencies: ["7724D831712C7C11"]
@@ -129,6 +132,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "201737B2876CFE48"
@@ -145,8 +149,8 @@
 					}
 				}
 			]
-			x: 1.4d
-			y: -3.0d
+			x: -0.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["7724D831712C7C11"]
@@ -172,6 +176,7 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					advancement: "longwinter:story/radio_two"
@@ -183,8 +188,8 @@
 					}
 				}
 			]
-			x: 1.4d
-			y: 4.8d
+			x: -0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7724D831712C7C11"]
@@ -201,14 +206,15 @@
 				}
 			]
 			shape: "rsquare"
+			size: 1.25d
 			tasks: [
 				{
 					id: "1F950EDA73D7FFD3"
 					type: "checkmark"
 				}
 			]
-			x: 11.7d
-			y: -0.9d
+			x: 9.93d
+			y: -0.7d
 		}
 	]
 }
