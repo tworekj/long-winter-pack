@@ -18,49 +18,17 @@
 			corner: false
 		}
 	]
-	order_index: 12
+	order_index: 11
 	quest_links: [ ]
-	hide_quest_until_deps_complete: true
+	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["59410E7F662E5C72"]
-			icon: {
-				id: "minecraft:salmon"
-			}
-			id: "54D9D2E021B82306"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "56F3A2AB4DDC5664"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					advancement: "longwinter:story/return_charter"
-					criterion: ""
-					id: "525C629FD1BC02C1"
-					type: "advancement"
-					icon: {
-						id: "minecraft:salmon"
-					}
-				}
-			]
-			x: 8.8d
-			y: -2.0d
-		}
-		{
-			dependencies: ["216DB923BD20B787"]
+			dependencies: ["3EBB03465EA8F673"]
 			icon: {
 				id: "minecraft:nautilus_shell"
 			}
 			id: "5737FF6309582FCE"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "05861CE99F5D74C7"
@@ -81,8 +49,8 @@
 					}
 				}
 			]
-			x: -12.0d
-			y: 1.0d
+			x: -11.7d
+			y: -0.9d
 		}
 		{
 			dependencies: ["5737FF6309582FCE"]
@@ -90,11 +58,26 @@
 				id: "minecraft:jungle_sapling"
 			}
 			id: "3CBA9A3EF6D851D4"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "30B385F373F72D37"
 					type: "xp"
 					xp: 120
+				}
+				{
+					count: 4
+					id: "1BD47AC0A1F431A7"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "7FBA14D8C464638B"
+					type: "xp"
+					xp: 150
 				}
 			]
 			shape: "rsquare"
@@ -108,53 +91,55 @@
 						id: "minecraft:jungle_sapling"
 					}
 				}
+				{
+					advancement: "longwinter:story/ternholm_lit"
+					criterion: ""
+					id: "4B441C3E67880519"
+					type: "advancement"
+					icon: {
+						id: "minecraft:jungle_sapling"
+					}
+				}
 			]
-			x: -6.0d
-			y: 1.0d
+			x: -5.85d
+			y: 0.9d
 		}
 		{
 			dependencies: ["3CBA9A3EF6D851D4"]
 			icon: {
-				id: "longwinter:lighthouse_lamp"
+				id: "longwinter:southern_bluefin"
 			}
-			id: "64E2C4E5354E9138"
+			id: "398213AB3C377D99"
+			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 4
-					id: "6E9E936B8A4ECFBD"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					type: "item"
-				}
-				{
-					id: "12A89AB57E701E6E"
+					id: "29A04D1DF4FF38C9"
 					type: "xp"
-					xp: 150
+					xp: 200
 				}
 			]
 			shape: "rsquare"
 			tasks: [
 				{
-					advancement: "longwinter:story/ternholm_lit"
+					advancement: "longwinter:story/bestiary_southern_bluefin"
 					criterion: ""
-					id: "75F79CA44DAB9EE4"
+					id: "5D36FC61D34B47BF"
 					type: "advancement"
 					icon: {
-						id: "longwinter:lighthouse_lamp"
+						id: "longwinter:southern_bluefin"
 					}
 				}
 			]
-			x: 0.0d
-			y: 1.0d
+			x: -4.45d
+			y: -3.0d
 		}
 		{
-			dependencies: ["64E2C4E5354E9138"]
+			dependencies: ["3CBA9A3EF6D851D4"]
 			icon: {
 				id: "minecraft:written_book"
 			}
 			id: "48B26BA2C8E0F242"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					count: 12
@@ -170,6 +155,19 @@
 					type: "xp"
 					xp: 200
 				}
+				{
+					id: "6336A351B57F0024"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "4F9D96753EE90130"
+					type: "xp"
+					xp: 500
+				}
 			]
 			shape: "rsquare"
 			tasks: [
@@ -182,83 +180,59 @@
 						id: "minecraft:written_book"
 					}
 				}
+				{
+					advancement: "longwinter:story/southern_home"
+					criterion: ""
+					id: "38E1E93C957F8312"
+					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
+				}
 			]
-			x: 6.0d
-			y: 1.0d
+			x: 0.0d
+			y: -0.9d
 		}
 		{
 			dependencies: ["48B26BA2C8E0F242"]
 			icon: {
-				id: "minecraft:note_block"
+				id: "minecraft:salmon"
 			}
-			id: "59410E7F662E5C72"
+			id: "54D9D2E021B82306"
+			hide_until_deps_visible: true
 			rewards: [
 				{
-					id: "69BEAD125728FF18"
+					count: 8
+					id: "56F3A2AB4DDC5664"
 					item: {
 						count: 1
-						id: "minecraft:nether_star"
+						id: "minecraft:emerald"
 					}
 					type: "item"
 				}
-				{
-					id: "4D2EEBB988062135"
-					type: "xp"
-					xp: 500
-				}
 			]
-			shape: "hexagon"
-			size: 1.5d
+			shape: "rsquare"
 			tasks: [
 				{
-					advancement: "longwinter:story/southern_home"
+					advancement: "longwinter:story/return_charter"
 					criterion: ""
-					id: "73D66E1B7A872B7F"
+					id: "525C629FD1BC02C1"
 					type: "advancement"
 					icon: {
-						id: "minecraft:note_block"
+						id: "minecraft:salmon"
 					}
 				}
 			]
-			x: 12.0d
-			y: 1.0d
+			x: 1.4d
+			y: 3.0d
 		}
 		{
-			dependencies: ["5737FF6309582FCE"]
-			icon: {
-				id: "longwinter:southern_bluefin"
-			}
-			id: "398213AB3C377D99"
-			optional: true
-			rewards: [
-				{
-					id: "29A04D1DF4FF38C9"
-					type: "xp"
-					xp: 200
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					advancement: "longwinter:story/bestiary_southern_bluefin"
-					criterion: ""
-					id: "5D36FC61D34B47BF"
-					type: "advancement"
-					icon: {
-						id: "longwinter:southern_bluefin"
-					}
-				}
-			]
-			x: -9.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["59410E7F662E5C72"]
+			dependencies: ["48B26BA2C8E0F242"]
 			icon: {
 				id: "minecraft:candle"
 			}
 			id: "15EDDF0CFA6E587C"
-			optional: true
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					count: 4
@@ -275,7 +249,7 @@
 					xp: 200
 				}
 			]
-			size: 0.8d
+			shape: "rsquare"
 			tasks: [
 				{
 					advancement: "longwinter:story/radio_stranger"
@@ -287,8 +261,32 @@
 					}
 				}
 			]
-			x: 12.0d
-			y: -2.8d
+			x: 5.85d
+			y: 0.9d
+		}
+		{
+			dependencies: ["15EDDF0CFA6E587C"]
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "2A97A5FDAF84A3F9"
+			hide_until_deps_visible: true
+			rewards: [
+				{
+					id: "69B222115F0374F0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2208F316BB7DD86D"
+					type: "checkmark"
+				}
+			]
+			x: 11.7d
+			y: -0.9d
 		}
 	]
 }

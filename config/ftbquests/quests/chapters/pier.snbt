@@ -1,12 +1,12 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "casino"
-	group: ""
+	filename: "pier"
+	group: "02940EDFD6BBBFCC"
 	icon: {
 		id: "longwinter:mo_chip"
 	}
-	id: "3731CE12B830EDBD"
+	id: "55537CEC09561468"
 	images: [
 		{
 			height: 21.0d
@@ -18,16 +18,193 @@
 			corner: false
 		}
 	]
-	order_index: 5
+	order_index: 22
 	quest_links: [ ]
-	hide_quest_until_deps_complete: true
 	quests: [
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "1B74D5AF71509391"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "7485AE981BA0BC84"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "25C4A67DA9121507"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5113131A44071E0F"
+					structure: "villager_fish_shop:fish_shop"
+					type: "structure"
+				}
+			]
+			x: 6.9d
+			y: -6.3d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "0848D607271B6069"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "58AAFC023A289280"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "05B975EB26C0B443"
+					type: "checkmark"
+				}
+			]
+			x: 6.9d
+			y: -1.26d
+		}
+		{
+			dependencies: ["1B74D5AF71509391"]
+			icon: {
+				id: "starcatcher:tournament_stand"
+			}
+			id: "1B788C209144B842"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "4301809898AF3583"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 8
+					id: "653FED8299CD15D4"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6185EA1E18983B6A"
+					item: {
+						count: 1
+						id: "minecraft:tide_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "36D8488BA50E15CC"
+					item: { count: 1, id: "starcatcher:tournament_stand" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -6.3d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "5B3E0F5BD403FA10"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1E307B2A79622B05"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "0A027D1ABA03D3F5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "539E77111869E977"
+					type: "checkmark"
+				}
+			]
+			x: 6.9d
+			y: -3.78d
+		}
+		{
+			dependencies: ["5B3E0F5BD403FA10"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "1A50EF4BAD14891A"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "126A0779165256FB"
+					item: {
+						count: 1
+						id: "minecraft:cooked_cod"
+					}
+					type: "item"
+				}
+				{
+					id: "59699CE5BC73D3D1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "64CA4AD46896F0F2"
+					item: { count: 1, id: "starcatcher:cooked_starcaught_fish" }
+					type: "item"
+				}
+				{
+					id: "12757A14072B3721"
+					type: "checkmark"
+				}
+			]
+			x: 11.5d
+			y: -3.78d
+		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
 			icon: {
 				id: "minecraft:oak_sign"
 			}
 			id: "7644329F4CC6E56B"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [
 				{
 					count: 10
@@ -57,8 +234,8 @@
 					}
 				}
 			]
-			x: -11.0d
-			y: -0.7d
+			x: -11.5d
+			y: 1.01d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -66,6 +243,8 @@
 				id: "minecraft:jukebox"
 			}
 			id: "2368BCE7581BE5A5"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					count: 8
@@ -82,7 +261,7 @@
 					xp: 120
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					advancement: "longwinter:story/casino_slot"
@@ -94,8 +273,8 @@
 					}
 				}
 			]
-			x: -3.5d
-			y: -5.5d
+			x: -6.9d
+			y: -5.04d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -103,6 +282,8 @@
 				id: "minecraft:green_carpet"
 			}
 			id: "7CF37DA0D3353C19"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					id: "7496D21EF6BB2012"
@@ -110,7 +291,7 @@
 					xp: 120
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					advancement: "longwinter:story/casino_double"
@@ -122,8 +303,8 @@
 					}
 				}
 			]
-			x: -3.5d
-			y: -3.1d
+			x: -6.9d
+			y: -1.26d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -131,6 +312,8 @@
 				id: "longwinter:drift_crate"
 			}
 			id: "13C82D5D7C1E9E81"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					id: "376C4A7893CB206D"
@@ -146,7 +329,7 @@
 					xp: 120
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					advancement: "longwinter:story/casino_crates"
@@ -158,8 +341,8 @@
 					}
 				}
 			]
-			x: -3.5d
-			y: -0.7d
+			x: -6.9d
+			y: 1.26d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -167,6 +350,8 @@
 				id: "minecraft:lectern"
 			}
 			id: "3F8BDB3F5163975C"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					id: "21B01E1B99021EFB"
@@ -174,7 +359,7 @@
 					xp: 150
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					advancement: "longwinter:story/casino_derby"
@@ -186,8 +371,8 @@
 					}
 				}
 			]
-			x: -3.5d
-			y: 1.7d
+			x: -6.9d
+			y: 3.78d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -195,6 +380,8 @@
 				id: "minecraft:warped_fungus_on_a_stick"
 			}
 			id: "0557452F5F5E50B4"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					id: "5F9C4B6C8ACA514D"
@@ -210,7 +397,7 @@
 					xp: 200
 				}
 			]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					advancement: "longwinter:story/casino_striders"
@@ -222,8 +409,8 @@
 					}
 				}
 			]
-			x: -3.5d
-			y: 4.1d
+			x: -6.9d
+			y: 6.3d
 		}
 		{
 			dependencies: ["2368BCE7581BE5A5" "7CF37DA0D3353C19" "13C82D5D7C1E9E81" "3F8BDB3F5163975C" "0557452F5F5E50B4"]
@@ -231,6 +418,8 @@
 				id: "minecraft:firework_rocket"
 			}
 			id: "5319E093B1598DE3"
+			hide_until_deps_visible: true
+			optional: true
 			rewards: [
 				{
 					count: 16
@@ -260,8 +449,8 @@
 					}
 				}
 			]
-			x: 4.0d
-			y: -0.7d
+			x: -2.3d
+			y: -5.04d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -269,6 +458,7 @@
 				id: "minecraft:emerald"
 			}
 			id: "5EAE70D47D3172BC"
+			hide_until_deps_visible: true
 			optional: true
 			rewards: [
 				{
@@ -289,8 +479,8 @@
 					}
 				}
 			]
-			x: 11.0d
-			y: -3.5d
+			x: 2.3d
+			y: -6.3d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -298,6 +488,7 @@
 				id: "minecraft:bone_block"
 			}
 			id: "0A3AABEEE9F6BD85"
+			hide_until_deps_visible: true
 			optional: true
 			rewards: [
 				{
@@ -318,37 +509,8 @@
 					}
 				}
 			]
-			x: 11.0d
-			y: -0.7d
-		}
-		{
-			dependencies: ["5319E093B1598DE3"]
-			icon: {
-				id: "minecraft:paper"
-			}
-			id: "6E2992B31C114989"
-			optional: true
-			rewards: [
-				{
-					id: "653E16E2289B68DC"
-					type: "xp"
-					xp: 150
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					advancement: "longwinter:story/casino_lottery"
-					criterion: ""
-					id: "0B388BCF86E807B1"
-					type: "advancement"
-					icon: {
-						id: "minecraft:paper"
-					}
-				}
-			]
-			x: 11.0d
-			y: 2.1d
+			x: 2.3d
+			y: -3.78d
 		}
 	]
 }

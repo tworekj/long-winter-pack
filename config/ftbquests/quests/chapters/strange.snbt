@@ -1,0 +1,376 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "strange"
+	group: "02940EDFD6BBBFCC"
+	icon: {
+		id: "minecraft:nautilus_shell"
+	}
+	id: "443C3907DF7CED31"
+	images: [
+		{
+			height: 21.0d
+			image: "longwinter:textures/quest/bg_nws.png"
+			rotation: 0.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
+			corner: false
+		}
+	]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "2B437DB15F9F150C"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "234C8526FF8C8DA5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_whalesong"
+					criterion: ""
+					id: "788E82E2130E9D0E"
+					type: "advancement"
+					icon: {
+						id: "minecraft:goat_horn"
+					}
+				}
+			]
+			x: -4.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:dolphin_spawn_egg"
+			}
+			id: "037E3AE0B32ABDA2"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "24D8408891D408EE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_breathing"
+					criterion: ""
+					id: "436EF55A94B3D42D"
+					type: "advancement"
+					icon: {
+						id: "minecraft:dolphin_spawn_egg"
+					}
+				}
+			]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:warped_fungus_on_a_stick"
+			}
+			id: "4CAA4A5CF05DCB50"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "6D0FDC21B903A1C0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "sidejob"
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/side_striders"
+					criterion: ""
+					id: "3F32DD1715FCDA9D"
+					type: "advancement"
+					icon: {
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
+				}
+			]
+			x: 4.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "4307AFA2E425B8BD"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "68D6BE0E1379DE46"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "185B1FA69BC1EA37"
+					type: "checkmark"
+				}
+			]
+			x: -4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "359ECA27ABF35080"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "03B2DF5F5DB8A884"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "580CF363F6A906E6"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "75EB115D15719F0D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "6CFDFB0AE8731721"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A97761742042812"]
+			icon: {
+				id: "longwinter:lighthouse_lamp"
+			}
+			id: "252E35C39A3C1C88"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "20DE378E2A5A5119"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/hales_watch"
+					criterion: ""
+					id: "24F701E7A6B5C241"
+					type: "advancement"
+					icon: {
+						id: "longwinter:lighthouse_lamp"
+					}
+				}
+			]
+			x: 4.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "starcatcher:letter"
+			}
+			id: "59B95D90DF713761"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "05EFE14E483D9EB5"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "71125B66DA43C01B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 3
+					id: "296EA1BAEC868C00"
+					item: {
+						count: 1
+						id: "minecraft:ink_sac"
+					}
+					type: "item"
+				}
+				{
+					id: "586EC2D3EEDD9AB3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "1A4302E5671566A3"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "341135675487DFCB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 6
+					id: "7933C813CBEA1DAB"
+					item: {
+						count: 1
+						id: "starcatcher:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "08BA32D31D8B0021"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5C6B37F9D56994B1"
+					item: { count: 1, id: "starcatcher:letter" }
+					type: "item"
+				}
+				{
+					id: "76A1CF335F58447A"
+					item: { count: 1, id: "starcatcher:bottled_letter" }
+					type: "item"
+				}
+				{
+					id: "6295210074DCB1DC"
+					item: { count: 1, id: "starcatcher:message_in_a_bottle" }
+					type: "item"
+				}
+			]
+			x: -4.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "1C4F58356247A7FB"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "4916BD4E1B29ACBC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4370B9C326EF4F2C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/message_in_a_bottle"
+					criterion: ""
+					id: "436AEED78061E543"
+					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
+				}
+				{
+					advancement: "longwinter:secret/all_pages"
+					criterion: ""
+					id: "5FF83054EFD384E8"
+					type: "advancement"
+					icon: {
+						id: "minecraft:written_book"
+					}
+				}
+			]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "34AF86F96E2A0083"
+			invisible: true
+			optional: true
+			rewards: [
+				{
+					id: "5BF4112C7432E51E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/fulmar_harpoon"
+					criterion: ""
+					id: "371F1D1F0C89756D"
+					type: "advancement"
+					icon: {
+						id: "minecraft:trident"
+					}
+				}
+			]
+			x: 4.6d
+			y: 3.4d
+		}
+	]
+}

@@ -1,0 +1,118 @@
+#Snow haze renderer: "new" hazes water, glass, clouds and Distant Horizons terrain in their own shaders (2.5.138); "legacy" is the 2.5.137 screen pass. Switches live, for comparing.
+renderAir = "new"
+
+#Cold outside, warm inside. All of these read one warmth value: Cold Sweat's world temperature where you stand
+#(snowfall, wind through gaps, fires and hearths included), smoothed over a few seconds. Visual and sound only.
+[coldwarmth]
+	#Additional Long Winter storm-distance haze, independently of Particle Rain mist and normal weather fog.
+	stormHaze = true
+	# Default: 1.4
+	# Range: 0.0 ~ 2.0
+	stormHazeDensity = 1.4
+	#Living Horizons colour grading leans cool and grey in the open cold and warm amber by a fire.
+	#Does nothing while a shader pack is on or Living Horizons grading is off.
+	colorGrade = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	colorGradeStrength = 1.0
+	#Cold Sweat's frost at the screen edges starts early and creeps in with exposure, and melts away slowly
+	#when you warm up. Cold Sweat's own "Freezing Overlay Opacity" still scales it.
+	frostCreep = true
+	#A few drips run down the screen while the frost melts.
+	frostDrips = false
+	#Living Horizons breath follows how cold you actually are: thick in a storm, none by a fire.
+	#Needs Living Horizons with airParticles on.
+	breath = true
+	#Other players and villagers breathe out in the cold too.
+	breathOthers = true
+	#See your own breath in first person: small, faint puffs at chin height that sink away below the view.
+	breathFirstPerson = true
+	#Soft crackle near lit campfires, fires, furnaces, fireplaces and Cold Sweat hearths.
+	firesideCrackle = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	firesideVolume = 1.0
+	#Wind whistles through a gap facing the wind when you are inside.
+	whistlingGaps = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	whistleVolume = 1.0
+	#Deep groans and cracks from large sheets of ice, more at night.
+	creakingSeaIce = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	seaIceVolume = 1.0
+	#First-person hands and held items tremble when you are cold. Visual only.
+	numbHands = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	numbHandsStrength = 1.0
+	#A quiet exhale when you come in from the cold.
+	exhale = true
+	#Cold air outside: a pale blue frost haze in the distance and bright white (not dark) blizzards.
+	frostAir = true
+	#How close the frost haze starts outside: 0 leaves the fog as it is, 1 starts it a third of the way out.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	frostHaze = 1.0
+	#Tiny ice crystals glitter in the air on clear, cold days and nights.
+	diamondDust = true
+	#A howling wind that rises and falls with blizzards, muffled under a roof.
+	blizzardWind = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	blizzardWindVolume = 1.0
+	#Snow falling without wind deadens sound a little, and far calls carry: wolves and owls at night, crows by day.
+	hush = true
+	#On a ship: hull creaks that grow with wind, rolling and storms, and water lapping at the hull.
+	shipSounds = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	shipSoundsVolume = 1.0
+	#Background music waits out snowfall and stops in a blizzard, comes less often, and comes back a while after the
+	#weather clears. Long Winter's own tracks are not affected.
+	weatherMusic = true
+	#A small caption with the place's name the first time you reach a named place, and the chapter's name when one opens.
+	arrivalCards = true
+
+[shadows]
+	enabled = true
+	# Default: 32
+	# Range: 8 ~ 48
+	distance = 48
+	# Default: 0.26
+	# Range: 0.0 ~ 1.0
+	strength = 0.26
+	pixelated = true
+	# Default: 16
+	# Range: 2 ~ 32
+	pixelsPerBlock = 16
+	entityShadows = true
+	#Simple uses body dimensions. Detailed projects animated model geometry.
+	#Allowed Values: SIMPLE, DETAILED
+	entityStyle = "DETAILED"
+	leafShadows = true
+	moonlightShadows = true
+	#How grass and ferns cast shadows. Silhouettes: blade shapes near you (within 12 blocks). Columns: the old
+	#solid-column approximation, out to the full distance. Grass always receives shadows from terrain and mobs.
+	#Allowed Values: OFF, SILHOUETTES, COLUMNS
+	grassCasting = "OFF"
+	#Shadows fade out with the distance between the caster and the surface they fall on; gone at this many blocks.
+	# Default: 24
+	# Range: 8 ~ 48
+	casterFade = 48
+	#Tilts the sun and moon path toward the south by this many degrees, in the sky and for shadows, so noon
+	#still has short shadows. 0 is vanilla (straight overhead). Try /lw view shadows tilt <degrees>.
+	# Default: 0.0
+	# Range: 0.0 ~ 30.0
+	sunTilt = 0.0
+	#Shadows take a cool blue cast like Living Horizons' (the sky still lights the shade), instead of plain grey.
+	coolShadows = true
+
+[camera]
+	#Temporary (2.5.147): a shoulder offset in rear view while Camera Unbound is not installed, to compare
+	#offset aiming on deck and on land. /lw view shoulder <offset> or /lw view shoulder off.
+	shoulderTest = true
+	# Default: 0.75
+	# Range: -1.5 ~ 1.5
+	shoulderOffset = 0.75

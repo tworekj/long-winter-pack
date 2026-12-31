@@ -1,0 +1,433 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sea"
+	group: "02940EDFD6BBBFCC"
+	icon: {
+		id: "longwinter:barometer"
+	}
+	id: "5F597DAA93EE0659"
+	images: [
+		{
+			height: 21.0d
+			image: "longwinter:textures/quest/bg_nws.png"
+			rotation: 0.0d
+			width: 37.3333d
+			x: 0.0d
+			y: 0.0d
+			corner: false
+		}
+	]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6855B0C2B386AA6C"]
+			icon: {
+				id: "minecraft:spruce_boat"
+			}
+			id: "38D631BDBDC9E1C5"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "53BE6DBD78B880BC"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "538189730E264F02"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "longwinter:story/any_boat"
+					criterion: ""
+					id: "47D719A505B1F347"
+					type: "advancement"
+					icon: {
+						id: "minecraft:spruce_boat"
+					}
+				}
+			]
+			x: 2.3d
+			y: 1.7d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "livingwind:wind_vane"
+			}
+			id: "7C2C6D560EBE12D2"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3AC39094480AC2A4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "4BE02622B7255264"
+					item: { count: 1, id: "livingwind:wind_vane" }
+					type: "item"
+				}
+				{
+					id: "7D9DF9BFCC9F2BE7"
+					item: { count: 1, id: "livingwind:anemometer" }
+					type: "item"
+				}
+			]
+			x: 2.3d
+			y: 5.1d
+		}
+		{
+			dependencies: ["2A5B9AE80262080A"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "25F4FF4C4B330CB2"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "3C5B0AF41B172A5A"
+					item: {
+						count: 1
+						id: "longwinter:sketch_light"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "5DF30DFF0F4D6BA9"
+					type: "checkmark"
+				}
+			]
+			x: -6.9d
+			y: -3.4d
+		}
+		{
+			dependencies: ["25F4FF4C4B330CB2"]
+			icon: {
+				id: "hybrid_aquatic:bell_buoy"
+			}
+			id: "7110A6E12FCB6ED8"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "7D8E15BFFE734124"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					count: 2L
+					id: "43571C02200133CD"
+					item: { count: 1, id: "hybrid_aquatic:bell_buoy" }
+					type: "item"
+				}
+			]
+			x: -2.3d
+			y: -5.1d
+		}
+		{
+			dependencies: ["25F4FF4C4B330CB2" "4949436D4826512B"]
+			icon: {
+				id: "simulated:navigation_table"
+			}
+			id: "609BF89217484019"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "1129FFA60903735C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "21390062A417461B"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "simulated:thataway"
+					criterion: ""
+					id: "336454CF5A6B77C3"
+					type: "advancement"
+				}
+			]
+			x: -2.3d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7C2C6D560EBE12D2"]
+			icon: {
+				id: "minecraft:spruce_boat"
+			}
+			id: "4997C0C33BF5813D"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "3A03AA12D0B1A304"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "456206FF3AA1D3FC"
+					type: "checkmark"
+				}
+			]
+			x: 6.9d
+			y: 5.1d
+		}
+		{
+			dependencies: ["38D631BDBDC9E1C5"]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "143AB62F146A3CAA"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "4910030379931D69"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "095E5909BA36A123"
+					type: "checkmark"
+				}
+			]
+			x: 6.9d
+			y: 1.7d
+		}
+		{
+			dependencies: ["02C0CC8CB5C52402"]
+			icon: {
+				id: "longwinter:storm_detector"
+			}
+			id: "47A04EA4953826B2"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "19B8FB1F0F675A82"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+				{
+					id: "6829C5FA889A095D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "01C295FF64456455"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "7F17C300A76D8387"
+					item: { count: 1, id: "longwinter:storm_detector" }
+					type: "item"
+				}
+			]
+			x: -6.9d
+			y: 3.4d
+		}
+		{
+			dependencies: ["02C0CC8CB5C52402"]
+			icon: {
+				id: "longwinter:barometer"
+			}
+			id: "3873B636BA07DA23"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "173A1CA033DFACDC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "10FB7D0996B7A16C"
+					type: "checkmark"
+				}
+			]
+			x: 6.9d
+			y: -5.1d
+		}
+		{
+			dependencies: ["47A04EA4953826B2"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "01F061D6213F07F5"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "42B9A748074BCD01"
+					item: {
+						count: 1
+						id: "starcatcher_delight:weather_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "4D5C6EB62ED92C96"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/eye_of_the_storm"
+					criterion: ""
+					id: "6809FB9F7CCA84AA"
+					type: "advancement"
+					icon: {
+						id: "minecraft:lightning_rod"
+					}
+				}
+			]
+			x: -2.3d
+			y: 1.7d
+		}
+		{
+			dependencies: ["47A04EA4953826B2"]
+			icon: {
+				id: "starcatcher_delight:weather_soup"
+			}
+			id: "2693FECA12F7B5E9"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "54150E09610CCF09"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:secret/storm_caller"
+					criterion: ""
+					id: "5B4B550E58D712B6"
+					type: "advancement"
+					icon: {
+						id: "starcatcher_delight:weather_soup"
+					}
+				}
+			]
+			x: -2.3d
+			y: 5.1d
+		}
+		{
+			dependencies: ["4949436D4826512B"]
+			icon: {
+				id: "aeronautics:mounted_potato_cannon"
+			}
+			id: "4B473613D67FB615"
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "05C2EE324B1112CD"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "686FB105B30FCB8C"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "aeronautics:ghostbuster"
+					criterion: ""
+					id: "65279230DBE2C15C"
+					type: "advancement"
+				}
+			]
+			x: 6.9d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7110A6E12FCB6ED8"]
+			icon: {
+				id: "create_high_seas:buoy"
+			}
+			id: "4E6182D52AB9DCB3"
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "00D090DF9211FB93"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					id: "41DD044767F08A72"
+					item: { count: 1, id: "create_high_seas:buoy" }
+					type: "item"
+				}
+			]
+			x: 2.3d
+			y: -5.1d
+		}
+	]
+}

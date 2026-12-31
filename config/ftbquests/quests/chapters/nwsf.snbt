@@ -2,9 +2,9 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "nwsf"
-	group: ""
+	group: "02940EDFD6BBBFCC"
 	icon: {
-		id: "minecraft:writable_book"
+		id: "exposure:album"
 	}
 	id: "1B4229250A8FF88F"
 	images: [
@@ -18,18 +18,19 @@
 			corner: false
 		}
 	]
-	order_index: 14
+	order_index: 27
 	quest_links: [ ]
-	hide_quest_until_deps_complete: true
 	quests: [
 		{
-			dependencies: ["6855B0C2B386AA6C"]
+			dependencies: ["6D1BB1014AAB1B37"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "09CFB688060E6261"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "38C58489C6DD50AA"
@@ -40,13 +41,15 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["312FA20940DB07DD"]
+			dependencies: ["59A05A94667EE44C"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "6CE7EB2C9DBE297C"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "50F0E47E2C8DF6E9"
@@ -57,13 +60,15 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["7B83F89EE6FACD65"]
+			dependencies: ["02C0CC8CB5C52402"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "60D7742EAF596EE9"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "5D4C56D153CD779B"
@@ -74,13 +79,15 @@
 			y: -0.2d
 		}
 		{
-			dependencies: ["12CA1AB9353A8E41"]
+			dependencies: ["46A8B9205603A745"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "44394AEEB8C19E1A"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "4E1BFBADAFC30125"
@@ -91,13 +98,15 @@
 			y: -0.2d
 		}
 		{
-			dependencies: ["4B9D8C9D5CF90F81"]
+			dependencies: ["762BEC36690D818D"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "23D6F0AA8033AD62"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "6442FA731B58EFFC"
@@ -108,13 +117,15 @@
 			y: 3.6d
 		}
 		{
-			dependencies: ["609BF89217484019"]
+			dependencies: ["71B4706AC8955E92"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "0C7C9A365134CBA6"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "67DAED9AAB6818E5"
@@ -125,13 +136,15 @@
 			y: 3.6d
 		}
 		{
-			dependencies: ["0A36636DC892755F"]
+			dependencies: ["768DD73A92542EF9"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "0D1E8CEB73287FEE"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "7A3D8CC834F6C934"
@@ -142,13 +155,15 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["7984E7CCEDB91615"]
+			dependencies: ["7724D831712C7C11"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "39C278BC3B9DCD89"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "79D974E782918509"
@@ -159,13 +174,15 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["0C91AE272B129526"]
+			dependencies: ["70D877A11D9ADCDF"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "4D94F50BA5742880"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "5C2FAF86EA1C141E"
@@ -181,8 +198,10 @@
 				id: "minecraft:paper"
 			}
 			id: "6F7AAD9752E2A7ED"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "12EBCF4541A3A0D6"
@@ -193,13 +212,15 @@
 			y: -0.2d
 		}
 		{
-			dependencies: ["70BD9516E941D1E9"]
+			dependencies: ["3EBB03465EA8F673"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "41E8323F766BF41C"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "36F3DA6D08CD5300"
@@ -210,13 +231,15 @@
 			y: 3.6d
 		}
 		{
-			dependencies: ["216DB923BD20B787"]
+			dependencies: ["15EDDF0CFA6E587C"]
 			icon: {
 				id: "minecraft:paper"
 			}
 			id: "5C1A28B52DEE283F"
+			hide_until_deps_complete: true
+			optional: true
 			rewards: [ ]
-			shape: "rsquare"
+			size: 0.8d
 			tasks: [
 				{
 					id: "69922CAD34332AD9"
@@ -227,10 +250,12 @@
 			y: 3.6d
 		}
 		{
+			dependencies: ["1FAFA4CE6B36C8E3"]
 			icon: {
 				id: "minecraft:fishing_rod"
 			}
 			id: "063A336E28C37128"
+			hide_until_deps_complete: true
 			optional: true
 			rewards: [
 				{
@@ -239,7 +264,6 @@
 					xp: 100
 				}
 			]
-			shape: "sidejob"
 			size: 0.8d
 			tasks: [
 				{
@@ -267,24 +291,6 @@
 					type: "advancement"
 					icon: {
 						id: "minecraft:goat_horn"
-					}
-				}
-				{
-					advancement: "longwinter:story/side_frostbloom"
-					criterion: ""
-					id: "7D4ED1E9E0F24F68"
-					type: "advancement"
-					icon: {
-						id: "minecraft:light_blue_carpet"
-					}
-				}
-				{
-					advancement: "longwinter:story/side_auction"
-					criterion: ""
-					id: "2C13A48AE252A06C"
-					type: "advancement"
-					icon: {
-						id: "minecraft:barrel"
 					}
 				}
 				{

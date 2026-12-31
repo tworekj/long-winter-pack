@@ -18,9 +18,9 @@
 			corner: false
 		}
 	]
-	order_index: 11
+	order_index: 10
 	quest_links: [ ]
-	hide_quest_until_deps_complete: true
+	hide_quest_details_until_startable: true
 	quests: [
 		{
 			dependencies: ["75FB17002289034D"]
@@ -28,6 +28,7 @@
 				id: "minecraft:sunflower"
 			}
 			id: "2A97761742042812"
+			hide_until_deps_complete: true
 			rewards: [
 				{
 					id: "42E2AEEA5F4E1F46"
@@ -48,36 +49,8 @@
 					}
 				}
 			]
-			x: -12.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2A97761742042812"]
-			icon: {
-				id: "minecraft:paper"
-			}
-			id: "0CF126F159EFEE27"
-			rewards: [
-				{
-					id: "1DF75BB154845455"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					advancement: "longwinter:story/last_page"
-					criterion: ""
-					id: "18C36E55D7296EB1"
-					type: "advancement"
-					icon: {
-						id: "minecraft:paper"
-					}
-				}
-			]
-			x: -10.0d
-			y: -3.2d
+			x: -11.7d
+			y: -0.9d
 		}
 		{
 			dependencies: ["2A97761742042812"]
@@ -85,9 +58,15 @@
 				id: "minecraft:oak_sign"
 			}
 			id: "623B511D566AADF1"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "3E81ABD4142E6AE3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "40C81D358BBACE1C"
 					type: "xp"
 					xp: 100
 				}
@@ -103,70 +82,18 @@
 						id: "minecraft:oak_sign"
 					}
 				}
-			]
-			x: -7.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2A97761742042812"]
-			icon: {
-				id: "longwinter:lighthouse_lamp"
-			}
-			id: "252E35C39A3C1C88"
-			optional: true
-			rewards: [
 				{
-					id: "20DE378E2A5A5119"
-					type: "xp"
-					xp: 150
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					advancement: "longwinter:story/hales_watch"
+					advancement: "longwinter:story/last_page"
 					criterion: ""
-					id: "24F701E7A6B5C241"
+					id: "690352AFCBD24440"
 					type: "advancement"
 					icon: {
-						id: "longwinter:lighthouse_lamp"
+						id: "minecraft:oak_sign"
 					}
 				}
 			]
-			x: -13.0d
-			y: -3.4d
-		}
-		{
-			dependencies: ["0CF126F159EFEE27" "623B511D566AADF1"]
-			icon: {
-				id: "longwinter:sunswallower_tooth"
-			}
-			id: "70BD9516E941D1E9"
-			rewards: [
-				{
-					id: "2AF37698871E1E96"
-					item: {
-						count: 1
-						id: "longwinter:sunswallower_tooth"
-					}
-					type: "item"
-				}
-				{
-					id: "44C51540E753FE45"
-					type: "xp"
-					xp: 300
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					id: "0B1BAF6C5E355C42"
-					type: "checkmark"
-				}
-			]
-			x: -7.0d
-			y: -4.4d
+			x: -5.85d
+			y: 0.9d
 		}
 		{
 			dependencies: ["623B511D566AADF1"]
@@ -174,11 +101,26 @@
 				id: "minecraft:salmon"
 			}
 			id: "4FAF554744D047E5"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "26BEC34ECBAFB743"
 					type: "xp"
 					xp: 60
+				}
+				{
+					count: 3
+					id: "67D68CE97EB43C36"
+					item: {
+						count: 1
+						id: "minecraft:nautilus_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "76C479467C29F0BA"
+					type: "xp"
+					xp: 250
 				}
 			]
 			shape: "rsquare"
@@ -192,59 +134,44 @@
 						id: "minecraft:salmon"
 					}
 				}
+				{
+					advancement: "longwinter:story/run"
+					criterion: ""
+					id: "3FA49C4A025DD37A"
+					type: "advancement"
+					icon: {
+						id: "minecraft:salmon"
+					}
+				}
 			]
-			x: -2.6d
-			y: 3.4d
+			x: 0.0d
+			y: -0.9d
 		}
 		{
 			dependencies: ["4FAF554744D047E5"]
 			icon: {
-				id: "simulated:rope_winch"
-			}
-			id: "2D6B5F8AE2B70E2E"
-			rewards: [
-				{
-					count: 3
-					id: "7C518C3199B7E022"
-					item: {
-						count: 1
-						id: "minecraft:nautilus_shell"
-					}
-					type: "item"
-				}
-				{
-					id: "6129B9DB0D67B99E"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					advancement: "longwinter:story/run"
-					criterion: ""
-					id: "6D11413A1DEFB965"
-					type: "advancement"
-					icon: {
-						id: "simulated:rope_winch"
-					}
-				}
-			]
-			x: 1.0d
-			y: 3.4d
-		}
-		{
-			dependencies: ["2D6B5F8AE2B70E2E"]
-			icon: {
 				id: "longwinter:cabin_hook"
 			}
 			id: "3EBB03465EA8F673"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "3740FEAC7ABD4B4A"
 					type: "xp"
 					xp: 120
+				}
+				{
+					id: "5E3B1CDDB5EDA2C4"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "5B9D7EC7CFAFD848"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "rsquare"
@@ -258,372 +185,42 @@
 						id: "longwinter:cabin_hook"
 					}
 				}
-			]
-			x: 4.6d
-			y: 3.4d
-		}
-		{
-			dependencies: ["623B511D566AADF1"]
-			icon: {
-				id: "longwinter:barometer"
-			}
-			id: "2BE2283E57F146D2"
-			rewards: [
-				{
-					id: "1858BE671102BD5F"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					advancement: "longwinter:story/cold_reading"
-					criterion: ""
-					id: "026377D7D4F0C8DF"
-					type: "advancement"
-					icon: {
-						id: "longwinter:barometer"
-					}
-				}
-			]
-			x: -2.6d
-			y: -3.4d
-		}
-		{
-			dependencies: ["2BE2283E57F146D2"]
-			icon: {
-				id: "minecraft:blue_ice"
-			}
-			id: "7F6C5C8D9226FE64"
-			rewards: [
-				{
-					id: "245E763105FD63CA"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					advancement: "longwinter:story/cold_found"
-					criterion: ""
-					id: "10797D0C25A49BA4"
-					type: "advancement"
-					icon: {
-						id: "minecraft:blue_ice"
-					}
-				}
-			]
-			x: 0.6d
-			y: -3.4d
-		}
-		{
-			dependencies: ["7F6C5C8D9226FE64"]
-			icon: {
-				id: "longwinter:fire_basket"
-			}
-			id: "2CA93A487C75CCF0"
-			rewards: [
-				{
-					count: 4
-					id: "394719D508D639FA"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-				{
-					id: "696EF9070039B01B"
-					type: "xp"
-					xp: 300
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					advancement: "longwinter:story/cold_melted"
-					criterion: ""
-					id: "3174A064CD0C8A88"
-					type: "advancement"
-					icon: {
-						id: "longwinter:fire_basket"
-					}
-				}
-			]
-			x: 4.0d
-			y: -3.4d
-		}
-		{
-			dependencies: ["2CA93A487C75CCF0"]
-			icon: {
-				id: "longwinter:aldous_stone"
-			}
-			id: "4423AB95D25896D6"
-			rewards: [
-				{
-					id: "4D89CCE99029422E"
-					type: "xp"
-					xp: 120
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					advancement: "longwinter:story/captain_home"
-					criterion: ""
-					id: "29CA8CF6A88CDEE2"
-					type: "advancement"
-					icon: {
-						id: "longwinter:aldous_stone"
-					}
-				}
-			]
-			x: 7.4d
-			y: -3.4d
-		}
-		{
-			dependencies: ["623B511D566AADF1"]
-			icon: {
-				id: "longwinter:pilots_whistle"
-			}
-			id: "4E74C4D51D3424C0"
-			rewards: [
-				{
-					id: "2C8F18BD775AA3A9"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					advancement: "longwinter:story/pilot"
-					criterion: ""
-					id: "1D63EF59CD9AD2BF"
-					type: "advancement"
-					icon: {
-						id: "longwinter:pilots_whistle"
-					}
-				}
-			]
-			x: 1.4d
-			y: 0.0d
-		}
-		{
-			dependencies: ["4E74C4D51D3424C0"]
-			icon: {
-				id: "minecraft:red_banner"
-			}
-			id: "53BD7E1344D3DFB6"
-			rewards: [
-				{
-					count: 3
-					id: "1ED1054283AA0D21"
-					item: {
-						count: 1
-						id: "minecraft:emerald_block"
-					}
-					type: "item"
-				}
-				{
-					id: "799AF51C7029CB21"
-					type: "xp"
-					xp: 400
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					advancement: "longwinter:story/far_grounds"
-					criterion: ""
-					id: "303C4F7C395B32C4"
-					type: "advancement"
-					icon: {
-						id: "minecraft:red_banner"
-					}
-				}
-			]
-			x: 4.6d
-			y: -1.3d
-		}
-		{
-			dependencies: ["3EBB03465EA8F673" "4423AB95D25896D6" "4E74C4D51D3424C0"]
-			icon: {
-				id: "minecraft:lantern"
-			}
-			id: "216DB923BD20B787"
-			rewards: [
-				{
-					id: "312E25855FABF64F"
-					item: {
-						count: 1
-						id: "minecraft:nether_star"
-					}
-					type: "item"
-				}
-				{
-					id: "1ED0E790F93BA22A"
-					type: "xp"
-					xp: 500
-				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			tasks: [
 				{
 					advancement: "longwinter:story/spring_home"
 					criterion: ""
-					id: "29A37D10395CBCB1"
+					id: "69D315552918612C"
 					type: "advancement"
 					icon: {
-						id: "minecraft:lantern"
+						id: "longwinter:cabin_hook"
 					}
 				}
 			]
-			x: 11.4d
-			y: 0.0d
+			x: 5.85d
+			y: 0.9d
 		}
 		{
-			dependencies: ["5B393D2CF734486B"]
+			dependencies: ["3EBB03465EA8F673"]
 			icon: {
-				id: "longwinter:late_light"
+				id: "exposure:camera"
 			}
-			id: "37443223655BE9B0"
-			optional: true
+			id: "5CC63FF92D7893C1"
+			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 8
-					id: "419C0A66B300E346"
-					item: {
-						count: 1
-						id: "minecraft:glow_ink_sac"
-					}
-					type: "item"
-				}
-				{
-					id: "7E9096FA86D3D47D"
+					id: "3CC647C5C5A5FAFA"
 					type: "xp"
-					xp: 80
+					xp: 40
 				}
 			]
-			size: 0.8d
+			shape: "rsquare"
 			tasks: [
 				{
-					advancement: "longwinter:story/bestiary_late_light"
-					criterion: ""
-					id: "2DFF416CAF0B250C"
-					type: "advancement"
-					icon: {
-						id: "longwinter:late_light"
-					}
+					id: "3181D5D3ADEACC70"
+					type: "checkmark"
 				}
 			]
-			x: 9.0d
-			y: 6.0d
-		}
-		{
-			dependencies: ["37443223655BE9B0"]
-			icon: {
-				id: "longwinter:glow_trophy"
-			}
-			id: "242F7A9A1380D208"
-			optional: true
-			rewards: [
-				{
-					id: "68B352F0776DAD22"
-					item: {
-						count: 1
-						id: "minecraft:heart_of_the_sea"
-					}
-					type: "item"
-				}
-				{
-					id: "341B428CC30C8B01"
-					type: "xp"
-					xp: 200
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					advancement: "longwinter:story/bestiary_glow_set"
-					criterion: ""
-					id: "7E6FFBC6A950C98E"
-					type: "advancement"
-					icon: {
-						id: "longwinter:glow_set"
-					}
-				}
-			]
-			x: 12.2d
-			y: 6.0d
-		}
-		{
-			dependencies: ["623B511D566AADF1"]
-			icon: {
-				id: "minecraft:iron_nugget"
-			}
-			id: "0DDBD24BF7D0F6DC"
-			rewards: [
-				{
-					count: 32
-					id: "723983817B7A4D64"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
-				}
-				{
-					id: "1B7C4698E12B1A3D"
-					type: "xp"
-					xp: 300
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					advancement: "longwinter:story/paid_in_full"
-					criterion: ""
-					id: "7DFED13AC3EB8576"
-					type: "advancement"
-					icon: {
-						id: "minecraft:iron_nugget"
-					}
-				}
-			]
-			x: -7.0d
-			y: 3.6d
-		}
-		{
-			dependencies: ["2A97761742042812"]
-			icon: {
-				id: "create_engines:crankshaft"
-			}
-			id: "013C9834EB7FDB11"
-			optional: true
-			rewards: [
-				{
-					id: "2A7CAAD9D0EDE971"
-					type: "xp"
-					xp: 100
-				}
-			]
-			size: 0.8d
-			tasks: [
-				{
-					id: "0835CBB34CA280A3"
-					item: { count: 1, id: "create_engines:crankshaft" }
-					type: "item"
-				}
-			]
-			x: -12.0d
-			y: 3.4d
+			x: 11.7d
+			y: -0.9d
 		}
 	]
 }

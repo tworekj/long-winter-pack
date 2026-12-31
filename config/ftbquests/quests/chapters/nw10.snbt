@@ -18,21 +18,27 @@
 			corner: false
 		}
 	]
-	order_index: 10
+	order_index: 9
 	quest_links: [ ]
-	hide_quest_until_deps_complete: true
+	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["0C91AE272B129526"]
+			dependencies: ["70D877A11D9ADCDF"]
 			icon: {
 				id: "minecraft:packed_ice"
 			}
 			id: "413B64F3730F0DCB"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "63B4C3DCA4DD68D2"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "4C9555EC8102EFBE"
+					type: "xp"
+					xp: 20
 				}
 			]
 			shape: "hexagon"
@@ -48,8 +54,8 @@
 					}
 				}
 			]
-			x: -11.0d
-			y: 0.0d
+			x: -11.7d
+			y: -0.9d
 		}
 		{
 			dependencies: ["413B64F3730F0DCB"]
@@ -57,11 +63,17 @@
 				id: "longwinter:lighthouse_lamp"
 			}
 			id: "2B06CE24A70A07FD"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "441EBFE1C4F1BDDB"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "168DDCFA0304E836"
+					type: "xp"
+					xp: 60
 				}
 			]
 			shape: "rsquare"
@@ -76,88 +88,16 @@
 					}
 				}
 			]
-			x: -4.4d
-			y: -5.0d
+			x: -5.85d
+			y: 0.9d
 		}
 		{
-			dependencies: ["413B64F3730F0DCB"]
-			icon: {
-				id: "longwinter:brazier"
-			}
-			id: "3B0D3FDD2D43870D"
-			rewards: [
-				{
-					id: "72996B3CBE993B1F"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "723EF86CA6F72D8B"
-					item: { count: 1, id: "longwinter:brazier" }
-					type: "item"
-				}
-			]
-			x: -4.4d
-			y: -0.2d
-		}
-		{
-			dependencies: ["413B64F3730F0DCB"]
-			icon: {
-				id: "longwinter:kings_head"
-			}
-			id: "4CCBA06EBFE97F0B"
-			rewards: [
-				{
-					id: "1069F1031F16D346"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "7F1EC1B4DDF0D292"
-					item: { count: 1, id: "longwinter:kings_head" }
-					type: "item"
-				}
-			]
-			x: -4.4d
-			y: -2.6d
-		}
-		{
-			dependencies: ["413B64F3730F0DCB"]
-			icon: {
-				id: "longwinter:harpoon"
-			}
-			id: "7C7FE1C711D044C4"
-			rewards: [
-				{
-					id: "56CA888C13F5B4DE"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "rsquare"
-			tasks: [
-				{
-					count: 3L
-					id: "1EE56AB0AF9FF382"
-					item: { count: 1, id: "longwinter:harpoon" }
-					type: "item"
-				}
-			]
-			x: -4.4d
-			y: 2.2d
-		}
-		{
-			dependencies: ["7C7FE1C711D044C4" "3B0D3FDD2D43870D"]
+			dependencies: ["2B06CE24A70A07FD"]
 			icon: {
 				id: "minecraft:compass"
 			}
 			id: "7BC3184893B5C36C"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "5054622598109693"
@@ -172,20 +112,26 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: 1.7d
+			x: 0.0d
+			y: -0.9d
 		}
 		{
-			dependencies: ["2B06CE24A70A07FD" "4CCBA06EBFE97F0B" "7BC3184893B5C36C"]
+			dependencies: ["7BC3184893B5C36C"]
 			icon: {
 				id: "minecraft:heart_of_the_sea"
 			}
 			id: "75FB17002289034D"
+			hide_until_deps_visible: true
 			rewards: [
 				{
 					id: "340200846F0C5858"
 					type: "xp"
 					xp: 300
+				}
+				{
+					id: "47133901ED5E5529"
+					type: "xp"
+					xp: 60
 				}
 			]
 			shape: "hexagon"
@@ -201,8 +147,32 @@
 					}
 				}
 			]
-			x: 9.0d
-			y: 1.7d
+			x: 5.85d
+			y: 0.9d
+		}
+		{
+			dependencies: ["75FB17002289034D"]
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "42A1801EDB53D2B1"
+			hide_until_deps_visible: true
+			rewards: [
+				{
+					id: "2739783A32E0DBA3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4BF1BAA4157E59D2"
+					type: "checkmark"
+				}
+			]
+			x: 11.7d
+			y: -0.9d
 		}
 	]
 }

@@ -4,6 +4,11 @@ renderAir = "new"
 #Cold outside, warm inside. All of these read one warmth value: Cold Sweat's world temperature where you stand
 #(snowfall, wind through gaps, fires and hearths included), smoothed over a few seconds. Visual and sound only.
 [coldwarmth]
+	#Additional Long Winter storm-distance haze, independently of Particle Rain mist and normal weather fog.
+	stormHaze = true
+	# Default: 1.4
+	# Range: 0.0 ~ 2.0
+	stormHazeDensity = 1.4
 	#Living Horizons colour grading leans cool and grey in the open cold and warm amber by a fire.
 	#Does nothing while a shader pack is on or Living Horizons grading is off.
 	colorGrade = true

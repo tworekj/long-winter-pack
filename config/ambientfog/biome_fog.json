@@ -7,7 +7,7 @@
   "masterEnabled": true,
   "airHazeEnabled": true,
   "airHazeIntensity": 1.0,
-  "airHazeSpawnRate": 1.0,
+  "airHazeSpawnRate": 1.3,
   "airHazeSize": 1.0,
   "airHazeStartDistance": 1.0,
   "airHazeEndDistance": 1.0,
