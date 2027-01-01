@@ -68,13 +68,9 @@
 			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 16
 					id: "35513491F1B36510"
-					item: {
-						count: 1
-						id: "minecraft:white_wool"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0AABBBDC99A6E078"
@@ -161,13 +157,9 @@
 			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 8
 					id: "26B2FF1F6756175D"
-					item: {
-						count: 1
-						id: "minecraft:golden_carrot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "4BF398125E90D47E"

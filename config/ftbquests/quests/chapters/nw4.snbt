@@ -32,13 +32,9 @@
 			hide_until_deps_complete: true
 			rewards: [
 				{
-					count: 8
 					id: "38B12CC339F4684F"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "268F5C478B76D52B"
@@ -72,7 +68,7 @@
 					}
 				}
 			]
-			x: -13.25d
+			x: -13.6d
 			y: -0.7d
 		}
 		{
@@ -86,13 +82,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "7485AE981BA0BC84"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "25C4A67DA9121507"
@@ -108,7 +100,7 @@
 					type: "structure"
 				}
 			]
-			x: -21.12d
+			x: -21.25d
 			y: -3.53d
 		}
 		{
@@ -127,13 +119,9 @@
 					xp: 50
 				}
 				{
-					count: 8
 					id: "653FED8299CD15D4"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "6185EA1E18983B6A"
@@ -152,7 +140,7 @@
 					type: "item"
 				}
 			]
-			x: -21.12d
+			x: -21.25d
 			y: -5.63d
 		}
 		{
@@ -178,7 +166,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -19.38d
+			x: -19.55d
 			y: -3.91d
 		}
 		{
@@ -192,13 +180,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "1E307B2A79622B05"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0A027D1ABA03D3F5"
@@ -213,7 +197,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -17.62d
+			x: -17.85d
 			y: -4.2d
 		}
 		{
@@ -227,13 +211,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "126A0779165256FB"
-					item: {
-						count: 1
-						id: "minecraft:cooked_cod"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "59699CE5BC73D3D1"
@@ -253,7 +233,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -17.62d
+			x: -17.85d
 			y: -6.3d
 		}
 		{
@@ -293,8 +273,8 @@
 					}
 				}
 			]
-			x: -11.5d
-			y: -4.39d
+			x: -11.9d
+			y: -4.45d
 		}
 		{
 			dependencies: ["7644329F4CC6E56B"]
@@ -307,13 +287,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "2DDC153EE8CCF5B0"
-					item: {
-						count: 1
-						id: "minecraft:copper_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "1F34F439C1325D1B"
@@ -333,7 +309,7 @@
 					}
 				}
 			]
-			x: -15.88d
+			x: -16.15d
 			y: -6.58d
 		}
 		{
@@ -364,7 +340,7 @@
 					}
 				}
 			]
-			x: -14.12d
+			x: -14.45d
 			y: -6.58d
 		}
 		{
@@ -403,7 +379,7 @@
 					}
 				}
 			]
-			x: -11.5d
+			x: -11.9d
 			y: -6.58d
 		}
 		{
@@ -434,7 +410,7 @@
 					}
 				}
 			]
-			x: -8.88d
+			x: -9.35d
 			y: -6.58d
 		}
 		{
@@ -473,7 +449,7 @@
 					}
 				}
 			]
-			x: -7.13d
+			x: -7.65d
 			y: -6.58d
 		}
 		{
@@ -513,8 +489,8 @@
 					}
 				}
 			]
-			x: -11.5d
-			y: -8.76d
+			x: -11.9d
+			y: -8.7d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -544,8 +520,8 @@
 					}
 				}
 			]
-			x: -12.38d
-			y: -10.95d
+			x: -12.75d
+			y: -10.83d
 		}
 		{
 			dependencies: ["5319E093B1598DE3"]
@@ -575,8 +551,8 @@
 					}
 				}
 			]
-			x: -10.62d
-			y: -10.95d
+			x: -11.05d
+			y: -10.83d
 		}
 		{
 			dependencies: ["1FAFA4CE6B36C8E3"]
@@ -614,7 +590,7 @@
 					}
 				}
 			]
-			x: -5.38d
+			x: -5.95d
 			y: -3.53d
 		}
 		{
@@ -628,13 +604,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "6074A32BA46217BA"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "68998363C7C6C30F"
@@ -654,7 +626,7 @@
 					}
 				}
 			]
-			x: -5.38d
+			x: -5.95d
 			y: -5.63d
 		}
 		{
@@ -694,7 +666,7 @@
 					}
 				}
 			]
-			x: -5.38d
+			x: -5.95d
 			y: -7.73d
 		}
 		{
@@ -779,7 +751,7 @@
 					}
 				}
 			]
-			x: -20.25d
+			x: -20.4d
 			y: 3.55d
 		}
 		{
@@ -811,7 +783,7 @@
 					}
 				}
 			]
-			x: -18.5d
+			x: -18.7d
 			y: 3.97d
 		}
 		{
@@ -843,7 +815,7 @@
 					}
 				}
 			]
-			x: -16.75d
+			x: -17.0d
 			y: 4.26d
 		}
 		{
@@ -875,7 +847,7 @@
 					}
 				}
 			]
-			x: -15.0d
+			x: -15.3d
 			y: 4.44d
 		}
 		{
@@ -901,7 +873,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -13.25d
+			x: -13.6d
 			y: 4.5d
 		}
 		{
@@ -945,7 +917,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -11.5d
+			x: -11.9d
 			y: 4.44d
 		}
 		{
@@ -959,13 +931,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "05EFE14E483D9EB5"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "71125B66DA43C01B"
@@ -987,13 +955,9 @@
 					xp: 20
 				}
 				{
-					count: 4
 					id: "1A4302E5671566A3"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "341135675487DFCB"
@@ -1033,7 +997,7 @@
 					type: "item"
 				}
 			]
-			x: -9.75d
+			x: -10.2d
 			y: 4.26d
 		}
 		{
@@ -1078,7 +1042,7 @@
 					}
 				}
 			]
-			x: -8.0d
+			x: -8.5d
 			y: 3.97d
 		}
 		{
@@ -1110,7 +1074,7 @@
 					}
 				}
 			]
-			x: -6.25d
+			x: -6.8d
 			y: 3.55d
 		}
 		{
@@ -1149,7 +1113,7 @@
 					}
 				}
 			]
-			x: 5.7d
+			x: 5.24d
 			y: 0.0d
 		}
 		{
@@ -1177,8 +1141,8 @@
 					type: "advancement"
 				}
 			]
-			x: -0.31d
-			y: -6.18d
+			x: -1.27d
+			y: -6.14d
 		}
 		{
 			dependencies: ["35C8FD7461B927F9"]
@@ -1196,13 +1160,9 @@
 					xp: 60
 				}
 				{
-					count: 4
 					id: "55547F2D3C3BA4B6"
-					item: {
-						count: 1
-						id: "create:brass_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1214,8 +1174,8 @@
 					type: "advancement"
 				}
 			]
-			x: -2.5d
-			y: -8.28d
+			x: -3.4d
+			y: -8.24d
 		}
 		{
 			dependencies: ["7CAA6D172FDD8906"]
@@ -1251,8 +1211,8 @@
 					type: "advancement"
 				}
 			]
-			x: -3.37d
-			y: -10.38d
+			x: -4.25d
+			y: -10.34d
 		}
 		{
 			dependencies: ["7CAA6D172FDD8906"]
@@ -1279,8 +1239,8 @@
 					type: "advancement"
 				}
 			]
-			x: -1.62d
-			y: -10.38d
+			x: -2.55d
+			y: -10.34d
 		}
 		{
 			dependencies: ["35C8FD7461B927F9"]
@@ -1307,8 +1267,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.13d
-			y: -8.28d
+			x: -0.85d
+			y: -8.24d
 		}
 		{
 			dependencies: ["35C8FD7461B927F9"]
@@ -1335,17 +1295,110 @@
 					type: "advancement"
 				}
 			]
-			x: 1.88d
-			y: -8.28d
+			x: 0.85d
+			y: -8.24d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
 			icon: {
-				id: "cold_sweat:hearth"
+				id: "create:fluid_tank"
+			}
+			id: "5B0EEAE40CA1A673"
+			hide_details_until_startable: false
+			hide_until_deps_complete: true
+			optional: true
+			rewards: [
+				{
+					id: "4EF35719E1D6F107"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/water_hot"
+					criterion: ""
+					id: "63DEA17E011D6E2E"
+					type: "advancement"
+					icon: {
+						id: "create:fluid_tank"
+					}
+				}
+			]
+			x: 2.55d
+			y: -4.65d
+		}
+		{
+			dependencies: ["5B0EEAE40CA1A673"]
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "76B5AE7E2DAA8AB8"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "602BA47BF32B5022"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/water_loop"
+					criterion: ""
+					id: "3336EBEF3DBA09D7"
+					type: "advancement"
+					icon: {
+						id: "create:mechanical_pump"
+					}
+				}
+			]
+			x: 2.55d
+			y: -6.75d
+		}
+		{
+			dependencies: ["76B5AE7E2DAA8AB8"]
+			icon: {
+				id: "minecraft:copper_grate"
+			}
+			id: "6FE84D1EDA5D4B4B"
+			hide_details_until_startable: false
+			hide_until_deps_visible: true
+			optional: true
+			rewards: [
+				{
+					id: "26C5235E3A259FB7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 0.8d
+			tasks: [
+				{
+					advancement: "longwinter:story/water_radiators"
+					criterion: ""
+					id: "5390D5FCCFDECFF2"
+					type: "advancement"
+					icon: {
+						id: "minecraft:copper_grate"
+					}
+				}
+			]
+			x: 2.55d
+			y: -8.85d
+		}
+		{
+			dependencies: ["6FE84D1EDA5D4B4B"]
+			icon: {
+				id: "minecraft:copper_grate"
 			}
 			id: "3AAFE70A3B3051DC"
 			hide_details_until_startable: false
-			hide_until_deps_complete: true
+			hide_until_deps_visible: true
 			optional: true
 			rewards: [
 				{
@@ -1376,23 +1429,26 @@
 			size: 0.8d
 			tasks: [
 				{
-					advancement: "cold_sweat:use_hearth"
+					advancement: "longwinter:story/loop_room"
 					criterion: ""
 					id: "51D818F71881F3E4"
 					type: "advancement"
+					icon: {
+						id: "minecraft:copper_grate"
+					}
 				}
 			]
-			x: 3.63d
-			y: -6.55d
+			x: 2.55d
+			y: -10.95d
 		}
 		{
-			dependencies: ["3AAFE70A3B3051DC"]
+			dependencies: ["4949436D4826512B"]
 			icon: {
 				id: "cold_sweat:boiler"
 			}
 			id: "0FE751F3909C7E36"
 			hide_details_until_startable: false
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			optional: true
 			rewards: [
 				{
@@ -1414,8 +1470,8 @@
 					type: "item"
 				}
 			]
-			x: 3.63d
-			y: -8.65d
+			x: 4.25d
+			y: -6.59d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1459,8 +1515,8 @@
 					type: "advancement"
 				}
 			]
-			x: 5.38d
-			y: -6.6d
+			x: 5.95d
+			y: -6.59d
 		}
 		{
 			dependencies: ["1003A1C7F6BD827E"]
@@ -1473,13 +1529,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "3453D7B91745E635"
-					item: {
-						count: 1
-						id: "minecraft:cooked_salmon"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "43C6F87A020C148F"
@@ -1495,8 +1547,8 @@
 					type: "biome"
 				}
 			]
-			x: 5.38d
-			y: -8.7d
+			x: 5.95d
+			y: -8.69d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1549,8 +1601,8 @@
 					type: "item"
 				}
 			]
-			x: 7.13d
-			y: -6.58d
+			x: 7.65d
+			y: -6.54d
 		}
 		{
 			dependencies: ["5CDC3F0E7E8B34AD"]
@@ -1598,8 +1650,8 @@
 					type: "item"
 				}
 			]
-			x: 7.13d
-			y: -8.68d
+			x: 7.65d
+			y: -8.64d
 		}
 		{
 			dependencies: ["4949436D4826512B" "25F4FF4C4B330CB2"]
@@ -1634,8 +1686,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.88d
-			y: -6.48d
+			x: 9.35d
+			y: -6.42d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1671,8 +1723,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.62d
-			y: -6.32d
+			x: 11.05d
+			y: -6.23d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1685,13 +1737,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 6
 					id: "2E0EDDD6E5959AE0"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "6B504E9A37C85305"
@@ -1725,8 +1773,8 @@
 					type: "item"
 				}
 			]
-			x: 12.38d
-			y: -6.08d
+			x: 12.75d
+			y: -5.99d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1752,8 +1800,8 @@
 					type: "item"
 				}
 			]
-			x: 14.12d
-			y: -5.77d
+			x: 14.45d
+			y: -5.68d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -1783,7 +1831,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 17.84d
+			x: 18.06d
 			y: -4.6d
 		}
 		{
@@ -1811,7 +1859,7 @@
 					type: "item"
 				}
 			]
-			x: 15.88d
+			x: 16.15d
 			y: -6.19d
 		}
 		{
@@ -1843,7 +1891,7 @@
 					type: "item"
 				}
 			]
-			x: 19.81d
+			x: 19.97d
 			y: -6.19d
 		}
 		{
@@ -1875,7 +1923,7 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
+			x: 18.7d
 			y: -7.78d
 		}
 		{
@@ -1903,7 +1951,7 @@
 					type: "item"
 				}
 			]
-			x: 21.12d
+			x: 21.25d
 			y: -7.78d
 		}
 		{
@@ -1934,7 +1982,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 18.5d
+			x: 18.7d
 			y: -9.36d
 		}
 		{
@@ -1966,7 +2014,7 @@
 					type: "item"
 				}
 			]
-			x: 17.62d
+			x: 17.85d
 			y: -10.95d
 		}
 		{
@@ -1993,7 +2041,7 @@
 					type: "item"
 				}
 			]
-			x: 19.38d
+			x: 19.55d
 			y: -10.95d
 		}
 		{
@@ -2025,8 +2073,8 @@
 					type: "item"
 				}
 			]
-			x: 4.06d
-			y: 5.26d
+			x: 3.83d
+			y: 5.43d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2057,8 +2105,8 @@
 					type: "item"
 				}
 			]
-			x: -1.62d
-			y: 8.11d
+			x: -1.7d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2091,8 +2139,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.13d
-			y: 8.11d
+			x: 0.0d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2119,8 +2167,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.88d
-			y: 8.11d
+			x: 1.7d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2147,8 +2195,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.63d
-			y: 8.11d
+			x: 3.4d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2174,8 +2222,8 @@
 					type: "item"
 				}
 			]
-			x: 5.38d
-			y: 8.11d
+			x: 5.1d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2201,13 +2249,9 @@
 					xp: 60
 				}
 				{
-					count: 4
 					id: "12FFD312FB1118E9"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0507C9E6913848B2"
@@ -2227,8 +2271,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.12d
-			y: 8.11d
+			x: 6.8d
+			y: 8.19d
 		}
 		{
 			dependencies: ["27B81AC453D73763"]
@@ -2266,8 +2310,8 @@
 					}
 				}
 			]
-			x: 9.75d
-			y: 8.11d
+			x: 9.35d
+			y: 8.19d
 		}
 		{
 			dependencies: ["29953DC9BBF8215E"]
@@ -2280,13 +2324,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 16
 					id: "4102367621C8756B"
-					item: {
-						count: 1
-						id: "minecraft:coal"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "4D53473ADC152FE1"
@@ -2306,7 +2346,7 @@
 					}
 				}
 			]
-			x: 8.88d
+			x: 8.5d
 			y: 10.95d
 		}
 		{
@@ -2320,13 +2360,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "2DD65A95D6A0DC15"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "3992D093E9E00E6D"
@@ -2346,7 +2382,7 @@
 					}
 				}
 			]
-			x: 10.62d
+			x: 10.2d
 			y: 10.95d
 		}
 		{
@@ -2372,8 +2408,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.38d
-			y: 5.91d
+			x: 11.9d
+			y: 5.87d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -2399,8 +2435,8 @@
 					type: "item"
 				}
 			]
-			x: 14.12d
-			y: 5.5d
+			x: 13.6d
+			y: 5.45d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -2433,8 +2469,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.88d
-			y: 5.0d
+			x: 15.3d
+			y: 4.94d
 		}
 		{
 			dependencies: ["4949436D4826512B"]
@@ -2447,13 +2483,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 32
 					id: "44412F7717A9B010"
-					item: {
-						count: 1
-						id: "minecraft:torch"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0FA2FCA128B537C0"
@@ -2477,7 +2509,7 @@
 					type: "biome"
 				}
 			]
-			x: 18.5d
+			x: 17.85d
 			y: 4.6d
 		}
 		{
@@ -2513,7 +2545,7 @@
 					type: "item"
 				}
 			]
-			x: 17.62d
+			x: 17.0d
 			y: 6.7d
 		}
 		{
@@ -2527,13 +2559,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 6
 					id: "2227516D2F7D9992"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "42556A2809427379"
@@ -2549,7 +2577,7 @@
 					type: "item"
 				}
 			]
-			x: 19.38d
+			x: 18.7d
 			y: 6.7d
 		}
 		{
@@ -2579,7 +2607,7 @@
 					}
 				}
 			]
-			x: 8.79d
+			x: 8.34d
 			y: 0.0d
 		}
 		{
@@ -2603,7 +2631,7 @@
 					}
 				}
 			]
-			x: 11.89d
+			x: 11.44d
 			y: 0.0d
 		}
 		{
@@ -2615,13 +2643,9 @@
 			hide_until_deps_complete: true
 			rewards: [
 				{
-					count: 12
 					id: "5BE1F32792FC717F"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 			]
 			shape: "rsquare"
@@ -2637,7 +2661,7 @@
 					}
 				}
 			]
-			x: 14.99d
+			x: 14.54d
 			y: 1.0d
 		}
 		{
@@ -2676,7 +2700,7 @@
 					}
 				}
 			]
-			x: 15.0d
+			x: 14.54d
 			y: -1.0d
 		}
 	]

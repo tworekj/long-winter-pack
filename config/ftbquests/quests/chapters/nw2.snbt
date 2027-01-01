@@ -32,13 +32,9 @@
 			hide_until_deps_complete: true
 			rewards: [
 				{
-					count: 2
 					id: "0E5CFBA9A7C85248"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "51E1466E0E2B3FB0"
@@ -225,13 +221,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "09CF3185A22AD00E"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "4C00E7059DC2607F"
@@ -240,11 +232,8 @@
 				}
 				{
 					id: "1DDC7D83C540384F"
-					item: {
-						count: 1
-						id: "minecraft:emerald_block"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "62FDABF2268E7619"
@@ -412,13 +401,9 @@
 					xp: 30
 				}
 				{
-					count: 2
 					id: "1EFC3F65647AC301"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "32E73AF79BDBF0F4"
@@ -485,13 +470,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 6
 					id: "3E8267C711274F09"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "23E77EB6C11B8AED"
@@ -615,7 +596,7 @@
 					xp: 40
 				}
 				{
-					count: 8
+					count: 2
 					id: "024CCFFA9424A858"
 					item: {
 						count: 1
@@ -714,13 +695,9 @@
 					xp: 30
 				}
 				{
-					count: 8
 					id: "2C828BCAE1BE3BDB"
-					item: {
-						count: 1
-						id: "minecraft:string"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "0D2771253162E705"
@@ -812,7 +789,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "325B055398221A1B"
 					item: {
 						count: 1
@@ -1105,13 +1082,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "2A024DCAEDC6D658"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "5A72AF20773E2984"
@@ -1203,13 +1176,9 @@
 					xp: 40
 				}
 				{
-					count: 2
 					id: "62D4C62CDF8B1E9D"
-					item: {
-						count: 1
-						id: "create:iron_sheet"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 			]
 			size: 0.8d
@@ -1241,13 +1210,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 3
 					id: "5CD211BE8547712C"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "23AC5CCE4EC1300F"
@@ -1493,13 +1458,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "53BE6DBD78B880BC"
-					item: {
-						count: 1
-						id: "minecraft:coal"
-					}
-					type: "item"
+					type: "xp"
+					xp: 5
 				}
 				{
 					id: "538189730E264F02"

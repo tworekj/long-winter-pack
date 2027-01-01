@@ -38,11 +38,8 @@
 				}
 				{
 					id: "59EC4E10217C3A85"
-					item: {
-						count: 1
-						id: "minecraft:cake"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0E52344D6B8DAD43"
@@ -108,13 +105,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "40ACFEF66771C4DD"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "53DEBD9AAD1B5979"

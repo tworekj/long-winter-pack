@@ -103,13 +103,9 @@
 					xp: 50
 				}
 				{
-					count: 8
 					id: "219CF559B1F234A6"
-					item: {
-						count: 1
-						id: "minecraft:glow_berries"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					count: 4

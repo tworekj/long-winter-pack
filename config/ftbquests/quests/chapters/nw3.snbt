@@ -51,13 +51,9 @@
 					xp: 60
 				}
 				{
-					count: 8
 					id: "5BD99005C58097D6"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 			]
 			shape: "rsquare"
@@ -299,11 +295,8 @@
 				}
 				{
 					id: "57DB3D4FFA3C83B6"
-					item: {
-						count: 1
-						id: "minecraft:white_bed"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -436,13 +429,9 @@
 					xp: 50
 				}
 				{
-					count: 8
 					id: "72D97EC87E7F8F99"
-					item: {
-						count: 1
-						id: "minecraft:coal_block"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "06008926C50F78B6"
@@ -617,13 +606,9 @@
 					xp: 50
 				}
 				{
-					count: 32
 					id: "7A46B0BE56F4D241"
-					item: {
-						count: 1
-						id: "minecraft:spruce_planks"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "46CBA6EFDE969EA2"
@@ -766,13 +751,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
 					id: "2F7A7F9C6DF42333"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "3384318A89E2A3C8"
@@ -802,13 +783,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 6
 					id: "617F82D51FE75B58"
-					item: {
-						count: 1
-						id: "minecraft:pumpkin_pie"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "58CA3E3A0AB87921"
@@ -862,13 +839,9 @@
 			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 16
 					id: "283AE1309EA13B68"
-					item: {
-						count: 1
-						id: "minecraft:coal"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 			]
 			shape: "rsquare"
@@ -1165,7 +1138,7 @@
 					xp: 150
 				}
 				{
-					count: 4
+					count: 2
 					id: "46B7655D3AA7EDDF"
 					item: {
 						count: 1
@@ -1199,13 +1172,9 @@
 			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 6
 					id: "6AA2596A9C62D4D6"
-					item: {
-						count: 1
-						id: "minecraft:copper_ingot"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "0689CE9F4C2048CF"
@@ -1313,11 +1282,8 @@
 			rewards: [
 				{
 					id: "42B9A748074BCD01"
-					item: {
-						count: 1
-						id: "starcatcher_delight:weather_soup"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "4D5C6EB62ED92C96"

@@ -183,13 +183,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
 					id: "11AF241909D6B1A6"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "6A54893672D4CCF2"
@@ -233,13 +229,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 6
 					id: "5D8D78505DCAE52D"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "xp"
+					xp: 10
 				}
 				{
 					id: "6AD38C2690F6BAD6"

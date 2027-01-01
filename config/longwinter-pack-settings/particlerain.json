@@ -1,10 +1,10 @@
 {
   "configVersion": 5,
   "perf": {
-    "maxParticleAmount": 4500,
+    "maxParticleAmount": 2800,
     "particleDensity": 260,
-    "particleStormDensity": 480,
-    "particleDistance": 52,
+    "particleStormDensity": 380,
+    "particleDistance": 26,
     "surfaceRange": 64
   },
   "sound": {
@@ -98,14 +98,13 @@
       "rotationAmount": 0.4,
       "lifetime": 3000,
       "opacity": 1.0,
-      "size": 1.5,
+      "size": 0.09375,
       "constantScreenSize": false,
       "renderType": "TRANSLUCENT",
       "spriteLocations": [
-        "particlerain:snow_0",
-        "particlerain:snow_1",
-        "particlerain:snow_2",
-        "particlerain:snow_3"
+        "longwinter:snowflake_0",
+        "longwinter:snowflake_1",
+        "longwinter:snowflake_2"
       ],
       "tintType": "NONE",
       "customTint": "#000000",
