@@ -391,7 +391,7 @@ hash = "f0402158a5b98690021d7cf5e1f7b71a6aed26d79fdd65b176db0cc14be62848"
 
 [[files]]
 file = "config/embersatlas/client.json"
-hash = "a63fc5ec568521e4481a1321939a21bb62c55f188ac918dc9a9b48d7de165aaa"
+hash = "c460188c89725fad4bf02447ad72fc4eb985446433cd61f058591b0155b54f7f"
 preserve = true
 
 [[files]]
@@ -520,7 +520,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw1.snbt"
-hash = "37a8909d8143c80fe86a4e68b541c8a743024afc46b60a72facf3eee68cc182b"
+hash = "414400aa571c6b717b47b7e8c38fb296eb2fe9e6fa35438d9f15d1b2e2812015"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw10.snbt"
@@ -536,7 +536,7 @@ hash = "7ada99b5cd3c4aea34f4fdf35fdac659a156d7d6d053bbd6e11f7a302a6992c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw2.snbt"
-hash = "843cddb78e2ebc329915a33ac7ac2756a1f1660c0e6126968a960f71357c05d8"
+hash = "12d2350fda1b875fff945c70426a3a1c5d07ffa15bbf3054bf9c7f939ea80dd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw3.snbt"
@@ -576,7 +576,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d5e3b0149fc8614bde864f98727644a662f262bc104901c1203d00cf9125f349"
+hash = "f7fb159963566f57ae8b89e615a7564307be6b965de63423e0e1b833f0e4b7a5"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -975,7 +975,7 @@ hash = "cbbcb6ee8aae23f092b34a372b054395fa11bb85fb177aa58e908a1d34257aaf"
 
 [[files]]
 file = "config/longwinter-pack-settings/embersatlas/client.json"
-hash = "a63fc5ec568521e4481a1321939a21bb62c55f188ac918dc9a9b48d7de165aaa"
+hash = "c460188c89725fad4bf02447ad72fc4eb985446433cd61f058591b0155b54f7f"
 
 [[files]]
 file = "config/longwinter-pack-settings/endermanoverhaul-client.jsonc"
@@ -2220,7 +2220,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "e0cbce0308ed99d3cbd3445e26ae561b6d986672c7aea4cd64661737a63557e4"
+hash = "968ac8df82c1c988f5925ac1b1df9194a239479376ff8585723232adf6a98830"
 metafile = true
 
 [[files]]
@@ -2229,8 +2229,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.11.0.pw.toml"
-hash = "b8dd18e7caf845faf43b1992792390f4688cf8d83f89bbdf65286d6f1881d8a1"
+file = "mods/longwinter-2.12.0.pw.toml"
+hash = "a2ce52abcbda4c06cf8ddd22ac9d1fdfa49da5557b03405fdacb2e527eda3b6a"
 metafile = true
 
 [[files]]

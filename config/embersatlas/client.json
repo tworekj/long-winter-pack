@@ -9,5 +9,12 @@
   "portalMarkers": false,
   "bedMarkers": false,
   "contraptionMarkers": false,
-  "worldMapSpine": false
+  "worldMapSpine": false,
+  "caveMode": false,
+  "radarHostile": false,
+  "radarPassive": false,
+  "radarPets": false,
+  "radarMobFaces": false,
+  "radarItems": false,
+  "antiqueBiomeTint": 30
 }

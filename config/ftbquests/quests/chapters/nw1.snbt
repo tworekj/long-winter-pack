@@ -30,7 +30,7 @@
 			id: "6855B0C2B386AA6C"
 			rewards: [
 				{
-					count: 6
+					count: 4
 					id: "389C1D4AC05085CA"
 					item: {
 						count: 1
@@ -39,7 +39,7 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "6B2BA14B32E95892"
 					item: {
 						count: 1
@@ -100,7 +100,7 @@
 				{
 					id: "0E51588C7A8536FA"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -126,7 +126,7 @@
 				{
 					id: "7FED284CE5E2E05F"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -148,7 +148,7 @@
 			hide_until_deps_visible: true
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "381585405BD355AE"
 					item: {
 						count: 1
@@ -167,7 +167,7 @@
 					xp: 10
 				}
 				{
-					count: 8
+					count: 4
 					id: "44C7D2FCEAA6FC5A"
 					item: {
 						count: 1
@@ -231,7 +231,7 @@
 				{
 					id: "2B9F4279BB71F962"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 				{
 					count: 3
@@ -265,7 +265,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "64DADB9F80970885"
 					item: {
 						count: 1
@@ -275,11 +275,11 @@
 				}
 				{
 					id: "5FC00F62AE78581B"
-					type: "xp_levels"
-					xp_levels: 3
+					type: "xp"
+					xp: 10
 				}
 				{
-					count: 4
+					count: 2
 					id: "783A3EDFC163424F"
 					item: {
 						count: 1
@@ -290,7 +290,7 @@
 				{
 					id: "2EAD57DDBC46DE49"
 					type: "xp"
-					xp: 50
+					xp: 25
 				}
 			]
 			size: 0.8d
@@ -329,7 +329,7 @@
 				{
 					id: "4795D8B1299FCFC0"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -355,7 +355,7 @@
 				{
 					id: "60D0FFEB53C801AE"
 					type: "xp"
-					xp: 30
+					xp: 15
 				}
 			]
 			size: 0.8d
@@ -382,7 +382,7 @@
 				{
 					id: "32D24D0985B9F211"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -410,14 +410,14 @@
 					id: "1BE3FE34BF53DB86"
 					item: {
 						count: 1
-						id: "minecraft:iron_axe"
+						id: "minecraft:stone_axe"
 					}
 					type: "item"
 				}
 				{
 					id: "201A0414991E1F6D"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -448,7 +448,7 @@
 				{
 					id: "719656455030F0EC"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -474,7 +474,7 @@
 				{
 					id: "0FF1D150DC565F78"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -501,7 +501,7 @@
 				{
 					id: "28D86E52216B3770"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -532,7 +532,7 @@
 				{
 					id: "4E2BB67C42E6258F"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -563,7 +563,7 @@
 				{
 					id: "6A62198673715ECD"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -589,7 +589,7 @@
 				{
 					id: "3141D0519D57A5DF"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -615,7 +615,7 @@
 				{
 					id: "61AE7354B38C568E"
 					type: "xp"
-					xp: 10
+					xp: 5
 				}
 				{
 					count: 6
@@ -651,7 +651,7 @@
 				{
 					id: "433F13C5A56F774B"
 					type: "xp"
-					xp: 35
+					xp: 15
 				}
 			]
 			size: 0.8d
@@ -683,7 +683,7 @@
 				{
 					id: "337AD98A82697EFD"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -719,7 +719,7 @@
 				{
 					id: "4A43DC6D0676711B"
 					type: "xp"
-					xp: 30
+					xp: 15
 				}
 			]
 			size: 0.8d
@@ -746,7 +746,7 @@
 				{
 					id: "1CE2A4D475021DFB"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -773,7 +773,7 @@
 				{
 					id: "04E7814EE3C73937"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -800,7 +800,7 @@
 				{
 					id: "4979E1B40DA44AC0"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -826,7 +826,7 @@
 				{
 					id: "619B99E3DE74A294"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -852,7 +852,7 @@
 				{
 					id: "30DB0084ACEE15FC"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -906,7 +906,7 @@
 					id: "0E4509F916E021E8"
 					item: {
 						count: 1
-						id: "handson_fishing:iron_hook"
+						id: "handson_fishing:bone_hook"
 					}
 					type: "item"
 				}
@@ -945,7 +945,7 @@
 				{
 					id: "761E905309A98A1E"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -971,7 +971,7 @@
 				{
 					id: "41222C2DEE54C6A3"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -997,7 +997,7 @@
 				{
 					id: "67663946369855AC"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1024,7 +1024,7 @@
 				{
 					id: "7BC17474B636CFFE"
 					type: "xp"
-					xp: 25
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1099,7 +1099,7 @@
 				{
 					id: "7EAEF23A48AE07FD"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 				{
 					count: 2
@@ -1113,12 +1113,12 @@
 				{
 					id: "6588E7B2CA9F26A2"
 					type: "xp"
-					xp: 10
+					xp: 5
 				}
 				{
 					id: "386465C6724AD592"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1151,7 +1151,7 @@
 				{
 					id: "7D06A7555B6EEA74"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1179,7 +1179,7 @@
 				{
 					id: "5F71634996314BC1"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1216,7 +1216,7 @@
 				{
 					id: "6D102692AB11B7D6"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 				{
 					id: "1789A914C1C71E19"
@@ -1227,7 +1227,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1ED530FCA67E8712"
 					item: {
 						count: 1
@@ -1238,7 +1237,7 @@
 				{
 					id: "6988EB4886C85E07"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1281,7 +1280,7 @@
 				{
 					id: "0269047FA2498C5D"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			size: 0.8d
@@ -1351,7 +1350,7 @@
 				{
 					id: "2AA6E414FCD8BA95"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1382,7 +1381,7 @@
 				{
 					id: "14CB1A4474D0B832"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1409,7 +1408,7 @@
 				{
 					id: "3B513CE7438855CA"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1440,7 +1439,7 @@
 				{
 					id: "6ED3B4E762F939F1"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1471,7 +1470,7 @@
 				{
 					id: "311BCFED5352C15C"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1502,7 +1501,7 @@
 				{
 					id: "7A6CDB50A7C0CFF7"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1533,7 +1532,7 @@
 				{
 					id: "15755F637B3F5E58"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1564,7 +1563,7 @@
 				{
 					id: "53724C430F930DEF"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1595,7 +1594,7 @@
 				{
 					id: "5A543D76DA887370"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1624,7 +1623,6 @@
 			optional: true
 			rewards: [
 				{
-					count: 2
 					id: "3C858D2C171AD02C"
 					item: {
 						count: 1
@@ -1635,7 +1633,7 @@
 				{
 					id: "0031C8058A50ED55"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1663,7 +1661,7 @@
 				{
 					id: "52AB2F7747F2A091"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1703,7 +1701,7 @@
 				{
 					id: "52BCA5E57593776A"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1729,7 +1727,7 @@
 				{
 					id: "03FF6FB82B4BE657"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1756,7 +1754,7 @@
 				{
 					id: "130808D73A2C85CD"
 					type: "xp"
-					xp: 30
+					xp: 15
 				}
 			]
 			size: 0.8d
@@ -1783,7 +1781,7 @@
 				{
 					id: "608BED850F25FB14"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1815,7 +1813,7 @@
 				{
 					id: "1ED108C51DCB7DD9"
 					type: "xp"
-					xp: 50
+					xp: 25
 				}
 				{
 					count: 16
@@ -1829,7 +1827,7 @@
 				{
 					id: "68B21A49206ABD4F"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1863,7 +1861,7 @@
 				{
 					id: "172CEED94751C5B9"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1890,7 +1888,7 @@
 				{
 					id: "144CC3A8B567CA0C"
 					type: "xp"
-					xp: 30
+					xp: 15
 				}
 			]
 			size: 0.8d
@@ -1922,7 +1920,7 @@
 				{
 					id: "6ECC54B083D6C6F9"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -1949,7 +1947,7 @@
 				{
 					id: "0C412A0AB6E41AB4"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -1976,7 +1974,7 @@
 				{
 					id: "090C045146530DBA"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d
@@ -2003,7 +2001,7 @@
 				{
 					id: "5B81DCC5271B4BCA"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -2139,7 +2137,7 @@
 				{
 					id: "159FA640888C5802"
 					type: "xp"
-					xp: 40
+					xp: 20
 				}
 			]
 			size: 0.8d
@@ -2171,7 +2169,7 @@
 				{
 					id: "21E22DED273C1C66"
 					type: "xp"
-					xp: 20
+					xp: 10
 				}
 			]
 			size: 0.8d

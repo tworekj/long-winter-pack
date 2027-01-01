@@ -76,7 +76,7 @@
 	quest.0848D607271B6069.title: "Mo's Stall"
 	quest.084E95817D7B851C.quest_desc: ["In the End some fish swim in the void itself. Your Angler's Journal shows where. Catch a &bVoidfin&r."]
 	quest.084E95817D7B851C.title: "The Edge of the World"
-	quest.087E0D7AFB5883D0.quest_desc: ["A fish fights back, and a hard pull on a tight line tears the hook out.", "", "Hold right click to reel. When the line turns red, let go until it eases, then reel again. If a fish shakes the hook on a slack line, keep reeling between its pulls. If it runs to the side and drags the rod, sweep the mouse the other way.", "", "Click the checkmark when you have done it."]
+	quest.087E0D7AFB5883D0.quest_desc: ["A fish fights back, and a hard pull on a tight line tears the hook out. Sometimes the fish keeps it. Now and then the line goes too, with the float on it, so carry spares.", "", "Hold right click to reel. When the line turns red, let go until it eases, then reel again. If a fish shakes the hook on a slack line, keep reeling between its pulls. If it runs to the side and drags the rod, sweep the mouse the other way.", "", "Click the checkmark when you have done it."]
 	quest.087E0D7AFB5883D0.title: "Let It Run"
 	quest.08B75B6584F3C695.quest_desc: ["Some loot chests are locked, and a lock is a small game.", "", "Click a locked chest and a pin-and-gear puzzle starts. Win it for full loot. A mistake costs loot quality, and losing still opens the lock.", "", "A Lock Pick (4 copper ingots in an L make 4) opens a lock at once with the best loot, and is used up."]
 	quest.08B75B6584F3C695.title: "Locked"
@@ -309,7 +309,7 @@
 	quest.3B2C7872AD9C2189.quest_desc: ["Make two Redstone Links. Give them matching frequency items and use a wrench to set one to receive. Try switching a lamp from across the deck."]
 	quest.3B2C7872AD9C2189.quest_subtitle: "Create"
 	quest.3B2C7872AD9C2189.title: "A Switch at the Helm"
-	quest.3B3C993D8A0904DE.quest_desc: ["Try grabbing a low ledge by the water and climbing over it. Look up Wall Grab in Controls for your binding.", "Tick this off when you can get back onto the dock."]
+	quest.3B3C993D8A0904DE.quest_desc: ["A fall ends at the nearest wall, if you are quick.", "", "Jump or drop beside a wall, face it, and tap &bsprint&r twice (left Ctrl, unless you moved it). You grab hold, slide down slowly, and the fall until then no longer counts.", "", "&bHow long you hold:&r a second on most walls, two on dirt, three on planks and logs, eight on leaves. Ice and glass are gone in half a second. It won't pull you up, and it does nothing while you are in the water.", "", "Find a log wall with a soft landing, jump, and grab it once. Tick this off when you have hung on."]
 	quest.3B3C993D8A0904DE.quest_subtitle: "Wall Grab"
 	quest.3B3C993D8A0904DE.title: "Over the Rail"
 	quest.3C3425233C492AA3.quest_desc: ["&7&oCrew Manual: Section 9. Before building a ship, learn to build a cog.&r", "&bCreate&r runs on spinning parts. Make &bAndesite Alloy&r from andesite plus iron or zinc nuggets. Iron is in fewer, larger deposits, so follow a vein before moving on.", "", "Hover any unfamiliar Create part and hold &bW&r to &bPonder&r it. The scene shows what connects where and how the part works."]
@@ -516,8 +516,8 @@
 	quest.62E4D5EA3B57EAD1.title: "Let It Come to You"
 	quest.6340AD94DE762863.quest_desc: ["Build a closed cabin on deck with a &bStove&r in it. Cold Sweat sees heat sources on Simulated ships, so the stove warms the cabin just like on land, and you can cook on it.", "", "Click the checkmark when your cabin is warm enough to stand in at night."]
 	quest.6340AD94DE762863.title: "Warm Cabin"
-	quest.644319FD160CBE9D.quest_desc: ["Try the Entity Launcher from Gadgets & Gizmos. Its grappling attachment can help you move around ships and steep terrain.", "Practice somewhere safe and check JEI for its attachments."]
-	quest.644319FD160CBE9D.quest_subtitle: "Create: Gadgets & Gizmos"
+	quest.644319FD160CBE9D.quest_desc: ["A tool for later. The &bEntity Launcher&r needs &bbrass casing&r and a &bprecision mechanism&r, so leave this open until the crew works brass.", "", "It fires a grapple on a rope, up to 50 blocks. The grapple is part of it, nothing has to be fitted. Hook a wall and it pulls you there. Hook a creature and it comes to you.", "", "&bRight-click:&r hold to charge, let go to fire. Once it is hooked, hold to reel in.", "&bLeft Ctrl:&r more rope, which lowers you. &bSpace:&r less rope.", "&bR:&r let go. &b=&r: switch between charging and firing at full power at once.", "", "Try it over soft ground first. Tick this off when it has pulled you across a gap."]
+	quest.644319FD160CBE9D.quest_subtitle: "Create: Gadgets \\& Gizmos"
 	quest.644319FD160CBE9D.title: "A Line Across the Gap"
 	quest.647C6AF98A59905B.quest_desc: ["Your ship, all of her, on the water. Take it from the shore or from another boat, and step back until she fits.", "", "Look through the camera: the corner of the viewfinder says what is still missing."]
 	quest.647C6AF98A59905B.title: "Picture: Our Ship"
