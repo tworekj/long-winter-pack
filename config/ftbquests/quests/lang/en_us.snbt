@@ -23,7 +23,7 @@
 	chapter.5068B206BEDE1F6E.title: "5. Far Waters"
 	chapter.691DCB27ED327892.chapter_subtitle: ["A hook, a bait, a line and a fire."]
 	chapter.691DCB27ED327892.title: "9. The Right Tackle"
-	chapter.78BCBEAA0DE07A17.chapter_subtitle: ["There is smoke on the coast. Only the beginning is ready."]
+	chapter.78BCBEAA0DE07A17.chapter_subtitle: ["There is smoke on the coast, and an old man under it who counts his rope."]
 	chapter.78BCBEAA0DE07A17.title: "4. A Place to Return"
 	file.0000000000000001.title: "Northwind"
 	quest.005AD67B92AEDA0E.quest_desc: ["Fish gather where there is food, and a fed spot bites faster for everybody.", "", "Throw bread or seeds (wheat, beetroot, melon, pumpkin or torchflower) into the water with Q. Within 6 blocks of it bites come about 40% faster, for 3 minutes.", "", "Cast into the fed spot while the fish are busy.", "", "Click the checkmark when you have done it."]
@@ -36,7 +36,7 @@
 	quest.01E35FB447BA01DA.title: "Let It Go"
 	quest.01F061D6213F07F5.quest_desc: ["Two minutes in a blizzard with nothing over your head. Brave or stupid? The sea doesn't care which."]
 	quest.01F061D6213F07F5.title: "Eye of the Storm"
-	quest.02C0CC8CB5C52402.quest_desc: ["Snow comes and goes here, with short clear breaks between. About every third snowfall turns into a blizzard, and a blizzard is where ships go missing.", "", "A &bBarometer&r (copper, a glass pane, redstone) knows what comes next. &bRight-click&r it: it says how long the clear break lasts, and if a blizzard is on its way.", "", "The first time you read it, snow is only a few minutes off. Be &bunder a roof when it begins&r: a cabin on your ship is as good as a house. If it catches you outside, wait for the next one.", "", "Make it a habit: read it before you set out, and be back in shelter before the weather is."]
+	quest.02C0CC8CB5C52402.quest_desc: ["Snow comes and goes here, with short clear breaks between. About every third snowfall turns into a blizzard, and a blizzard is where ships go missing.", "", "A &bBarometer&r (copper, a glass pane, redstone) knows what comes next. &bRight-click&r it. The dial has three zones, &bfair&r, &bchange&r and &bstorm&r, and it says what the needle is doing: steady, falling, falling fast or rising.", "", "It does not count minutes. Read the needle: steady or rising, you have time. Falling, finish what you are doing. &bFalling fast&r means a blizzard in about six minutes or less, so go in now.", "", "The first time you read it, snow is only a few minutes off. Be &bunder a roof when it begins&r: a cabin on your ship is as good as a house. If it catches you outside, wait for the next one.", "", "Make it a habit: read it before you set out, and be back in shelter before the weather is."]
 	quest.02C0CC8CB5C52402.title: "Read the Sky"
 	quest.03651433B3180C13.quest_desc: ["Anyone who has stood out in a blizzard knows a light in the dark is worth more than gold.", "", "Make four &bLanterns&r."]
 	quest.03651433B3180C13.title: "A Light in the Window"
@@ -199,6 +199,8 @@
 	quest.25C96C090CA20E53.title: "Dark Water, Lit Water"
 	quest.25F4FF4C4B330CB2.quest_desc: ["The sea has no signposts, so leave your own.", "", "Open the map with &bM&r and set a marker on the places worth finding again. Middle-click a spot in the world to &bping&r it for the crew."]
 	quest.25F4FF4C4B330CB2.title: "Your Own Marks"
+	quest.25F61ACF86B883D5.quest_desc: ["A bigger tank makes a better boiler:", "", "&bTaller:&r each layer of water above the first takes 10% more heat from the same fires, up to 30%.", "&bWider:&r water gets hotter than 212 °F: up to 230 °F at 2x2 and 250 °F at 3x3. Every grate and fan gives more.", "&bBigger:&r there is room for more fires below, and each bucket loses less heat.", "", "More water also takes longer to heat up. Get the water in a tank at least 2x2 wide above 212 °F."]
+	quest.25F61ACF86B883D5.title: "A Bigger Boiler"
 	quest.2693FECA12F7B5E9.quest_desc: ["You ate the storm, and it came."]
 	quest.2693FECA12F7B5E9.title: "Storm Caller"
 	quest.27B81AC453D73763.quest_desc: ["The dark under the pack ice hides things that hate light.", "", "Craft a Dive Lamp (a lantern, glass and a copper ingot). Held in either hand it lights the water around you and burns fuel only while you are under water. Refuel it at an anvil with coal or charcoal.", "", "Deep water presses on divers, and Pressure Goggles show where the water presses on a hull."]
@@ -280,13 +282,13 @@
 	quest.37443223655BE9B0.title: "A Small Blue Light"
 	quest.376BB5B53179D093.quest_desc: ["A &bMechanical Press&r flattens iron into &bIron Sheets&r. Glue, propellers and the engine all need them."]
 	quest.376BB5B53179D093.title: "Sheets"
-	quest.376F6B34033FC3C4.quest_desc: ["A friend who has gone too cold can still be saved.", "", "Carry On can lift another player: empty hands, sneak and right-click them, then carry them to a fire. Sit them down there for Warmed Through.", "", "A hot tea warms whoever drinks it for 2 minutes. Tea stays hot for 10 minutes, and you reheat it on a lit campfire, stove or kettle.", "", "Click the checkmark when you have done it."]
+	quest.376F6B34033FC3C4.quest_desc: ["A friend who has gone too cold can still be saved.", "", "When the cold has nearly killed you and another player is around, you collapse instead of dying. You can only crawl, and you have about two and a half minutes. Frost grows on you, so the others see how bad it is.", "", "&bTo save somebody:&r pick them up with empty hands (sneak and right-click) and carry them to a fire or into a warm room. There they thaw and stand up.", "", "&bTo win time:&r stay within 4 blocks, talk to them in voice chat, or right-click their shoulder with an empty hand. Each slows the freezing. So does hot tea: right-click them with it.", "", "Tea stays hot for 10 minutes, and you reheat it on a lit campfire, stove or kettle.", "", "Alone, nobody slows it down. Crawl to a fire, or die as quickly as before.", "", "Click the checkmark when you have done it."]
 	quest.376F6B34033FC3C4.title: "He's Gone Stiff"
 	quest.3801AAE93C15E51E.quest_desc: ["Make a &bFish Plaque&r of any wood, for example from one oak or spruce log and eight sticks. The quest counts one plaque in your inventory. A Fish Trophy Frame counts too, if you already have one.", "", "Put the plaque on a wall, then right click it with a fish. Any fish fits.", "", "Click the checkmark when your fish hangs on the wall."]
 	quest.3801AAE93C15E51E.title: "A Fish on the Wall"
-	quest.3873B636BA07DA23.quest_desc: ["In a blizzard the world turns white and you cannot see far.", "", "The snow haze closes in until you lose the shore, so do not wander off. Stay by a fire or keep a lamp lit, and read the Barometer for the minutes left.", "", "A blizzard lasts 6 to 12 minutes, and about one snowfall in three holds one.", "", "Click the checkmark when you have done it."]
+	quest.3873B636BA07DA23.quest_desc: ["In a blizzard the world turns white and you cannot see far.", "", "The snow haze closes in until you lose the shore, so do not wander off. Map, compass and coordinates are no use in it, and name tags do not show from far away. Lit windows and lamps show through the snow further than anything else, so leave a light on at home and stay by a fire.", "", "The Barometer tells you before it starts: a needle falling fast means about six minutes or less. While the blizzard blows, watch for the needle to rise.", "", "A blizzard lasts 6 to 12 minutes, and about one snowfall in three holds one.", "", "Click the checkmark when you have done it."]
 	quest.3873B636BA07DA23.title: "Whiteout"
-	quest.38D631BDBDC9E1C5.quest_desc: ["Build a &bBoat&r. Any wood will do. It's fast on rivers and quiet water, and it fits into caves where a ship never will.", "", "Mark your camp before you leave: &b]&r sets a marker on the map where you stand, &bU&r lists them."]
+	quest.38D631BDBDC9E1C5.quest_desc: ["Build a small hull of your own. She needs no engine: hold an &bOar of Boat&r near the water and keep right click pressed to row. Chapter 3 shows how to put a ship together.", "", "She's good for rivers and quiet water, and she fits into caves where a big ship never will. Make an Oar of Boat to finish this quest.", "", "Mark your camp before you leave: &b]&r sets a marker on the map where you stand, &bU&r lists them."]
 	quest.38D631BDBDC9E1C5.title: "Small Boats"
 	quest.38EA126B505932E6.quest_desc: ["Get an &bArolla Pine Dresser&r in your inventory.", "", "Craft an &bArolla Pine Table&r and an &bArolla Pine Cabinet&r together. The table needs Arolla pine planks and sticks, and the cabinet needs Arolla pine slabs, sticks and a chest.", "", "Get the wood from Arolla pine trees on snowy plains and in groves."]
 	quest.38EA126B505932E6.quest_subtitle: "Alpine Whispers"
@@ -304,6 +306,8 @@
 	quest.3AA3463AB071A302.title: "Water Wheel"
 	quest.3AAFE70A3B3051DC.quest_desc: ["A closed room warmed by hot water alone: a fire under the tank, pipes and &bCopper Grates&r, and no other fire in the room.", "", "One fire can warm several rooms: run the pipes on to the next one. Close the walls, or the heat leaks out.", "", "&bHearths&r you already placed keep working, but no new one can be made."]
 	quest.3AAFE70A3B3051DC.title: "Home Port"
+	quest.3AB749AA63CE7C81.quest_desc: ["Run an &bEncased Fan&r the other way round and it sucks. With a &bNozzle&r on its front it pulls the smoke out of a room, also in a cellar or below deck.", "", "The smoke leaves behind the fan, so build it into an outer wall. Or put a &bSmokestack&r on the fan and lead it outside. If it ends in another room, the smoke goes there.", "", "At 128 rpm one fan keeps up with two campfires. It takes some warmth along, about as much as a smoke hole."]
+	quest.3AB749AA63CE7C81.title: "Clean Air"
 	quest.3B2C7872AD9C2189.quest_desc: ["Make two Redstone Links. Give them matching frequency items and use a wrench to set one to receive. Try switching a lamp from across the deck."]
 	quest.3B2C7872AD9C2189.quest_subtitle: "Create"
 	quest.3B2C7872AD9C2189.title: "A Switch at the Helm"
@@ -367,9 +371,9 @@
 	quest.45BD807F092F346C.quest_desc: ["Make a Hay Nest for the henhouse. Put it where the chickens can reach it and check for eggs before breakfast."]
 	quest.45BD807F092F346C.quest_subtitle: "Incubation"
 	quest.45BD807F092F346C.title: "Fresh Eggs"
-	quest.46A8B9205603A745.quest_desc: ["Keep the shell near you at night once your ship has a name, and pick up when it calls.", "", "&6Captain Varga, in the margin: &r&7&o\"On my ship nobody tells a stranger where the bunks are.\"&r"]
+	quest.46A8B9205603A745.quest_desc: ["It was a long day, and somebody else is awake too.", "", "Keep the &bshell&r near you tonight, or tomorrow night if you fall asleep first. When it rings, &bright-click&r it to pick up.", "", "If it asks something, everybody in earshot can answer."]
 	quest.46A8B9205603A745.title: "Up Late"
-	quest.46CA419AF7C950B0.quest_desc: ["The next part of the story isn't ready yet. It comes with an update, and this world keeps going.", "", "&bWhile you wait:&r the quests around this one lead further out and further down: the Nether, the caves, the water under the ice. The side quests of the chapters before stay open too.", "", "Build, fish and explore as long as you like: nothing out there runs away."]
+	quest.46CA419AF7C950B0.quest_desc: ["Chapter 5 isn't ready yet. It comes with an update, and this world keeps going.", "", "&bWhile you wait:&r the quests around this one lead further out and further down: the Nether, the caves, the water under the ice. The side quests of the chapters before stay open too, and Mo is on his pier every day.", "", "Build, fish and explore as long as you like: nothing out there runs away."]
 	quest.46CA419AF7C950B0.title: "The Story Pauses Here"
 	quest.47A04EA4953826B2.quest_desc: ["A &bStorm Detector&r gives a redstone signal from the weather: 15 in a blizzard, 10 when a blizzard is less than three minutes away, 5 while it snows, 0 when it's clear.", "", "Put one on deck and wire it to a bell or a lamp, so the crew below knows when to come inside. With a comparator or Create's redstone links you can also start machines with it.", "", "&6Captain Varga, in the margin: &r&7&o\"Hale's design too. He wrote down every storm for thirty years, and the Company never paid him for it.\"&r"]
 	quest.47A04EA4953826B2.quest_subtitle: "Long Winter"
@@ -394,6 +398,8 @@
 	quest.4B9D8C9D5CF90F81.title: "Too Big for One"
 	quest.4BA3FE98D94E8869.quest_desc: ["Warm a second room that is bigger than your first warm room. It can be a hall, a workshop or a cabin on your ship.", "", "A &bCampfire&r with &bFirewood&r warms a room best. A furnace, a stove or a smoker works too. Give the smoke a way out above the fire, and keep the door closed.", "", "&bCopper Grates&r on pipes of hot water warm a room too: see Hot Water.", "", "Click the checkmark when the bigger room stays warm."]
 	quest.4BA3FE98D94E8869.title: "A Second, Bigger Warm Room"
+	quest.4C0049446383D267.quest_desc: ["An &bEncased Fan&r with a &bNozzle&r on its front blows the heat of hot water into a room. Let a hot pipe touch any side of the fan and turn it so that it blows.", "", "At 128 rpm one fan gives as much as 6 Copper Grates, and standing near it is like standing at a campfire. Slower fans give less.", "", "Grates are the simple way, good for warm floors. A fan needs less room but takes a lot of heat from the water, so it wants a strong fire."]
+	quest.4C0049446383D267.title: "Warm Wind"
 	quest.4C12250C51FA15D7.quest_desc: ["Build a small airlock with inner and outer doors. Connect one Decompression Chamber to the airlock and another to the sea using pipes and a Mechanical Pump.", "Flood the airlock before opening the outer door underwater; close it and pump the water back out before opening the inner door. Watch the chamber's Ponder."]
 	quest.4C12250C51FA15D7.title: "The Way Back In"
 	quest.4C39B43278FE9023.quest_desc: ["The rolls that help you dive need rice, and rice grows with its feet wet. Plant it in shallow water, somewhere warm enough for crops."]
@@ -456,7 +462,7 @@
 	quest.5765C1A0722D5D35.quest_desc: ["Make an Album for your prints. Save a picture of the ship on launch day and leave room for the places you visit together."]
 	quest.5765C1A0722D5D35.quest_subtitle: "Exposure"
 	quest.5765C1A0722D5D35.title: "Pictures on the Wall"
-	quest.57D1B5735DFDC1F4.quest_desc: ["Sail near the Company Pier during a blizzard. A bell and flare can mark a stranded skiff.", "Bring a powered Rope Winch on your assembled ship. Come alongside, then sneak and right-click the winch with an empty hand to attach the tow.", "Steer gently to the seaward end of the pier. If the line falls too far behind, come alongside and attach it again."]
+	quest.57D1B5735DFDC1F4.quest_desc: ["Mo says to watch the glass in the evenings. Be at the pier or at sea near it when it gets dark, with the &bRope Winch&r on your ship.", "", "When the &bBarometer&r falls fast, a blizzard is about six minutes off. Use them: light the lamps at home, get the winch turning, put wood on the fire.", "", "Then listen. A &bbell&r rings out on the water, and whoever rings it can't get home alone. Map, compass and coordinates are no use in a whiteout. Steer by the sound, and look for a faint flare.", "", "Attach the line like in the drill: within 12 blocks, sneak and right-click the winch with an empty hand. Tow the skiff to the &bseaward end of the pier&r. Lit windows and lamps show through the snow further than anything else.", "", "There is a job for everybody: one at the helm, one at the winch, one looking out, one keeping the fire.", "", "&7Missed it, or lost the skiff? It comes again another evening.&r"]
 	quest.57D1B5735DFDC1F4.title: "Whiteout Rescue"
 	quest.596BF008B40467FE.quest_desc: ["On a glowing night, fish for the &bLantern Minnow&r and the &bGlimmer Herring&r (any ocean). Land one of each and the Angler's Journal fills their pages.", "", "Only a Hands-On Fishing rod will do. They only bite while the sea glows. Every one of them is also good to eat, and a few are good for more than that."]
 	quest.596BF008B40467FE.title: "Two Small Lights"
@@ -504,6 +510,8 @@
 	quest.60A1CAA988AC0F86.title: "She Went Down"
 	quest.60D7742EAF596EE9.quest_desc: ["You built a ship and named her yourselves. Varga's hat is yours now.", "Then the glass fell, and you learned to read it."]
 	quest.60D7742EAF596EE9.title: "A Boat of Our Own"
+	quest.6107B9827E80BF9D.quest_desc: ["Mo will not lend rope to anybody he hasn't seen tow. He gives you a &bRope Winch&r and ties his skiff off the seaward end of the pier.", "", "Mount the winch on your ship and get it turning, with a &bHand Crank&r or an engine. Come within &b12 blocks&r of the skiff, then &bsneak and right-click the winch with an empty hand&r. The line goes over.", "", "Tow the skiff at least &b40 blocks&r out from the pier, then bring it back to the pier's seaward end.", "", "Go slowly. The line slips when the skiff falls more than 20 blocks behind. Then come alongside and attach it again.", "", "&7Lost the winch? Talk to Mo. He has another, and something to say about it.&r"]
+	quest.6107B9827E80BF9D.title: "Take Up the Slack"
 	quest.610CD63EC78B53D2.quest_desc: ["Once the King is caught, keep the shell near you at night and pick up when it calls.", "", "Holm's log has the right question, on the last page."]
 	quest.610CD63EC78B53D2.title: "One of Them Is Lying"
 	quest.61593C4A09E3CC13.quest_desc: ["A hull keeps the sea out only while she is a dry hold.", "", "The hold is the room below the waterline, closed or open at the top. Break a block below the water line and the sea floods the room at once. A wave that only crests over a wall does not flood her, but a long wet opening does.", "", "Pressure Goggles show where the water presses on the hull.", "", "Click the checkmark when you have done it."]
@@ -677,9 +685,12 @@
 	task.01BCF0B7836E7ADF.title: "Hang It Up"
 	task.026377D7D4F0C8DF.title: "One Storm Left"
 	task.035E470FBA00333C.title: "Running Lights"
+	task.03B496F4406A4E89.title: "Warm Wind"
 	task.04986C2084B9C600.title: "Light"
 	task.05F0B21799519939.title: "Mo's Bluff"
 	task.07EB1BF2AD3CBBA1.title: "Fish or Starve"
+	task.091A20D0EEA50546.title: "Take Up the Slack"
+	task.09B64BBE7A72F751.title: "A Bigger Boiler"
 	task.0A63CCC782BC45EC.title: "An Enchanted Catch"
 	task.0A9EDF2AEB104952.title: "The Second Verse"
 	task.0AC09B29F03B3BDB.title: "Clean Warm Air"
@@ -700,6 +711,7 @@
 	task.23D8EDE11F0B9419.title: "Picture: At the Pier"
 	task.2440D853C5E2F768.title: "Anybody Awake"
 	task.24F701E7A6B5C241.title: "Hale's Watch"
+	task.25D3E127B7767D67.title: "Clean Air"
 	task.26D53213C6837025.title: "Where Did You Go"
 	task.26DAC07B78B48ECB.title: "Set It Overnight"
 	task.27173CF2ECB0F841.title: "It's Listening"

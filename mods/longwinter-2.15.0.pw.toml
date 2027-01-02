@@ -1,0 +1,8 @@
+name = "longwinter-2.15.0"
+filename = "longwinter-2.15.0.jar"
+side = "both"
+
+[download]
+url = "https://gist.githubusercontent.com/tworekj/e6af8cc8174adc9ddc6249561a8da3ea/raw/4e04e46e782a0e85faec8992d85cde96d03ee209/longwinter-2.15.0.jar"
+hash-format = "sha1"
+hash = "4f9f204f150874d1a2fc08bedf7f002325b5266b"

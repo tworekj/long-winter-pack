@@ -536,7 +536,7 @@ hash = "afc42961191cfd99e44d36689f0b62828cf8419aa32329e35de1e2923e3844a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw2.snbt"
-hash = "1688be598ebe9613d8b67f87121783665b1096519bc0f855f6642dd05ecc325d"
+hash = "9e8626ee26463b3388565ff5614fd6f52c4814aff0bbefcb7df96174cce5d0ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw3.snbt"
@@ -544,11 +544,11 @@ hash = "2eab47c08bba47e128cc5ad46d7038dcfb2d8ec51f05305c55eb132d97c8d182"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw4.snbt"
-hash = "1a0d0e459fc37d03f563ea438694ca2c1124b77c0d9a2cd0afdf90e13ca575b1"
+hash = "73efd8be5212ab97a898c559a8c41a9e86e9be93b3f8ef7711ec4f6d9f7edb95"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw5.snbt"
-hash = "02c5cae6a7b6f45d0ea99f8751d01256efa50176013fbbacdcd2c20d9bbc1352"
+hash = "0e0531731e6717cfe076877e13055a90a7b9b94e857e58b712ab40581ba14959"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nw6.snbt"
@@ -576,7 +576,7 @@ hash = "697af477c794f37f23b62163ad57691ea3a16fc867f8f58b14587aeb54db3104"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "18ee31255b121a25fdf42017fcbeaf5f2ebfc06ee272c0028c224828a7e88bf5"
+hash = "289c687e996243b64cbc58e4e104ba7496f7a752e66a10538dece54d4669e51c"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2220,7 +2220,7 @@ metafile = true
 
 [[files]]
 file = "mods/livinghorizons-neoforge-1.14.3-1.21.1.pw.toml"
-hash = "c6904f7810c145ad09a2d689e3f7b8d0313b11802264c14ffedc4a913eaf5d75"
+hash = "a8d46e300fa07be6937f8774b764fb7be5cb13265b3407013205159861e72fc3"
 metafile = true
 
 [[files]]
@@ -2229,8 +2229,8 @@ hash = "b6e9a7524b17dbcafed3ae203ee0f1785764c07daef95af7ba3d1552f18def60"
 metafile = true
 
 [[files]]
-file = "mods/longwinter-2.13.0.pw.toml"
-hash = "5fa39cb26611f4032c9d09dd452c47b30c5409124d4ff89aaa6a11b8f265b07a"
+file = "mods/longwinter-2.15.0.pw.toml"
+hash = "8ccdb93058b917f9d319b5c502c568d4c88d9d42de4ecc3b5fbbaa57a968cf6b"
 metafile = true
 
 [[files]]

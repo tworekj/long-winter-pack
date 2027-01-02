@@ -24,7 +24,7 @@
 	hide_quest_details_until_startable: true
 	quests: [
 		{
-			dependencies: ["46A8B9205603A745" "0E002F153446063E"]
+			dependencies: ["46CA419AF7C950B0" "0E002F153446063E"]
 			icon: {
 				id: "minecraft:paper"
 			}

@@ -1450,7 +1450,7 @@
 		{
 			dependencies: ["59A05A94667EE44C"]
 			icon: {
-				id: "minecraft:spruce_boat"
+				id: "create_high_seas:oar_of_boat"
 			}
 			id: "38D631BDBDC9E1C5"
 			hide_details_until_startable: false
@@ -1476,7 +1476,7 @@
 					id: "47D719A505B1F347"
 					type: "advancement"
 					icon: {
-						id: "minecraft:spruce_boat"
+						id: "create_high_seas:oar_of_boat"
 					}
 				}
 			]
